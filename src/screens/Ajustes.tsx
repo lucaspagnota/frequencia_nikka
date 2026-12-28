@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import type { Ajustes as TipoAjustes, Estado, PaletaId } from '../types'
 import { acoes, exportar, hoje, importar, useEstado, useGravacaoFalhou } from '../lib/estado'
+import { baixar } from '../lib/aparelho'
 import { gerarIcs } from '../lib/lembrete'
 import { validarEstado } from '../lib/validarEstado'
 import { avisar } from '../ui/Aviso'
@@ -8,6 +9,7 @@ import { Botao } from '../ui/Botao'
 import { CartaVisual } from '../ui/Carta'
 import { Folha } from '../ui/Folha'
 import { Icone } from '../ui/Icone'
+import { Instalar } from '../ui/Instalar'
 import { useNoTopo } from './comum'
 import './Ajustes.css'
 
@@ -23,17 +25,6 @@ const TEXTOS: { id: TipoAjustes['texto']; nome: string }[] = [
   { id: 'normal', nome: 'Normal' }, { id: 'grande', nome: 'Grande' }, { id: 'maior', nome: 'Maior' },
 ]
 
-function baixar(nome: string, conteudo: string, tipo: string) {
-  const url = URL.createObjectURL(new Blob([conteudo], { type: tipo }))
-  const a = document.createElement('a')
-  a.href = url
-  a.download = nome
-  document.body.append(a)
-  a.click()
-  a.remove()
-  setTimeout(() => URL.revokeObjectURL(url), 30_000)
-}
-
 const contar = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um : varios}`
 
 export function Ajustes() {
@@ -41,6 +32,7 @@ export function Ajustes() {
   return (
     <div className="pagina ajustes">
       <h1 className="titulo-1">Ajustes</h1>
+      <Instalar fixo />
       <Cores />
       <Texto />
       <Lembrete />
@@ -250,6 +242,8 @@ function Sobre() {
         <dd>Cada ficha conta as diferenças entre a leitura brasileira e a europeia. Se você aprendeu de outro jeito, anote na carta.</dd>
         <dt>De onde vêm os textos</dt>
         <dd>Foram escritos para este app, depois de comparar materiais brasileiros e europeus, como Personare, apostila AstroMilenio, Labyrinthos e Lenormand Dictionary.</dd>
+        <dt>Atualizações</dt>
+        <dd>As novidades chegam sozinhas quando há internet. Você está com a versão de {__VERSAO__}.</dd>
         <dt>O que as cartas não fazem</dt>
         <dd>São um estudo simbólico. Não substituem médico, advogado nem a sua própria decisão.</dd>
       </dl>

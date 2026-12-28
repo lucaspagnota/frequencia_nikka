@@ -10,6 +10,7 @@ import { CartaVisual } from '../ui/Carta'
 import { Folha } from '../ui/Folha'
 import { Icone } from '../ui/Icone'
 import { FolhaDesenho, PetalasFlor } from '../ui/Motivos'
+import { Instalar } from '../ui/Instalar'
 import { SeletorCarta } from '../ui/SeletorCarta'
 import { CampoSalvo } from './CampoSalvo'
 import { useNoTopo } from './comum'
@@ -164,6 +165,8 @@ function DiaDeHoje({ dia }: { dia: string }) {
           </div>
         </div>
       )}
+
+      <Instalar />
 
       <SeletorCarta aberta={escolhendo} aoFechar={() => setEscolhendo(false)} titulo="Qual carta saiu na mesa?"
         ocupadas={registro ? [registro.carta] : undefined}

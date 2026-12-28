@@ -1,0 +1,10 @@
+.instalar { display: flex; gap: var(--e4); align-items: flex-start; width: 100%; max-width: 620px; padding: var(--e4); border-radius: var(--raio-grande); background: var(--superficie); text-align: left; }
+.instalar > img { flex: none; border-radius: 14px; }
+.instalar-acoes { display: flex; flex-wrap: wrap; gap: var(--e1) var(--e2); margin-top: var(--e3); }
+.instalar-passos { display: grid; gap: var(--e4); margin: 0; padding: 0; list-style: none; counter-reset: passo; }
+.instalar-passos li { counter-increment: passo; display: flex; gap: var(--e3); }
+.instalar-passos li::before { content: counter(passo); flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--destaque); color: var(--sobre-destaque); font-family: var(--fonte-titulo); }
+.instalar-passos li > span { padding-top: 3px; }
+.instalar-glifo { display: inline-block; vertical-align: -5px; color: var(--destaque); }
+.instalar-alerta { padding: var(--e3) var(--e4); border-radius: 16px; background: var(--destaque); color: var(--sobre-destaque); font-weight: 600; }
+.instalar a.botao { text-decoration: none; }

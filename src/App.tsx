@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useEstado } from './lib/estado'
+import { pintarBarras } from './lib/aparelho'
 import { useRota } from './lib/rota'
 import { Avisos } from './ui/Aviso'
 import { Estrutura } from './ui/Estrutura'
@@ -66,7 +67,7 @@ export function App() {
     if (ajustes.texto === 'normal') delete raiz.dataset.texto
     else raiz.dataset.texto = ajustes.texto
     const fundo = getComputedStyle(raiz).getPropertyValue('--fundo').trim()
-    if (fundo) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', fundo)
+    if (fundo) pintarBarras(fundo)
   }, [ajustes])
 
   return (

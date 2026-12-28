@@ -16,3 +16,10 @@ npm run build   # gera dist/, que pode ir para qualquer hospedagem estática
 - **Artes:** `public/cards/NN.webp` (800×1160) e `NN-p.webp` (320×464). Sem arquivo, o app desenha uma carta provisória.
 
 Prompt do projeto em `docs/PROMPT.md`; fontes da pesquisa em `docs/FONTES-1-18.md` e `docs/FONTES-19-36.md`.
+
+## Publicação e aplicativo
+
+- Todo envio para o GitHub roda `.github/workflows/publicar.yml`, que testa, monta e publica em https://lucaspagnota.github.io/frequencia_nikka/ (exige Settings > Pages > Source: GitHub Actions).
+- iPhone: instalar pelo Safari, em Compartilhar > Adicionar à Tela de Início.
+- Android: `public/frequencia-nikka.apk` é uma casca (`android/`) que abre esse mesmo endereço. As novidades chegam sozinhas; só é preciso gerar outro APK se algo em `android/` mudar.
+- A chave de assinatura do APK não fica no repositório. Sem ela, um APK novo não instala por cima do antigo.

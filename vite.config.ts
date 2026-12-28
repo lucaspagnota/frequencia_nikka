@@ -2,14 +2,18 @@ import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const versao = new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'short', timeStyle: 'short' })
+
 export default defineConfig({
+  define: { __VERSAO__: JSON.stringify(versao) },
   base: './',
   plugins: [
     react(),
     VitePWA({
-      registerType: 'autoUpdate',
-      workbox: { globPatterns: ['**/*.{js,css,html,webp,woff2,png,svg}'] },
+      registerType: 'prompt',
+      workbox: { globPatterns: ['**/*.{js,css,html,webp,woff2,png,svg}'], cleanupOutdatedCaches: true, clientsClaim: true },
       manifest: {
+        id: './',
         name: 'Frequência Nikka',
         short_name: 'Nikka',
         description: 'Baralho Cigano: estudo visual das 36 cartas e suas combinações',

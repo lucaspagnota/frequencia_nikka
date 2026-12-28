@@ -5,6 +5,11 @@ import '@fontsource-variable/figtree'
 import './styles/tokens.css'
 import './styles/base.css'
 import { App } from './App'
+import { atualizarSozinho } from './lib/atualizar'
+
+atualizarSozinho()
+// pede ao aparelho para não apagar o diário quando faltar espaço
+void navigator.storage?.persist?.().catch(() => {})
 
 createRoot(document.getElementById('raiz')!).render(
   <StrictMode>
