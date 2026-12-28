@@ -1,0 +1,103 @@
+{
+  "id": 12,
+  "nome": "Os Pássaros",
+  "nomeCurto": "Pássaros",
+  "outrosNomes": [
+    "As Alegrias"
+  ],
+  "naipe": {
+    "valor": "7",
+    "simbolo": "ouros"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "Talvez. O assunto ainda depende de conversa, e há muitas vozes envolvidas.",
+  "palavrasChave": [
+    "conversa",
+    "agitação",
+    "dupla",
+    "ansiedade",
+    "liberdade"
+  ],
+  "essencia": "Os Pássaros trazem conversa, movimento e pensamento acelerado. Podem ser duas pessoas trocando ideias, um encontro rápido ou preocupação que não cala. A carta pergunta se a troca está informando ou apenas agitando.",
+  "simbolo": "Um bando no fio conversa ao mesmo tempo e voa ao menor ruído. Lembre de vozes, pares e inquietação.",
+  "temas": {
+    "amor": "Paquera, mensagens e curiosidade animam o contato. Em um casal, o segredo é conversar sem deixar a ansiedade conduzir.",
+    "trabalho": "Reuniões, ligações e negociações ocupam o dia. Anote o combinado para que a conversa vire ação.",
+    "dinheiro": "Pechinchas e pequenas negociações pedem comparação. Evite decisões tomadas pelo nervosismo ou pela opinião alheia.",
+    "saude": "A mente pode estar acelerada e precisar de silêncio. Respire, reduza telas e procure apoio se a ansiedade pesar.",
+    "espiritual": "Fala de mensagens, cantos e liberdade. Depois de ouvir muitas opiniões, volte à sua própria voz."
+  },
+  "conselho": "Converse com quem está envolvido e filtre o resto. Fale de forma simples e escute até o fim.",
+  "sombra": "Troca pode virar fofoca, e atenção pode virar ansiedade. Nem toda opinião merece pouso.",
+  "tempo": "Curto e agitado: horas, dias ou uma situação passageira.",
+  "pessoa": "Alguém falante, curioso e inquieto. Também pode representar um casal, irmãos ou uma dupla.",
+  "variacoes": "Há uma diferença de tom. Fontes europeias e atuais destacam conversa, nervosismo e preocupação; parte das apostilas brasileiras prefere alegria, liberdade e namoro leve. O sentido comum às duas linhas é o movimento.",
+  "compor": {
+    "sujeito": "uma conversa agitada",
+    "qualidade": "em meio a conversas e agitação",
+    "desfecho": "uma troca intensa de ideias",
+    "amor": "paquera, mensagens e um pouco de ansiedade",
+    "trabalho": "reuniões, ligações e negociações",
+    "conselho": "fale com clareza e filtre os ruídos"
+  },
+  "dia": {
+    "tema": "Muitas vozes",
+    "observar": "Perceba quais conversas alimentam você e quais só aumentam a agitação.",
+    "conselho": "Escolha uma conversa importante e faça-a sem distrações.",
+    "proximas24h": "Mensagens e encontros rápidos podem encher o dia. Reserve um intervalo de silêncio.",
+    "pergunta": "Que pensamento está fazendo barulho demais em mim?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Novidade comentada",
+      "texto": "Uma conversa traz notícia, entrevista ou visita rápida. Confirme os detalhes antes de espalhar."
+    },
+    {
+      "com": 4,
+      "titulo": "Movimento em casa",
+      "texto": "Vozes, visitas e conversas de família deixam o lar agitado. Um combinado simples ajuda todos a se ouvirem."
+    },
+    {
+      "com": 6,
+      "titulo": "Conversa truncada",
+      "texto": "Fala-se muito e entende-se pouco. Repita com suas palavras o que ouviu para evitar confusão."
+    },
+    {
+      "com": 11,
+      "titulo": "Discussão acalorada",
+      "texto": "A conversa vira disputa e cada resposta inflama a seguinte. Dê uma pausa antes que o assunto perca o respeito."
+    },
+    {
+      "com": 14,
+      "titulo": "Fofoca com interesse",
+      "texto": "Alguém pode usar uma informação para se favorecer. Seja discreta e verifique a origem da história."
+    },
+    {
+      "com": 20,
+      "titulo": "Encontro social",
+      "texto": "Roda de amigos, evento ou rede social cheia de comentários. Bom para fazer contatos, desde que você escolha o que revelar."
+    },
+    {
+      "com": 23,
+      "titulo": "Preocupação que cresce",
+      "texto": "Pequenos medos se multiplicam em pensamentos e conversas. Escreva o que é real e resolva um item."
+    },
+    {
+      "com": 24,
+      "titulo": "Conversa de coração",
+      "texto": "Paquera, declaração ou diálogo carinhoso. O nervosismo mostra que o assunto importa."
+    },
+    {
+      "com": 27,
+      "titulo": "Troca de mensagens",
+      "texto": "O diálogo continua por escrito, com respostas rápidas. Releia antes de enviar, porque o tom pode se perder."
+    },
+    {
+      "com": 34,
+      "titulo": "Conversa de negócio",
+      "texto": "Negociação, cliente ou assunto financeiro circula. Compare propostas e registre valores."
+    }
+  ]
+}

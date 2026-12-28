@@ -1,0 +1,104 @@
+{
+  "id": 2,
+  "nome": "O Trevo",
+  "nomeCurto": "Trevo",
+  "outrosNomes": [
+    "Os Obstáculos",
+    "Paus"
+  ],
+  "naipe": {
+    "valor": "6",
+    "simbolo": "ouros"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com um empurrãozinho da sorte. Só não demore, porque a chance passa rápido.",
+  "palavrasChave": [
+    "sorte",
+    "oportunidade",
+    "leveza",
+    "alegria breve",
+    "acaso"
+  ],
+  "essencia": "O Trevo é a sorte miúda, aquela que aparece no caminho sem ser planejada. Traz alívio, bom humor e chances que duram pouco. Ele não promete a vida resolvida, promete um momento favorável para aproveitar.",
+  "simbolo": "Um trevo de quatro folhas é pequeno e fácil de pisar sem ver. A imagem ensina que a sorte pede olhos atentos.",
+  "temas": {
+    "amor": "Clima leve, riso e encontros por acaso. Pode ser um romance gostoso sem pressa de definição, ou um respiro bom para o casal.",
+    "trabalho": "Uma brecha inesperada pode facilitar sua vida: uma vaga, uma indicação, um prazo que afrouxa. Aproveite enquanto está aberta.",
+    "dinheiro": "Pequenos ganhos e economias inesperadas são o território desta carta. Receba com alegria, sem apostar o que faz falta.",
+    "saude": "Lembra o valor do riso e das pausas para renovar o ânimo. Momentos simples de prazer ajudam a descansar a mente.",
+    "espiritual": "Convida a perceber os pequenos presentes do dia. A gratidão pelo que é simples abre espaço para a confiança."
+  },
+  "conselho": "Aproveite a chance que aparecer, mesmo pequena. Mantenha a leveza e não complique o que já está bom.",
+  "sombra": "Contar só com a sorte pode virar descuido. Há também o risco de tratar como brincadeira algo que pede seriedade.",
+  "tempo": "Janela curta: alguns dias, no máximo poucas semanas.",
+  "pessoa": "Alguém bem-humorado, otimista e fácil de conviver, que às vezes foge de assuntos sérios.",
+  "variacoes": "Aqui há uma divergência grande. Nas leituras europeias, o Trevo é sorte breve; em parte da tradição brasileira ele se chama Os Obstáculos e mostra pedras pequenas e passageiras no caminho. Este app usa a sorte como sentido principal, mas vale confirmar qual linha seu grupo segue.",
+  "compor": {
+    "sujeito": "uma pequena sorte",
+    "qualidade": "com um toque de sorte",
+    "desfecho": "um alívio bem-vindo",
+    "amor": "leveza, bom humor e um encontro do acaso",
+    "trabalho": "uma brecha favorável, boa para agir logo",
+    "conselho": "aproveite a chance enquanto ela está aberta"
+  },
+  "dia": {
+    "tema": "Sorte nas pequenas coisas",
+    "observar": "Note as coincidências boas e as facilidades que surgem sem esforço.",
+    "conselho": "Diga sim a uma oportunidade simples que caiba no seu dia.",
+    "proximas24h": "Algo pequeno pode dar certo de um jeito inesperado. Fique leve e atenta para não deixar passar.",
+    "pergunta": "Que sorte recente eu recebi e quase não percebi?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Sorte que chega logo",
+      "texto": "A oportunidade vem a galope, por uma mensagem ou visita. Decida rápido, mas com os olhos abertos."
+    },
+    {
+      "com": 4,
+      "titulo": "Alegria em casa",
+      "texto": "Dias leves no lar e pequenas facilidades com família ou moradia. Bom momento para reunir quem você ama."
+    },
+    {
+      "com": 6,
+      "titulo": "Chance encoberta",
+      "texto": "Existe uma oportunidade, mas falta clareza para enxergá-la. Faça perguntas antes que ela passe."
+    },
+    {
+      "com": 8,
+      "titulo": "Maré de sorte termina",
+      "texto": "Uma fase fácil chega ao fim e pede mais planejamento. Agradeça o que veio e organize o próximo passo."
+    },
+    {
+      "com": 10,
+      "titulo": "Golpe de sorte",
+      "texto": "Uma decisão repentina ou um corte inesperado acaba ajudando você. O susto pode virar alívio."
+    },
+    {
+      "com": 21,
+      "titulo": "Sorte em espera",
+      "texto": "A facilidade esbarra em um bloqueio. Com paciência e bom humor, o obstáculo fica menor."
+    },
+    {
+      "com": 22,
+      "titulo": "Escolha favorável",
+      "texto": "Mais de um caminho oferece coisa boa. Escolha o que deixa você mais leve, sem medo de errar."
+    },
+    {
+      "com": 31,
+      "titulo": "Alegria em dobro",
+      "texto": "Duas cartas felizes juntas: confiança, brilho e um resultado melhor que o esperado."
+    },
+    {
+      "com": 34,
+      "titulo": "Dinheiro inesperado",
+      "texto": "Um ganho extra, um desconto ou um cliente surge sem aviso. Use bem, porque é impulso e não renda fixa."
+    },
+    {
+      "com": 36,
+      "titulo": "Leveza na provação",
+      "texto": "A sorte encontra um momento pesado. Ela não apaga a dificuldade, mas traz um respiro para seguir em frente."
+    }
+  ]
+}

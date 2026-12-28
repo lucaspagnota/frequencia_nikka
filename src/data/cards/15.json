@@ -1,0 +1,103 @@
+{
+  "id": 15,
+  "nome": "O Urso",
+  "nomeCurto": "Urso",
+  "outrosNomes": [
+    "As Falsidades"
+  ],
+  "naipe": {
+    "valor": "10",
+    "simbolo": "paus"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "Talvez. Há força para conseguir, mas depende de quem tem o poder e de como ele é usado.",
+  "palavrasChave": [
+    "força",
+    "poder",
+    "proteção",
+    "autoridade",
+    "controle"
+  ],
+  "essencia": "O Urso é força grande: protege, sustenta, manda. Mostra poder, recursos e pessoas de presença marcante. A mesma pata que abriga pode apertar, então observe se há cuidado ou controle.",
+  "simbolo": "Pense em uma ursa com filhotes: ninguém duvida do amor nem da força. A imagem reúne abrigo e perigo.",
+  "temas": {
+    "amor": "Proteção, desejo e presença forte. Atenção ao ciúme e à posse: amar alguém não é mandar em sua vida.",
+    "trabalho": "Chefia, influência e capacidade de liderar. Use sua força com critério e escolha bem as disputas.",
+    "dinheiro": "Fala de recursos importantes e administração firme. Também alerta para excesso, possessividade ou dependência de alguém.",
+    "saude": "Lembra vigor, alimentação e necessidade de hibernar um pouco. Descanse e procure orientação profissional para cuidar do corpo.",
+    "espiritual": "Entre em contato com sua força instintiva e com a proteção que você sente. Poder interior não precisa fazer barulho."
+  },
+  "conselho": "Ocupe seu lugar e imponha limites sem esmagar ninguém. Escolha proteger em vez de controlar.",
+  "sombra": "Autoritarismo, inveja e ciúme aparecem quando a força nasce do medo. Cuidado com abraços que sufocam.",
+  "tempo": "Prolongado, como um inverno de hibernação.",
+  "pessoa": "Uma mãe, um chefe ou alguém protetor e influente. Pode ser generoso ou dominador, conforme as cartas vizinhas.",
+  "variacoes": "É uma das cartas com maior diferença. Leituras europeias destacam força, chefia, proteção e dinheiro. Em parte do Brasil, ela recebe o nome As Falsidades e alerta para orgulho ou abraço falso, enquanto outros autores brasileiros mantêm a força.",
+  "compor": {
+    "sujeito": "uma força protetora",
+    "qualidade": "com força e autoridade",
+    "desfecho": "um teste de poder e limites",
+    "amor": "proteção intensa, com atenção ao ciúme",
+    "trabalho": "uma chefia ou influência de peso",
+    "conselho": "use sua força sem controlar os outros"
+  },
+  "dia": {
+    "tema": "Força com medida",
+    "observar": "Veja quem protege, quem manda e como você reage à autoridade.",
+    "conselho": "Coloque um limite com calma e sem pedir desculpas por ele.",
+    "proximas24h": "Uma pessoa forte pode influenciar seus planos. Negocie com respeito e segurança.",
+    "pergunta": "Onde eu preciso de mais força e onde preciso soltar o controle?"
+  },
+  "combinacoes": [
+    {
+      "com": 4,
+      "titulo": "Pilar da família",
+      "texto": "Uma pessoa forte protege o lar ou decide por todos. Agradeça o cuidado e converse sobre o espaço de cada um."
+    },
+    {
+      "com": 7,
+      "titulo": "Poder com veneno",
+      "texto": "A influência pode ser usada para manipular. Documente combinados e não alimente rivalidades."
+    },
+    {
+      "com": 11,
+      "titulo": "Abuso de autoridade",
+      "texto": "A cobrança passa do ponto e vira conflito. Preserve-se e procure apoio se houver humilhação."
+    },
+    {
+      "com": 13,
+      "titulo": "Proteção de quem começa",
+      "texto": "Mãe, mentor ou responsável cuida de alguém mais novo. A força aqui precisa ensinar autonomia."
+    },
+    {
+      "com": 14,
+      "titulo": "Poder com esperteza",
+      "texto": "Uma figura influente pode ter outros interesses. Verifique as intenções antes de oferecer lealdade."
+    },
+    {
+      "com": 16,
+      "titulo": "Liderança inspiradora",
+      "texto": "Força e visão caminham juntas. Um mentor ou objetivo claro ajuda você a crescer."
+    },
+    {
+      "com": 19,
+      "titulo": "Autoridade máxima",
+      "texto": "Grande empresa, órgão público ou hierarquia rígida. Conheça as regras antes de negociar."
+    },
+    {
+      "com": 21,
+      "titulo": "Força contra bloqueio",
+      "texto": "Dois pesos se enfrentam e nada anda na marra. Escolha resistência, estratégia e tempo."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor protetor",
+      "texto": "Afeto intenso, maternal ou possessivo. O calor é bem-vindo quando também há liberdade."
+    },
+    {
+      "com": 34,
+      "titulo": "Dinheiro de peso",
+      "texto": "Recursos grandes, investimento ou controle financeiro. É um par clássico de finanças; administre sem deixar que ele mande em você."
+    }
+  ]
+}

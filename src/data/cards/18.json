@@ -1,0 +1,104 @@
+{
+  "id": 18,
+  "nome": "O Cão",
+  "nomeCurto": "Cão",
+  "outrosNomes": [
+    "O Cachorro",
+    "O Aliado"
+  ],
+  "naipe": {
+    "valor": "10",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com apoio de alguém de confiança. Você não precisa resolver tudo só.",
+  "palavrasChave": [
+    "amizade",
+    "lealdade",
+    "confiança",
+    "apoio",
+    "companhia"
+  ],
+  "essencia": "O Cão é a presença fiel ao seu lado. Mostra amizade, apoio e laços provados pela constância. Ele também pergunta se você oferece aos outros, e a si mesma, a lealdade que espera.",
+  "simbolo": "O cachorro reconhece os seus, acompanha e protege. A imagem ensina que confiança se constrói com presença.",
+  "temas": {
+    "amor": "Companheirismo e fidelidade sustentam o vínculo. Pode ser também uma amizade que se torna algo mais.",
+    "trabalho": "Colegas confiáveis e trabalho em equipe favorecem você. Peça ajuda e reconheça quem caminha ao seu lado.",
+    "dinheiro": "Um conselho de confiança pode ajudar em decisões financeiras. Ao emprestar ou fazer sociedade, deixe tudo combinado.",
+    "saude": "O apoio de pessoas queridas faz diferença no bem-estar. Caminhar em boa companhia ou pedir que alguém vá com você a uma consulta pode ajudar.",
+    "espiritual": "Sugere proteção e companhia de guias, conforme sua fé. Seja leal àquilo que você acredita."
+  },
+  "conselho": "Procure quem já provou estar ao seu lado. E seja essa pessoa para alguém.",
+  "sombra": "Lealdade sem limite vira submissão. Não permaneça onde só você cuida.",
+  "tempo": "Duradouro, firme como uma amizade antiga.",
+  "pessoa": "Um amigo, uma amiga, um irmão de coração ou alguém fiel. Às vezes é literalmente um animal de estimação.",
+  "variacoes": "Amizade e fidelidade são consenso. Uma apostila brasileira aproxima a carta do anjo da guarda e segue a leitura por distância: perto da pessoa há lealdade, longe pede cuidado com quem se diz amigo. O nome Cachorro também é comum no Brasil.",
+  "compor": {
+    "sujeito": "uma amizade fiel",
+    "qualidade": "com apoio leal",
+    "desfecho": "uma confiança mais forte",
+    "amor": "companheirismo, fidelidade e amizade a dois",
+    "trabalho": "parceria confiável e espírito de equipe",
+    "conselho": "conte com quem já provou lealdade"
+  },
+  "dia": {
+    "tema": "Boa companhia",
+    "observar": "Perceba quem aparece quando você precisa e como você retribui.",
+    "conselho": "Mande uma mensagem a um amigo querido ou aceite uma ajuda.",
+    "proximas24h": "Um apoio simples pode aliviar o dia. Fale do que precisa em vez de esperar que adivinhem.",
+    "pergunta": "Com quem eu posso ser inteiramente eu?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Amigo que chega",
+      "texto": "Uma pessoa querida visita ou traz uma notícia útil. Receba a ajuda e conte as novidades."
+    },
+    {
+      "com": 2,
+      "titulo": "Amizade leve",
+      "texto": "Companhia divertida e uma chance que vem por um amigo. Aproveite o encontro sem complicar."
+    },
+    {
+      "com": 4,
+      "titulo": "Amigo da família",
+      "texto": "Alguém de confiança faz parte da casa, com laços de cuidado. Também pode ser um animal querido."
+    },
+    {
+      "com": 6,
+      "titulo": "Dúvida entre amigos",
+      "texto": "A lealdade parece incerta por falta de conversa. Pergunte antes de se afastar."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim de uma amizade",
+      "texto": "Um vínculo muda ou completa seu ciclo. Você pode agradecer o que viveu sem insistir em manter tudo igual."
+    },
+    {
+      "com": 28,
+      "titulo": "Homem de confiança",
+      "texto": "Um amigo fiel ou parceiro dedicado está por perto. Ele demonstra lealdade em gestos, mais do que em discursos."
+    },
+    {
+      "com": 14,
+      "titulo": "Lealdade em exame",
+      "texto": "Alguém próximo pode ter interesse próprio. Observe com serenidade e não conte tudo por enquanto."
+    },
+    {
+      "com": 24,
+      "titulo": "Amizade com amor",
+      "texto": "O afeto nasce do companheirismo ou se fortalece nele. Um amigo pode querer ser mais, então deixe os sentimentos claros."
+    },
+    {
+      "com": 25,
+      "titulo": "Laço de confiança",
+      "texto": "Compromisso sólido, promessa entre amigos ou sociedade leal. O que é combinado tende a ser cumprido."
+    },
+    {
+      "com": 35,
+      "titulo": "Lealdade duradoura",
+      "texto": "Um vínculo firme atravessa o tempo. Conte com essa base e cuide dela também."
+    }
+  ]
+}

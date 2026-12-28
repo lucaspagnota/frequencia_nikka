@@ -1,0 +1,104 @@
+{
+  "id": 9,
+  "nome": "O Buquê",
+  "nomeCurto": "Buquê",
+  "outrosNomes": [
+    "O Ramalhete",
+    "As Flores"
+  ],
+  "naipe": {
+    "valor": "Dama",
+    "simbolo": "espadas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com alegria. A resposta vem de um jeito agradável.",
+  "palavrasChave": [
+    "presente",
+    "beleza",
+    "gentileza",
+    "convite",
+    "reconhecimento"
+  ],
+  "essencia": "O Buquê traz o que alegra e embeleza a vida: um presente, um elogio, um convite. Suaviza as cartas próximas e mostra afeto oferecido com delicadeza. Ele também lembra que saber receber é uma arte.",
+  "simbolo": "Um buquê junta flores diferentes para dar a alguém. A imagem une beleza, cuidado e gesto.",
+  "temas": {
+    "amor": "Carinho, encanto e vontade de agradar. Bom momento para um encontro, uma declaração ou um mimo sem data especial.",
+    "trabalho": "Reconhecimento, simpatia e boas relações abrem portas. Favorece apresentações, estética, arte e atendimento.",
+    "dinheiro": "Pode vir como presente, agrado ou recompensa. Aproveite, mas não confunda beleza com necessidade na hora de gastar.",
+    "saude": "Convida a momentos de prazer e autocuidado. Flores, música ou um banho demorado podem ajudar você a relaxar.",
+    "espiritual": "A gratidão é a flor desta carta. Ofereça algo bonito ao mundo sem calcular o retorno."
+  },
+  "conselho": "Seja gentil e aceite gentileza. Capriche na forma, porque ela também comunica cuidado.",
+  "sombra": "A doçura pode virar aparência ou vaidade. Cuidado para não sorrir quando precisa falar a verdade.",
+  "tempo": "Breve e agradável. Algumas leituras apontam a primavera.",
+  "pessoa": "Alguém gentil, charmoso e de bom gosto, que gosta de agradar e receber.",
+  "variacoes": "Presente, convite e alegria são sentidos comuns às escolas. No Brasil, pode se chamar O Ramalhete, falar de ganhos e bom humor e ser associada a Nanã. O naipe é Dama de Espadas, embora a carta seja leve, o que mostra que o naipe nem sempre explica o clima.",
+  "compor": {
+    "sujeito": "um presente inesperado",
+    "qualidade": "com gentileza e beleza",
+    "desfecho": "uma alegria compartilhada",
+    "amor": "carinho, encanto e gestos delicados",
+    "trabalho": "reconhecimento e boas relações",
+    "conselho": "receba e ofereça com gentileza"
+  },
+  "dia": {
+    "tema": "A beleza do gesto",
+    "observar": "Repare nos elogios, agrados e pequenas belezas que cruzam seu dia.",
+    "conselho": "Ofereça um elogio sincero ou um mimo a alguém, inclusive a você.",
+    "proximas24h": "Um convite ou uma palavra doce pode mudar o clima. Receba sem diminuir o próprio mérito.",
+    "pergunta": "Eu me permito receber coisas boas sem sentir que devo algo?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Convite a caminho",
+      "texto": "Algo agradável chega em breve: um convite, uma visita ou uma boa notícia. Prepare-se para dizer sim."
+    },
+    {
+      "com": 2,
+      "titulo": "Surpresa feliz",
+      "texto": "Um presente do acaso traz riso e leveza. Não é grandioso, mas chega na hora certa."
+    },
+    {
+      "com": 4,
+      "titulo": "Festa em casa",
+      "texto": "Reunião de família, decoração ou visita querida. O lar fica mais bonito quando é compartilhado."
+    },
+    {
+      "com": 7,
+      "titulo": "Encanto que pede cautela",
+      "texto": "A gentileza pode esconder vaidade ou interesse. Agradeça e veja se as atitudes acompanham as palavras."
+    },
+    {
+      "com": 29,
+      "titulo": "Mulher encantadora",
+      "texto": "Uma mulher gentil e sociável entra em cena, ou é você quem recebe a homenagem. O charme aqui abre portas."
+    },
+    {
+      "com": 16,
+      "titulo": "Talento reconhecido",
+      "texto": "Beleza e inspiração aparecem juntas. Mostre sua arte ou seus planos, porque há boa recepção."
+    },
+    {
+      "com": 20,
+      "titulo": "Celebração com amigos",
+      "texto": "Evento, festa ou apresentação em público. Sua simpatia ajuda a criar bons contatos."
+    },
+    {
+      "com": 24,
+      "titulo": "Declaração carinhosa",
+      "texto": "O afeto se expressa em gestos bonitos. Favorece conquista, reconciliação e romance."
+    },
+    {
+      "com": 25,
+      "titulo": "Pedido especial",
+      "texto": "Proposta com clima de festa, noivado ou acordo que alegra. Celebre depois de entender o compromisso."
+    },
+    {
+      "com": 31,
+      "titulo": "Reconhecimento radiante",
+      "texto": "O que você oferece brilha e recebe elogios. Dia favorável para celebrar uma conquista."
+    }
+  ]
+}

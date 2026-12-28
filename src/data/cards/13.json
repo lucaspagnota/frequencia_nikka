@@ -1,0 +1,103 @@
+{
+  "id": 13,
+  "nome": "A Criança",
+  "nomeCurto": "Criança",
+  "outrosNomes": [
+    "As Crianças"
+  ],
+  "naipe": {
+    "valor": "Valete",
+    "simbolo": "espadas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, para um começo pequeno. Dê tempo para crescer antes de esperar grandes resultados.",
+  "palavrasChave": [
+    "começo",
+    "inocência",
+    "brincadeira",
+    "simplicidade",
+    "aprendizado"
+  ],
+  "essencia": "A Criança fala de tudo que está no início: uma ideia, um vínculo, uma fase. Traz curiosidade, alegria e sinceridade. O que ela mostra ainda é pequeno e precisa de cuidado para crescer.",
+  "simbolo": "Criança aprende brincando, caindo e tentando de novo. A imagem une novidade, confiança e falta de experiência.",
+  "temas": {
+    "amor": "Sentimento novo, espontâneo e sem malícia. Em uma relação longa, pede brincadeira; também pode falar de filhos.",
+    "trabalho": "Primeiro emprego, aprendizado ou projeto que começa. Pergunte sem vergonha e aceite aprender o básico.",
+    "dinheiro": "Comece com valores pequenos e regras simples. A inexperiência pede orientação antes de investir.",
+    "saude": "Lembra descanso, brincadeira e cuidado delicado. Trate seu corpo com a paciência que daria a uma criança.",
+    "espiritual": "Convida a olhar o mundo com encantamento. Sua criança interior pode ter uma resposta mais simples."
+  },
+  "conselho": "Comece pequeno e permita-se aprender. A curiosidade vai levar você mais longe do que a perfeição.",
+  "sombra": "A inocência pode virar ingenuidade ou recusa de responsabilidade. Um começo também precisa de limites.",
+  "tempo": "Em breve, no início de um processo.",
+  "pessoa": "Uma criança, um filho, alguém jovem ou iniciante. Também pode ser um adulto espontâneo e um pouco imaturo.",
+  "variacoes": "Começo, infância e inocência são consenso. No Brasil, a carta é associada aos Ibejis em algumas linhas e ganha alegria e fertilidade. Leituras europeias a usam muito para indicar que algo é pequeno ou recente.",
+  "compor": {
+    "sujeito": "um começo delicado",
+    "qualidade": "com frescor de começo",
+    "desfecho": "um recomeço cheio de curiosidade",
+    "amor": "um sentimento novo, sincero e brincalhão",
+    "trabalho": "um projeto inicial ou uma fase de aprendizado",
+    "conselho": "comece pequeno e aprenda no caminho"
+  },
+  "dia": {
+    "tema": "Olhos de primeira vez",
+    "observar": "Repare no que desperta sua curiosidade ou faz você rir sem motivo.",
+    "conselho": "Experimente algo novo sem cobrar perfeição.",
+    "proximas24h": "Uma ideia simples ou um contato jovem pode renovar o clima. Dê uma chance ao começo.",
+    "pergunta": "O que eu tentaria hoje se não tivesse medo de errar?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Início anunciado",
+      "texto": "Uma novidade dá a largada a um projeto ou traz uma criança em visita. Tudo é recente e pede disposição."
+    },
+    {
+      "com": 4,
+      "titulo": "Criança em casa",
+      "texto": "A vida familiar ganha um novo membro, uma visita jovem ou uma rotina diferente. O lar aprende a se adaptar."
+    },
+    {
+      "com": 5,
+      "titulo": "Broto com raízes",
+      "texto": "Algo novo começa a crescer de forma saudável e lenta. Também fala de herança familiar e cuidados na infância."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim da ingenuidade",
+      "texto": "Uma fase infantil se encerra e chega mais maturidade. Acolha o que você sentia naquela época."
+    },
+    {
+      "com": 14,
+      "titulo": "Ingenuidade à prova",
+      "texto": "Alguém inexperiente pode ser levado na conversa. Ensine limites e confira ofertas boas demais."
+    },
+    {
+      "com": 15,
+      "titulo": "Proteção cuidadosa",
+      "texto": "Uma figura forte protege, ensina ou controla quem está começando. O cuidado bom deixa espaço para crescer."
+    },
+    {
+      "com": 16,
+      "titulo": "Sonho novo",
+      "texto": "Um desejo puro ganha direção. Proteja a ideia de críticas apressadas enquanto ela amadurece."
+    },
+    {
+      "com": 17,
+      "titulo": "Chegada e mudança",
+      "texto": "Um começo transforma a rotina, como uma nova fase da família. Em perguntas sobre filhos, é uma dupla muito citada, sem ser confirmação."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor que começa",
+      "texto": "Um afeto sincero nasce, ou um vínculo amoroso com crianças se fortalece. Vá com delicadeza e sem pressa."
+    },
+    {
+      "com": 26,
+      "titulo": "Primeiras lições",
+      "texto": "Escola, curso ou descoberta para iniciantes. Estude aos poucos e celebre cada avanço."
+    }
+  ]
+}

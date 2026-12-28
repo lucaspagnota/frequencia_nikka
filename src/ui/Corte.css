@@ -1,0 +1,37 @@
+.corte { display: grid; justify-items: center; gap: var(--e3); width: 100%; max-width: 480px; margin-inline: auto; container-type: inline-size; }
+.corte-guia { font-family: var(--fonte-titulo); font-size: 1.3rem; text-align: center; }
+.corte-palco { position: relative; width: 100%; height: 82cqi; }
+.corte-monte {
+  position: absolute; left: 50%; top: 18cqi; width: 34cqi; aspect-ratio: 100 / 159; margin-left: -17cqi; padding: 0; background: none; border: 0;
+  transition: transform 520ms var(--sai);
+}
+.corte-direita { transform: translateY(-9.6px); }
+.corte-carta {
+  position: absolute; inset: 0; border-radius: 2.1cqi; background: var(--papel);
+  box-shadow: 0 0 0 0.5px rgb(20 16 40 / 0.35), 0 2px 5px rgb(var(--sombra-rgb) / 0.35);
+}
+.corte-carta:first-child { box-shadow: 0 4cqi 8cqi rgb(var(--sombra-rgb) / calc(0.7 * var(--sombra-forca))); }
+.corte-carta .carta-verso { inset: 1.25cqi; border-radius: 1.2cqi; }
+.corte-monte:focus-visible { outline-offset: 12px; }
+
+[data-fase='dividido'] .corte-esquerda { transform: translateX(-23cqi) rotate(-3deg); }
+[data-fase='dividido'] .corte-direita { transform: translateX(23cqi) rotate(3deg); }
+@media (hover: hover) {
+  [data-fase='dividido'] .corte-esquerda:hover { transform: translate(-23cqi, -10px) rotate(-3deg); }
+  [data-fase='dividido'] .corte-direita:hover { transform: translate(23cqi, -10px) rotate(3deg); }
+}
+
+/* o escolhido sobe em arco e pousa por cima; o outro desliza por baixo */
+[data-escolha='esquerda'] .corte-esquerda, [data-escolha='direita'] .corte-direita { z-index: 1; transform: translateY(-9.6px); animation: por-cima 820ms both; }
+[data-escolha='esquerda'] .corte-direita, [data-escolha='direita'] .corte-esquerda { transform: none; transition: transform 460ms var(--vai-e-vem); }
+[data-escolha='esquerda'] { --de: -23cqi; --giro: -3deg; --meio: -15cqi; }
+[data-escolha='direita'] { --de: 23cqi; --giro: 3deg; --meio: 15cqi; }
+@keyframes por-cima {
+  0% { transform: translateX(var(--de)) rotate(var(--giro)); animation-timing-function: cubic-bezier(0.3, 0.6, 0.5, 1); }
+  45% { transform: translate(var(--meio), -15cqi) rotate(calc(var(--giro) * -1)) scale(1.05); animation-timing-function: cubic-bezier(0.5, 0, 0.6, 0.8); }
+  82% { transform: translateY(-7px) scale(0.99); animation-timing-function: ease-out; }
+  100% { transform: translateY(-9.6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .corte-monte { transition: none !important; animation: none !important; }
+}

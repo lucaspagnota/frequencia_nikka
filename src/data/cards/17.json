@@ -1,0 +1,104 @@
+{
+  "id": 17,
+  "nome": "A Cegonha",
+  "nomeCurto": "Cegonha",
+  "outrosNomes": [
+    "As Novidades",
+    "As Cegonhas"
+  ],
+  "naipe": {
+    "valor": "Dama",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, por meio de uma mudança. O resultado pode vir diferente do plano original.",
+  "palavrasChave": [
+    "mudança",
+    "melhora",
+    "renovação",
+    "chegada",
+    "transição"
+  ],
+  "essencia": "A Cegonha anuncia mudança, quase sempre para melhor. Pode ser de casa, de fase ou de jeito de viver. Ela traz o novo sem romper tudo, como uma ave que volta na estação certa.",
+  "simbolo": "A cegonha migra e retorna para refazer o ninho. A imagem une movimento, ciclos, chegada e cuidado.",
+  "temas": {
+    "amor": "A relação entra em nova fase, com mais maturidade ou outros planos. Se você está só, mudar hábitos ajuda a encontrar gente nova.",
+    "trabalho": "Promoção, transferência ou outra forma de trabalhar pode surgir. Adapte-se e negocie as condições da transição.",
+    "dinheiro": "A situação tende a melhorar com ajustes de rota. Reserve um valor para despesas de mudança.",
+    "saude": "Sugere renovar hábitos aos poucos e observar como você se sente. Para questões de fertilidade ou gestação, a resposta vem de exames e profissionais.",
+    "espiritual": "Fala de renascer sem negar sua história. Abra espaço para crenças e práticas que acompanhem quem você é agora."
+  },
+  "conselho": "Aceite a mudança e prepare o ninho. Pequenos ajustes feitos agora deixam a transição mais suave.",
+  "sombra": "Mudar o tempo todo pode ser fuga. Também é difícil receber o novo sem largar o velho.",
+  "tempo": "Na mudança de estação ou no próximo ciclo.",
+  "pessoa": "Alguém em transição, cuidadoso e adaptável. Pode ser quem mudou de cidade, de casa ou de fase.",
+  "variacoes": "Mudança e melhora aparecem em todas as escolas. No Brasil, o nome As Novidades dá destaque a oportunidades e viagens. O sentido de gravidez é popular, mas não é certeza e precisa ser lido com cuidado.",
+  "compor": {
+    "sujeito": "uma mudança para melhor",
+    "qualidade": "em processo de renovação",
+    "desfecho": "uma nova fase",
+    "amor": "uma transição que renova o vínculo",
+    "trabalho": "uma promoção, transferência ou adaptação",
+    "conselho": "abra espaço para o novo"
+  },
+  "dia": {
+    "tema": "A vida se renova",
+    "observar": "Note o que já está mudando, mesmo que ainda pareça pequeno.",
+    "conselho": "Troque um hábito, um móvel de lugar ou um caminho de sempre.",
+    "proximas24h": "Um ajuste nos planos pode acabar sendo útil. Seja flexível antes de dizer não.",
+    "pergunta": "Que mudança boa eu estou adiando por apego?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Mudança anunciada",
+      "texto": "A transformação ganha data, notícia ou convite. Organize-se, porque o ritmo acelera."
+    },
+    {
+      "com": 3,
+      "titulo": "Rumo a outro lugar",
+      "texto": "Viagem, outra cidade ou horizonte profissional novo. A partida transforma também seu modo de ver a vida."
+    },
+    {
+      "com": 4,
+      "titulo": "Casa nova",
+      "texto": "Mudança de endereço, reforma ou nova rotina familiar. O ninho muda para acomodar quem você é hoje."
+    },
+    {
+      "com": 8,
+      "titulo": "Transição concluída",
+      "texto": "Uma mudança exige que a fase antiga termine de vez. Despeça-se antes de carregar tudo para o novo lugar."
+    },
+    {
+      "com": 13,
+      "titulo": "Nova vida",
+      "texto": "Um começo renova a família ou um projeto criativo. Em leitura sobre gestação é uma dupla clássica, mas não substitui um teste."
+    },
+    {
+      "com": 19,
+      "titulo": "Mudança de estrutura",
+      "texto": "Transferência, novo cargo ou regra que muda em uma instituição. Entenda a hierarquia antes de se instalar."
+    },
+    {
+      "com": 21,
+      "titulo": "Mudança travada",
+      "texto": "O novo quer chegar, mas algo resiste. Prepare os detalhes enquanto o obstáculo não cede."
+    },
+    {
+      "com": 22,
+      "titulo": "Mudar por escolha",
+      "texto": "A transição depende de decidir um caminho. Escolher uma opção também é deixar outra ir."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor em nova fase",
+      "texto": "O coração se renova, por mudança no casal ou por um novo afeto. Permita que a relação cresça."
+    },
+    {
+      "com": 35,
+      "titulo": "Mudança que firma",
+      "texto": "Depois do movimento, vem estabilidade. A nova casa, função ou rotina tem chance de durar."
+    }
+  ]
+}

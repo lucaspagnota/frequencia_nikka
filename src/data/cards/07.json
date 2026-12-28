@@ -1,0 +1,104 @@
+{
+  "id": 7,
+  "nome": "A Serpente",
+  "nomeCurto": "Serpente",
+  "outrosNomes": [
+    "A Cobra",
+    "O Arco-íris"
+  ],
+  "naipe": {
+    "valor": "Dama",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não, ou não pelo caminho direto. Há complicações para conhecer antes de avançar.",
+  "palavrasChave": [
+    "complicação",
+    "sedução",
+    "estratégia",
+    "desejo",
+    "sabedoria"
+  ],
+  "essencia": "A Serpente anda em curvas. Fala de assuntos complicados, desejos intensos e intenções que não estão na superfície. Ela pede inteligência e cautela, e também lembra a força de trocar de pele.",
+  "simbolo": "A cobra avança sem fazer barulho e nunca em linha reta. Ela também abandona a pele antiga quando já não cabe nela.",
+  "temas": {
+    "amor": "Atração forte, ciúme ou jogo de sedução podem complicar o vínculo. Isso não prova traição: olhe para as atitudes e converse.",
+    "trabalho": "Disputas silenciosas e interesses cruzados pedem estratégia. Observe mais, conte menos e escolha bem com quem dividir planos.",
+    "dinheiro": "Desconfie de atalhos sedutores e contratos cheios de voltas. Leia tudo e peça uma segunda opinião.",
+    "saude": "Lembra renovação e respeito aos sinais do corpo. Procure orientação profissional para o que gera dúvida e evite soluções milagrosas.",
+    "espiritual": "Fala de sabedoria instintiva e transformação interior. Reconheça seus desejos sem vergonha e escolha o que fazer com eles."
+  },
+  "conselho": "Seja estratégica: observe o terreno, fale pouco e avance na hora certa. Prudência não é paranoia.",
+  "sombra": "O desejo pode virar manipulação, inclusive a sua. A suspeita constante também envenena relações boas.",
+  "tempo": "Com voltas: demora mais que o previsto.",
+  "pessoa": "Alguém inteligente, sedutor e estratégico, homem ou mulher. As cartas ao redor mostram se é uma pessoa sábia ou manipuladora.",
+  "variacoes": "Fontes europeias antigas falam em infidelidade ou em cuidado com uma mulher, leitura que hoje soa simplista. As atuais preferem complicação, desejo e desvio. No Brasil convivem o alerta de falsidade e a troca de pele, com associação a Oxumarê em algumas linhas.",
+  "compor": {
+    "sujeito": "uma situação sinuosa",
+    "qualidade": "com curvas e intenções pouco claras",
+    "desfecho": "um percurso mais complicado que o previsto",
+    "amor": "desejo intenso misturado com cautela",
+    "trabalho": "interesses cruzados que pedem estratégia",
+    "conselho": "observe bem antes de se expor"
+  },
+  "dia": {
+    "tema": "Inteligência e cautela",
+    "observar": "Preste atenção ao que é dito nas entrelinhas e ao que seu instinto registra.",
+    "conselho": "Guarde um plano para você até conhecer melhor o terreno.",
+    "proximas24h": "Um assunto pode dar mais voltas que o esperado. Contorne com calma em vez de bater de frente.",
+    "pergunta": "Que pele antiga eu já posso deixar para trás?"
+  },
+  "combinacoes": [
+    {
+      "com": 4,
+      "titulo": "Complicação no lar",
+      "texto": "Um assunto familiar tem camadas e interesses diferentes. Delimite sua intimidade e evite alimentar intrigas."
+    },
+    {
+      "com": 6,
+      "titulo": "Intenções nebulosas",
+      "texto": "O que já era sinuoso fica ainda menos claro. Não confie só na impressão: espere por fatos."
+    },
+    {
+      "com": 9,
+      "titulo": "Elogio com interesse",
+      "texto": "O charme vem embrulhado para presente. Aproveite a gentileza, mas perceba se há um pedido escondido."
+    },
+    {
+      "com": 10,
+      "titulo": "Corte do que enrola",
+      "texto": "Uma decisão firme encerra uma situação complicada. Seja objetiva para não voltar ao mesmo laço."
+    },
+    {
+      "com": 14,
+      "titulo": "Jogo de estratégia",
+      "texto": "Duas cartas espertas se encontram e ninguém mostra tudo. Proteja dados, dinheiro e planos."
+    },
+    {
+      "com": 15,
+      "titulo": "Desejo de poder",
+      "texto": "Ambição e influência caminham juntas. Observe quem ganha com a situação e coloque limites claros."
+    },
+    {
+      "com": 24,
+      "titulo": "Paixão que enreda",
+      "texto": "A atração é forte e pode confundir. Diferencie desejo, carência e afeto antes de se entregar."
+    },
+    {
+      "com": 25,
+      "titulo": "Acordo cheio de curvas",
+      "texto": "Um compromisso traz cláusulas ou expectativas não ditas. Esclareça tudo antes de se vincular."
+    },
+    {
+      "com": 26,
+      "titulo": "Assunto guardado",
+      "texto": "Há um segredo ou conhecimento que alguém prefere não mostrar. Investigue com tato, sem invadir."
+    },
+    {
+      "com": 33,
+      "titulo": "Saída inteligente",
+      "texto": "A estratégia encontra a chave. O problema se resolve quando você entende como ele foi armado."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": 34,
+  "nome": "Os Peixes",
+  "nomeCurto": "Peixes",
+  "outrosNomes": [
+    "O Peixe",
+    "A Matéria"
+  ],
+  "naipe": {
+    "valor": "Rei",
+    "simbolo": "ouros"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com fluidez. É ainda mais favorável em assuntos de dinheiro.",
+  "palavrasChave": [
+    "abundância",
+    "dinheiro",
+    "negócios",
+    "fluxo",
+    "fertilidade",
+    "independência"
+  ],
+  "essencia": "Os Peixes falam de recursos que circulam: dinheiro, negócios, ideias e oportunidades. Trazem abundância quando há movimento. Como a água, o que entra também pode sair.",
+  "simbolo": "Peixes vivem em grupo e em movimento, e muitos são sinal de rede cheia. Se a água para, a vida diminui, por isso a carta ensina a deixar circular.",
+  "temas": {
+    "amor": "Afeto fluido, troca e certa necessidade de liberdade. Observe se os dois dão e recebem.",
+    "trabalho": "Muito bom para comércio, vendas e trabalho por conta própria. Várias oportunidades podem surgir juntas.",
+    "dinheiro": "É a carta mais ligada ao dinheiro: entrada, lucro e prosperidade. Acompanhe o fluxo para não perder o ganho.",
+    "saude": "Convida a beber água, relaxar e respeitar os limites. Qualquer dúvida sobre o corpo merece orientação profissional.",
+    "espiritual": "Fala de generosidade, fé na abundância e profundidade. Agradeça pelo que chega e partilhe."
+  },
+  "conselho": "Mantenha o dinheiro e as ideias em movimento, com um registro simples do que entra e do que sai.",
+  "sombra": "Materialismo, excesso e dispersão. Medir afeto ou valor pessoal pelo dinheiro.",
+  "tempo": "Em fluxo, conforme o ritmo dos negócios. Pode acontecer mais de uma vez.",
+  "pessoa": "Alguém independente, comerciante, empreendedor ou que lida bem com recursos.",
+  "variacoes": "Dinheiro e comércio aparecem em quase todas as escolas, com origem na ideia de fortuna vinda do mar. Alguns autores europeus ampliam para independência e aventura. No Brasil a carta é chamada também de A Matéria, destaca fartura e realização, e em algumas casas é ligada a Iemanjá.",
+  "compor": {
+    "sujeito": "um fluxo de recursos",
+    "qualidade": "com abundância e movimento",
+    "desfecho": "um ganho que circula",
+    "amor": "troca, generosidade e liberdade",
+    "trabalho": "negócios, vendas e renda própria",
+    "conselho": "acompanhe o que entra e o que sai"
+  },
+  "dia": {
+    "tema": "Abundância em movimento",
+    "observar": "Observe o que circula com facilidade e o que fica preso.",
+    "conselho": "Revise seus ganhos e gastos ou ofereça algo que você sabe fazer.",
+    "proximas24h": "Uma conversa sobre dinheiro ou uma oportunidade de negócio pode aparecer.",
+    "pergunta": "O que é abundância para mim, além do dinheiro?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Notícia de dinheiro",
+      "texto": "Pagamento, cliente ou proposta chega com rapidez. Confira os detalhes e responda."
+    },
+    {
+      "com": 2,
+      "titulo": "Ganho de sorte",
+      "texto": "Pequeno lucro ou oportunidade inesperada. Aproveite sem apostar o que faz falta."
+    },
+    {
+      "com": 3,
+      "titulo": "Comércio e viagens",
+      "texto": "Negócio à distância, exportação ou lucro ligado a deslocamento. Calcule os custos do trajeto."
+    },
+    {
+      "com": 5,
+      "titulo": "Renda que cria raiz",
+      "texto": "Crescimento lento e saudável das finanças. Invista no que se sustenta."
+    },
+    {
+      "com": 8,
+      "titulo": "Recurso que se encerra",
+      "texto": "Uma fonte de renda termina ou um gasto chega ao fim. Reorganize o orçamento para a nova fase."
+    },
+    {
+      "com": 14,
+      "titulo": "Cautela nos negócios",
+      "texto": "Há esperteza na negociação. Leia as condições, compare preços e desconfie de ganho fácil."
+    },
+    {
+      "com": 15,
+      "titulo": "Dinheiro com peso",
+      "texto": "Grande volume, patrimônio ou alguém que controla recursos. Negocie com firmeza."
+    },
+    {
+      "com": 23,
+      "titulo": "Vazamento financeiro",
+      "texto": "O ganho se perde em gastos miúdos ou descuidos. Revise contas e assinaturas."
+    },
+    {
+      "com": 25,
+      "titulo": "Sociedade nos negócios",
+      "texto": "Contrato comercial ou renda recorrente. Defina a parte de cada pessoa por escrito."
+    },
+    {
+      "com": 35,
+      "titulo": "Estabilidade financeira",
+      "texto": "Renda firme e trabalho que dá segurança. Boa base para planejar mais longe."
+    }
+  ]
+}

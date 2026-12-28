@@ -1,0 +1,104 @@
+{
+  "id": 32,
+  "nome": "A Lua",
+  "nomeCurto": "Lua",
+  "outrosNomes": [
+    "As Honrarias"
+  ],
+  "naipe": {
+    "valor": "8",
+    "simbolo": "copas"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "Tende a sim quando há mérito e sensibilidade, mas o humor e as fases ainda podem mudar.",
+  "palavrasChave": [
+    "emoções",
+    "intuição",
+    "reconhecimento",
+    "sonhos",
+    "ciclos",
+    "criatividade"
+  ],
+  "essencia": "A Lua fala do mundo interno: emoções, sonhos e intuição. Ela também traz reconhecimento, a forma como os outros veem você. Como tem fases, lembra que sentimentos mudam.",
+  "simbolo": "A lua brilha com luz refletida. Isso explica seus dois lados: o sentimento que nasce no escuro e a imagem que aparece aos olhos dos outros.",
+  "temas": {
+    "amor": "Romance, sensibilidade e desejo de conexão profunda. Fale das emoções antes que elas virem suposições.",
+    "trabalho": "Seu talento pode ser notado, com elogio, prêmio ou boa reputação. Atividades criativas são favorecidas.",
+    "dinheiro": "A renda pode variar em ciclos. Evite compras guiadas pelo humor e valorize quem reconhece seu trabalho.",
+    "saude": "Observe sono, descanso e oscilações emocionais. Se elas pesarem, procure apoio profissional.",
+    "espiritual": "Intuição, sonhos e contato com o invisível ficam mais fortes. Um diário de sonhos pode ajudar."
+  },
+  "conselho": "Acolha o que você sente, espere a emoção assentar e depois decida.",
+  "sombra": "Ilusão, melancolia e dependência da aprovação alheia.",
+  "tempo": "Cerca de um mês, no ritmo das fases da lua, ou à noite.",
+  "pessoa": "Alguém sensível, criativo, intuitivo ou bastante conhecido.",
+  "variacoes": "Os textos europeus antigos destacam honra, fama e reconhecimento, e alguns autores a usam também para trabalho. Leituras modernas falam mais de emoção e intuição. No Brasil as duas linhas convivem: a carta também se chama As Honrarias e inclui o alerta contra ilusões.",
+  "compor": {
+    "sujeito": "uma emoção profunda",
+    "qualidade": "com emoção, intuição e reconhecimento",
+    "desfecho": "um reconhecimento merecido",
+    "amor": "romance, sensibilidade e desejo de conexão",
+    "trabalho": "boa reputação e talento criativo",
+    "conselho": "ouça sua intuição sem decidir por impulso"
+  },
+  "dia": {
+    "tema": "Sensibilidade e fases",
+    "observar": "Acompanhe como seu humor muda ao longo do dia e o que provoca cada mudança.",
+    "conselho": "Dê um tempo entre sentir e responder.",
+    "proximas24h": "Um elogio, uma lembrança ou um sonho pode mexer com você.",
+    "pergunta": "O que é intuição e o que é medo no que estou sentindo?"
+  },
+  "combinacoes": [
+    {
+      "com": 4,
+      "titulo": "Emoções da casa",
+      "texto": "Lembranças, clima familiar e vida íntima pedem cuidado. O lar pode ser refúgio."
+    },
+    {
+      "com": 6,
+      "titulo": "Lua encoberta",
+      "texto": "Sentimentos confusos dificultam a leitura dos fatos. Evite conclusões à noite ou no cansaço."
+    },
+    {
+      "com": 8,
+      "titulo": "Tristeza que se despede",
+      "texto": "Uma emoção antiga pede encerramento. Dê espaço para sentir e, se pesar, busque companhia ou apoio profissional."
+    },
+    {
+      "com": 9,
+      "titulo": "Reconhecimento gentil",
+      "texto": "Elogio, presente ou homenagem. Receba sem diminuir o próprio mérito."
+    },
+    {
+      "com": 14,
+      "titulo": "Intuição e cautela",
+      "texto": "Você percebe que algo não combina, mas ainda pode ser receio. Procure fatos."
+    },
+    {
+      "com": 16,
+      "titulo": "Sonho inspirado",
+      "texto": "Imaginação, espiritualidade e arte em alta. Anote ideias e sonhos antes que se apaguem."
+    },
+    {
+      "com": 24,
+      "titulo": "Romance profundo",
+      "texto": "Sentimento intenso, saudade boa e clima romântico. Mantenha os pés no que é real."
+    },
+    {
+      "com": 31,
+      "titulo": "Reconhecimento pleno",
+      "texto": "Sua sensibilidade ganha visibilidade e sucesso. O mundo de dentro e o de fora entram em acordo."
+    },
+    {
+      "com": 33,
+      "titulo": "Resposta interior",
+      "texto": "Um sonho ou uma percepção destrava a questão. Confie e depois confirme na prática."
+    },
+    {
+      "com": 35,
+      "titulo": "Emoção firme",
+      "texto": "Os sentimentos encontram estabilidade. Bom para carreira criativa e relações que pedem constância."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": 4,
+  "nome": "A Casa",
+  "nomeCurto": "Casa",
+  "outrosNomes": [
+    "O Lar",
+    "O Equilíbrio"
+  ],
+  "naipe": {
+    "valor": "Rei",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com segurança e base firme. Prefira o caminho conhecido.",
+  "palavrasChave": [
+    "lar",
+    "família",
+    "segurança",
+    "imóvel",
+    "intimidade"
+  ],
+  "essencia": "A Casa mostra o que sustenta e protege você: família, moradia, costumes e vida privada. Dá solidez ao assunto e indica algo próximo, conhecido. Também pode falar literalmente de um imóvel.",
+  "simbolo": "Paredes, telhado e porta: a casa abriga, mas também escolhe quem entra. Lembre dela como base e como limite.",
+  "temas": {
+    "amor": "Relação com intenção de construir algo estável, planos de morar junto ou presença da família. O afeto aparece no cuidado diário.",
+    "trabalho": "Pode falar de empresa familiar, trabalho em casa ou uma equipe acolhedora. A estabilidade pesa mais que a aventura.",
+    "dinheiro": "Favorece organização do orçamento, patrimônio e assuntos de imóvel. Cuide primeiro da base antes de assumir novas despesas.",
+    "saude": "O corpo é sua primeira casa. Rotina, sono e um ambiente acolhedor ajudam a recuperar as energias.",
+    "espiritual": "Convida a criar um cantinho de recolhimento e a honrar sua história. A paz começa no espaço que você cuida."
+  },
+  "conselho": "Fortaleça sua base antes de ampliar os planos. Cuide de quem está perto e proteja sua intimidade.",
+  "sombra": "O conforto pode virar acomodação. Atenção ao apego a costumes que já não servem para a família de hoje.",
+  "tempo": "Duradouro: algo que se instala e permanece.",
+  "pessoa": "Alguém da família, um proprietário ou uma pessoa caseira, protetora e confiável.",
+  "variacoes": "Lar, família e segurança são consenso entre as escolas. Algumas apostilas brasileiras ampliam a carta para o equilíbrio interior e o próprio corpo. Leituras europeias também a usam para imóveis e pequenos negócios.",
+  "compor": {
+    "sujeito": "uma base familiar",
+    "qualidade": "com a segurança de um lar",
+    "desfecho": "uma estabilidade maior",
+    "amor": "vontade de criar raízes e dividir a rotina",
+    "trabalho": "uma estrutura segura, talvez familiar ou de casa",
+    "conselho": "cuide primeiro da sua base"
+  },
+  "dia": {
+    "tema": "Voltar para a base",
+    "observar": "Observe como está o clima da sua casa e o que ele provoca em você.",
+    "conselho": "Arrume um canto, prepare uma refeição ou ligue para alguém da família.",
+    "proximas24h": "Assuntos domésticos podem pedir atenção. Resolver uma pendência pequena já traz sossego.",
+    "pergunta": "O que me faz sentir em casa dentro de mim?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Novidade no lar",
+      "texto": "Uma visita ou notícia movimenta a rotina da família. Abra espaço para quem chega."
+    },
+    {
+      "com": 3,
+      "titulo": "Mudança para longe",
+      "texto": "A casa se conecta a uma partida: mudar de cidade, receber alguém de fora ou manter família distante."
+    },
+    {
+      "com": 5,
+      "titulo": "Raízes de família",
+      "texto": "Ancestralidade, laços antigos e uma casa que cresce devagar. Também sugere cuidar do bem-estar do lar."
+    },
+    {
+      "com": 7,
+      "titulo": "Tensão dentro de casa",
+      "texto": "Há um assunto familiar cheio de curvas ou interesses não ditos. Converse com calma antes de tomar partido."
+    },
+    {
+      "com": 10,
+      "titulo": "Corte na rotina familiar",
+      "texto": "Uma decisão repentina mexe com a casa, como uma separação de espaços ou uma obra. Aja com cuidado e planejamento."
+    },
+    {
+      "com": 13,
+      "titulo": "Família que cresce",
+      "texto": "Uma criança, um novo membro ou um recomeço renova o lar. A casa ganha vida e pede adaptação."
+    },
+    {
+      "com": 15,
+      "titulo": "Proteção familiar",
+      "texto": "Uma figura forte, como mãe, pai ou responsável, sustenta a casa. Veja se a proteção não está virando controle."
+    },
+    {
+      "com": 17,
+      "titulo": "Mudança de casa",
+      "texto": "Reforma, mudança de endereço ou melhora no ambiente doméstico. É uma combinação clássica para esse assunto."
+    },
+    {
+      "com": 24,
+      "titulo": "Lar com afeto",
+      "texto": "Convivência amorosa e carinho no cotidiano. Favorece quem pensa em dividir o mesmo teto."
+    },
+    {
+      "com": 25,
+      "titulo": "Compromisso de família",
+      "texto": "Casamento, contrato de imóvel ou promessa que envolve a casa. A estabilidade ganha forma de acordo."
+    }
+  ]
+}

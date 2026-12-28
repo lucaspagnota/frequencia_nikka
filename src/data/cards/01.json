@@ -1,0 +1,103 @@
+{
+  "id": 1,
+  "nome": "O Cavaleiro",
+  "nomeCurto": "Cavaleiro",
+  "outrosNomes": [
+    "O Mensageiro"
+  ],
+  "naipe": {
+    "valor": "9",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, e a resposta costuma chegar logo. As cartas vizinhas dizem se a novidade agrada.",
+  "palavrasChave": [
+    "notícias",
+    "chegada",
+    "rapidez",
+    "iniciativa",
+    "visita"
+  ],
+  "essencia": "O Cavaleiro traz algo que vem de fora: uma notícia, uma visita, um convite. Ele tira a situação da parada e pede resposta. Sozinho, mostra que algo se aproxima; as cartas ao lado contam o que ele carrega.",
+  "simbolo": "Pense em alguém a cavalo entrando na cidade com um recado na mão. O galope lembra velocidade, e a estrada lembra que a novidade vem de fora.",
+  "temas": {
+    "amor": "Pode ser uma mensagem esperada, um convite ou alguém novo se aproximando. Em uma relação, pede iniciativa: tome a frente e procure a pessoa.",
+    "trabalho": "Retornos, entrevistas e propostas tendem a andar mais rápido. É hora de apresentar ideias e responder mensagens pendentes.",
+    "dinheiro": "Novidades sobre pagamentos ou oportunidades podem aparecer em breve. Confira os detalhes antes de agir na empolgação.",
+    "saude": "Fala de energia para se movimentar e retomar o ritmo do corpo. Um passeio ou exercício leve combina com esta carta, respeitando seus limites.",
+    "espiritual": "Fique atenta aos sinais que chegam em conversas e encontros. A carta convida a transformar intuição em atitude."
+  },
+  "conselho": "Mexa-se: responda, pergunte, dê o primeiro passo. A novidade encontra melhor quem está disponível.",
+  "sombra": "A pressa pode virar ansiedade ou promessa sem continuidade. Nem tudo que chega rápido veio para ficar.",
+  "tempo": "Muito em breve: de horas a poucos dias.",
+  "pessoa": "Alguém ativo, comunicativo e em movimento. Pode ser um mensageiro, um visitante ou uma pessoa que acabou de chegar à sua vida.",
+  "variacoes": "As escolas concordam em notícias e chegada. No Brasil, a carta ganha também o sentido de coragem e abertura de caminhos, e algumas linhas a associam a Exu, o mensageiro. Leituras europeias ficam mais no recado e no visitante.",
+  "compor": {
+    "sujeito": "uma notícia a caminho",
+    "qualidade": "com pressa e ar de novidade",
+    "desfecho": "um movimento rápido",
+    "amor": "um recado, um convite ou alguém que se aproxima",
+    "trabalho": "um retorno ou uma proposta que pede resposta ágil",
+    "conselho": "responda sem demora"
+  },
+  "dia": {
+    "tema": "Novidade em movimento",
+    "observar": "Repare nas mensagens, visitas e convites que quebram a rotina de hoje.",
+    "conselho": "Dê o primeiro passo em algo que está parado por falta de iniciativa.",
+    "proximas24h": "Uma conversa ou um recado pode acelerar um assunto. Deixe espaço na agenda para responder com calma.",
+    "pergunta": "Que mensagem eu estou esperando receber e qual eu poderia enviar?"
+  },
+  "combinacoes": [
+    {
+      "com": 2,
+      "titulo": "Notícia de sorte",
+      "texto": "Chega um recado leve, com uma oportunidade pequena e bem-vinda. Aproveite logo, porque a janela costuma ser curta."
+    },
+    {
+      "com": 4,
+      "titulo": "Visita em casa",
+      "texto": "Alguém bate à porta ou surge uma novidade sobre a família ou o imóvel. A casa se movimenta para receber."
+    },
+    {
+      "com": 6,
+      "titulo": "Recado confuso",
+      "texto": "A informação vem incompleta ou ambígua. Peça confirmação antes de tirar conclusões."
+    },
+    {
+      "com": 8,
+      "titulo": "Aviso de encerramento",
+      "texto": "A notícia confirma que um ciclo terminou. Pode doer um pouco, mas acaba com a espera."
+    },
+    {
+      "com": 9,
+      "titulo": "Convite que alegra",
+      "texto": "Um convite, um elogio ou um presente chega para suavizar o dia. Bom sinal para encontros e celebrações."
+    },
+    {
+      "com": 13,
+      "titulo": "Notícia de começo",
+      "texto": "Fala de um início: um projeto que nasce, uma criança que visita ou, em perguntas sobre família, um anúncio de chegada."
+    },
+    {
+      "com": 21,
+      "titulo": "Resposta atrasada",
+      "texto": "O mensageiro encontra a montanha e precisa esperar. A notícia existe, mas depende de um obstáculo ser contornado."
+    },
+    {
+      "com": 24,
+      "titulo": "Mensagem de amor",
+      "texto": "Uma declaração ou alguém que chega mexendo com o coração. É um dos pares mais citados para romance novo."
+    },
+    {
+      "com": 25,
+      "titulo": "Proposta de compromisso",
+      "texto": "A novidade traz um acordo, um contrato ou um pedido. Pense no que você quer assumir antes do sim."
+    },
+    {
+      "com": 27,
+      "titulo": "Notícia por escrito",
+      "texto": "O recado vem em mensagem, e-mail ou documento. Leia até o fim e guarde o registro."
+    }
+  ]
+}

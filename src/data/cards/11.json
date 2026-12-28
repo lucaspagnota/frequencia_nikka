@@ -1,0 +1,103 @@
+{
+  "id": 11,
+  "nome": "O Chicote",
+  "nomeCurto": "Chicote",
+  "outrosNomes": [
+    "A Magia"
+  ],
+  "naipe": {
+    "valor": "Valete",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não, enquanto houver atrito. O assunto ainda vai se repetir até o padrão mudar.",
+  "palavrasChave": [
+    "conflito",
+    "repetição",
+    "discussão",
+    "disciplina",
+    "tensão"
+  ],
+  "essencia": "O Chicote fala de atrito que volta: a mesma briga, a mesma cobrança, o mesmo esforço. Mostra energia forte e mal direcionada. Quando você muda o padrão, essa energia vira disciplina e ação.",
+  "simbolo": "O chicote vai e volta. Pense no movimento repetido: ele pode ferir ou marcar o ritmo de um treino.",
+  "temas": {
+    "amor": "Discussões repetidas ou tensão forte entre desejo e irritação. Olhe para o padrão, e diante de qualquer agressão busque distância e ajuda.",
+    "trabalho": "Cobrança, retrabalho e disputa podem desgastar. Organize a rotina e leve o conflito para uma conversa objetiva.",
+    "dinheiro": "Gastos repetidos ou negociação tensa pedem disciplina. Descubra qual pequeno vazamento acontece todo mês.",
+    "saude": "O corpo pode sentir o excesso de tensão. Alterne esforço e repouso e procure ajuda se a dor ou a exaustão persistirem.",
+    "espiritual": "Mostra culpa e autocobrança que se repetem. Troque o castigo por uma prática constante e gentil."
+  },
+  "conselho": "Pare de responder do mesmo jeito. Mude uma peça do padrão e canalize a energia para algo útil.",
+  "sombra": "A raiva pode virar vício e a disciplina pode virar castigo. Defender-se não exige humilhar ninguém.",
+  "tempo": "Repetitivo: volta em ciclos curtos até ser resolvido.",
+  "pessoa": "Alguém intenso, crítico ou competitivo. No melhor lado, é um atleta, um treinador ou alguém muito disciplinado.",
+  "variacoes": "Conflito e discussão são a base comum. Muitos autores europeus e atuais incluem repetição, atividade física e sexualidade. Em parte da linha brasileira, a carta é chamada de A Magia e lida como demanda espiritual, leitura que este app apresenta como tradição, não como certeza.",
+  "compor": {
+    "sujeito": "um atrito repetido",
+    "qualidade": "com tensão e repetição",
+    "desfecho": "uma cobrança que volta até o padrão mudar",
+    "amor": "discussões recorrentes ou uma química tensa",
+    "trabalho": "pressão, retrabalho e disputa",
+    "conselho": "mude o jeito de reagir"
+  },
+  "dia": {
+    "tema": "Quebrar a repetição",
+    "observar": "Note a discussão ou o pensamento que volta sempre ao mesmo ponto.",
+    "conselho": "Gaste a tensão com movimento, organização ou uma conversa sem ataques.",
+    "proximas24h": "Uma provocação pode testar sua paciência. Demore um pouco mais para responder.",
+    "pergunta": "Que briga eu continuo alimentando sem perceber?"
+  },
+  "combinacoes": [
+    {
+      "com": 4,
+      "titulo": "Briga de família",
+      "texto": "O atrito se repete dentro de casa, muitas vezes pelo mesmo motivo. Combine uma regra clara em vez de discutir tudo outra vez."
+    },
+    {
+      "com": 6,
+      "titulo": "Conflito mal explicado",
+      "texto": "As pessoas brigam sem saber exatamente por quê. Esclareça a informação antes de defender uma posição."
+    },
+    {
+      "com": 7,
+      "titulo": "Provocação sutil",
+      "texto": "A tensão vem com indiretas ou jogo de interesse. Não entregue sua calma a quem procura reação."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim da disputa",
+      "texto": "Uma briga perde força e pode ser enterrada. Não reabra a ferida só para ter a última palavra."
+    },
+    {
+      "com": 12,
+      "titulo": "Conversa que inflama",
+      "texto": "A discussão cresce em conversas, áudios e fofocas. Reduza o número de vozes e fale com quem importa."
+    },
+    {
+      "com": 13,
+      "titulo": "Começo com atrito",
+      "texto": "Uma novidade pede limites, e uma situação infantil testa a paciência. Ensine sem humilhar."
+    },
+    {
+      "com": 15,
+      "titulo": "Luta por poder",
+      "texto": "Cobrança e autoridade medem forças. Busque apoio formal ou uma testemunha se a pressão passar do limite."
+    },
+    {
+      "com": 24,
+      "titulo": "Discussão de casal",
+      "texto": "O amor está presente, mas a mágoa se repete. Troque acusações por um pedido claro."
+    },
+    {
+      "com": 25,
+      "titulo": "Acordo em conflito",
+      "texto": "Um compromisso é motivo de cobrança constante. Revise o combinado para que ele deixe de punir."
+    },
+    {
+      "com": 34,
+      "titulo": "Tensão por dinheiro",
+      "texto": "Negociação ou despesa vira motivo de briga. Coloque os números na mesa e separe conta de afeto."
+    }
+  ]
+}

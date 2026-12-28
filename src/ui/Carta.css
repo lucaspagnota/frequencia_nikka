@@ -1,0 +1,102 @@
+/* Todas as medidas da carta são proporcionais à largura dela (cqi). */
+.carta {
+  position: relative; display: block; width: 100%; padding: 0;
+  background: none; border: 0; color: inherit; text-align: center;
+  user-select: none; -webkit-touch-callout: none;
+}
+.carta-g { max-width: 340px; }
+.carta-corpo { position: relative; display: block; width: 100%; aspect-ratio: 100 / 159; container-type: inline-size; }
+
+.carta-sombra {
+  position: absolute; inset: 0; border-radius: 6cqi;
+  box-shadow:
+    0 1px 2px rgb(var(--sombra-rgb) / calc(0.55 * var(--sombra-forca))),
+    0 4cqi 9cqi -1cqi rgb(var(--sombra-rgb) / calc(0.6 * var(--sombra-forca))),
+    0 10cqi 20cqi -4cqi rgb(var(--sombra-rgb) / calc(0.5 * var(--sombra-forca)));
+}
+.carta-giro { position: absolute; inset: 0; display: block; }
+.carta-face {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  padding: 3.6cqi 3.6cqi 0; border-radius: 6cqi; overflow: hidden;
+  background: var(--papel); color: var(--tinta);
+  /* fio de luz na borda do papel */
+  box-shadow: inset 0 0 0 0.5px rgb(255 252 240 / 0.9), inset 0 -0.7cqi 0 var(--papel-2);
+}
+
+/* Giro ------------------------------------------------------------------ */
+.carta-3d .carta-giro {
+  transform-style: preserve-3d;
+  transform: perspective(760cqi) rotateY(0deg);
+  transition: transform 720ms cubic-bezier(0.45, 0.05, 0.25, 1);
+}
+.carta-3d[data-virada] .carta-giro { transform: perspective(760cqi) rotateY(-180deg); }
+.carta-3d .carta-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.carta-tras { transform: rotateY(180deg); }
+@media (prefers-reduced-motion: reduce) {
+  .carta-3d .carta-giro, .carta-3d[data-virada] .carta-giro { transform: none; transition: none; }
+  .carta-tras { transform: none; opacity: 0; transition: opacity 220ms; }
+  .carta-3d[data-virada] .carta-tras { opacity: 1; }
+}
+
+/* Frente ---------------------------------------------------------------- */
+.carta-arte { position: relative; display: block; flex: none; aspect-ratio: 800 / 1160; border-radius: 3.4cqi; overflow: hidden; background: var(--papel-2); }
+.carta-arte img { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 260ms; }
+.carta-arte img[data-pronta] { opacity: 1; }
+.carta-numero {
+  --q: 3.2cqi;
+  position: absolute; left: 0; top: 0; min-width: 17cqi; padding: 0 3cqi 1.6cqi 1.4cqi;
+  background: var(--papel); border-bottom-right-radius: 5cqi;
+  font-family: var(--fonte-titulo); font-size: max(13px, 8.5cqi); line-height: 1.15; color: var(--tinta);
+}
+/* cantos internos arredondados: o papel "entra" na pintura */
+.carta-numero::before, .carta-numero::after {
+  content: ''; position: absolute; width: var(--q); height: var(--q);
+  background: radial-gradient(circle at 100% 100%, transparent calc(var(--q) - 0.5px), var(--papel) var(--q));
+}
+.carta-numero::before { left: 100%; top: 0; }
+.carta-numero::after { left: 0; top: 100%; }
+.carta-nome {
+  flex: 1; display: grid; place-items: center; min-height: 0;
+  font-family: var(--fonte-titulo); font-size: clamp(13px, 12.6cqi, 19px); line-height: 1; white-space: nowrap; color: var(--tinta);
+}
+.carta-g .carta-nome { font-size: clamp(13px, 9cqi, 30px); }
+.carta-g .carta-numero { font-size: max(13px, 7.4cqi); min-width: 14cqi; }
+
+/* Verso ----------------------------------------------------------------- */
+.carta-verso { position: absolute; inset: 3.6cqi; border-radius: 3.4cqi; overflow: hidden; background: #1c2148; display: grid; place-items: center; }
+.carta-verso img {
+  width: 103%; max-width: none; aspect-ratio: 800 / 1160;
+  mask-image: linear-gradient(transparent, #000 3%, #000 97%, transparent);
+}
+
+/* Provisória ------------------------------------------------------------ */
+.carta-provisoria { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; padding: 9cqi 9cqi 0; animation: surge 240ms; }
+.carta-provisoria svg { width: 100%; }
+.carta-numero-solto { position: absolute; left: 5cqi; top: 4cqi; font-family: var(--fonte-titulo); font-size: max(13px, 8.5cqi); line-height: 1.15; }
+.carta-g .carta-numero-solto { font-size: max(13px, 7.4cqi); }
+.carta-nome-grande { font-size: clamp(15px, 15.5cqi, 26px); }
+.carta-g .carta-nome-grande { font-size: clamp(15px, 13cqi, 42px); }
+@keyframes surge { from { opacity: 0; } }
+
+/* Miniatura (Grand Tableau, diário): some o nome, fica arte e número ------ */
+@container (max-width: 76px) {
+  .carta-frente .carta-nome { display: none; }
+  .carta-arte { flex: 1; aspect-ratio: auto; margin-bottom: 3.6cqi; }
+  .carta-numero { min-width: 0; padding: 0 5cqi 1cqi 2cqi; }
+  .carta-provisoria { padding: 26cqi 5cqi 0; }
+}
+
+/* Interação ------------------------------------------------------------- */
+.carta-legenda { position: relative; display: block; margin-top: 10px; font-size: 0.875rem; line-height: 1.3; color: var(--texto-suave); }
+button.carta { transition: transform 260ms var(--sai); }
+button.carta:active { transform: scale(0.97); }
+button.carta:disabled { opacity: 0.45; }
+button.carta:focus-visible { outline: none; }
+button.carta:focus-visible .carta-corpo { outline: 3px solid var(--texto); outline-offset: 3px; border-radius: 7px; }
+.carta-corpo::after {
+  content: ''; position: absolute; inset: -5px; border-radius: calc(6cqi + 5px); border: 3px solid var(--destaque);
+  opacity: 0; transform: scale(0.97); transition: opacity 160ms, transform 260ms var(--sai); pointer-events: none;
+}
+.carta[data-selecionada] .carta-corpo::after { opacity: 1; transform: none; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { button.carta:not(:disabled):hover { transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) { button.carta, button.carta:active { transform: none; transition: none; } }

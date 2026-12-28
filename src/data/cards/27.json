@@ -1,0 +1,104 @@
+{
+  "id": 27,
+  "nome": "A Carta",
+  "nomeCurto": "Carta",
+  "outrosNomes": [
+    "O Aviso"
+  ],
+  "naipe": {
+    "valor": "7",
+    "simbolo": "espadas"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "A resposta virá por mensagem ou documento. As cartas vizinhas mostram o conteúdo.",
+  "palavrasChave": [
+    "mensagem",
+    "documento",
+    "comunicação",
+    "aviso",
+    "conversa",
+    "registro"
+  ],
+  "essencia": "A Carta trata de tudo o que é escrito ou enviado: mensagens, e-mails, contratos e avisos. Ela traz informação, mas não diz se é boa ou ruim. A carta ao lado revela o tom do recado.",
+  "simbolo": "Um envelope fechado só cumpre seu papel quando alguém o abre. A imagem lembra que comunicar envolve enviar, receber e entender.",
+  "temas": {
+    "amor": "Uma mensagem pode aproximar ou esclarecer. Se a conversa ao vivo está difícil, tente escrever com calma.",
+    "trabalho": "Aparecem propostas, relatórios, currículo e respostas por escrito. Capriche na clareza e registre combinados.",
+    "dinheiro": "Fique de olho em boletos, recibos, extratos e pequenos documentos. Guarde os comprovantes.",
+    "saude": "Vale organizar exames, receitas e consultas. Para interpretar resultados, converse com um profissional.",
+    "espiritual": "Escrever ajuda a ouvir a si. Um diário, uma prece escrita ou um sinal simples pode trazer entendimento."
+  },
+  "conselho": "Escreva de forma clara, releia uma vez e só então envie.",
+  "sombra": "Palavras frias, mal-entendidos e excesso de mensagens sem conversa de verdade.",
+  "tempo": "Rápido: a informação já está a caminho.",
+  "pessoa": "Alguém comunicativo, que escreve bem ou trabalha com textos e documentos.",
+  "variacoes": "As escolas concordam em mensagem e documento. O Cavaleiro costuma trazer a notícia em movimento, enquanto A Carta mostra o conteúdo escrito. No Brasil ela também é chamada de O Aviso, com atenção especial às cartas que estão ao lado.",
+  "compor": {
+    "sujeito": "uma mensagem importante",
+    "qualidade": "com recado, texto ou documento",
+    "desfecho": "uma informação por escrito",
+    "amor": "conversa sincera e palavras bem escolhidas",
+    "trabalho": "documentos, propostas e registros",
+    "conselho": "registre tudo por escrito e com clareza"
+  },
+  "dia": {
+    "tema": "Comunicação clara",
+    "observar": "Repare no tom das mensagens que você envia e recebe.",
+    "conselho": "Responda aquilo que está pendente ou peça um esclarecimento.",
+    "proximas24h": "Um recado, documento ou resposta pode chegar.",
+    "pergunta": "Que mensagem eu preciso enviar, inclusive para mim?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Entrega rápida",
+      "texto": "A resposta chega logo, talvez por alguém que traz a notícia pessoalmente. Fique disponível."
+    },
+    {
+      "com": 6,
+      "titulo": "Mensagem confusa",
+      "texto": "O texto dá margem a dúvidas. Pergunte o que a pessoa quis dizer antes de reagir."
+    },
+    {
+      "com": 10,
+      "titulo": "Recado cortante",
+      "texto": "Um aviso seco ou uma resposta que encerra o assunto. Espere a emoção baixar para responder."
+    },
+    {
+      "com": 12,
+      "titulo": "Troca de mensagens",
+      "texto": "Muitas conversas, ligações e grupos. Filtre os ruídos e confirme o que importa."
+    },
+    {
+      "com": 19,
+      "titulo": "Documento oficial",
+      "texto": "Certidão, intimação, contrato ou resposta de instituição. Observe datas e exigências."
+    },
+    {
+      "com": 20,
+      "titulo": "Anúncio público",
+      "texto": "Convite, publicação ou comunicado para muita gente. Revise antes de divulgar."
+    },
+    {
+      "com": 24,
+      "titulo": "Palavras de amor",
+      "texto": "Declaração, pedido de perdão ou bilhete carinhoso. O gesto simples toca mais que o texto perfeito."
+    },
+    {
+      "com": 25,
+      "titulo": "Contrato no papel",
+      "texto": "Combinado formalizado, proposta ou documento de união. Entenda cada parte antes de assinar."
+    },
+    {
+      "com": 26,
+      "titulo": "Informação reservada",
+      "texto": "O conteúdo é sigiloso ou exige estudo. Compartilhe só com quem precisa saber."
+    },
+    {
+      "com": 34,
+      "titulo": "Boleto e pagamento",
+      "texto": "Cobrança, orçamento, recibo ou proposta financeira. Confira valores e datas."
+    }
+  ]
+}

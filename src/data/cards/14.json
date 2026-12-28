@@ -1,0 +1,103 @@
+{
+  "id": 14,
+  "nome": "A Raposa",
+  "nomeCurto": "Raposa",
+  "outrosNomes": [
+    "As Armadilhas"
+  ],
+  "naipe": {
+    "valor": "9",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não por enquanto. Alguma coisa não bate, então confira antes de confiar.",
+  "palavrasChave": [
+    "astúcia",
+    "cautela",
+    "estratégia",
+    "interesse próprio",
+    "desconfiança"
+  ],
+  "essencia": "A Raposa vê o que os outros deixam passar. Ela avisa que há interesse, erro ou estratégia em jogo e pede que você confira os fatos. Também pode mostrar sua esperteza para se proteger e resolver.",
+  "simbolo": "A raposa sobrevive pela atenção e pelo tempo certo. Ela lembra que nem todo caminho tranquilo está livre de armadilhas.",
+  "temas": {
+    "amor": "Algo pode não estar sendo dito, ou uma das partes pensa mais em si. Observe a coerência entre fala e atitude, sem acusar sem provas.",
+    "trabalho": "Fala de competência, improviso e política de escritório. Proteja suas ideias e confira cada detalhe.",
+    "dinheiro": "Atenção a promessas fáceis, taxas e letras pequenas. Pesquise antes de pagar e nunca decida sob pressão.",
+    "saude": "Quando algo não parece bem explicado, busque uma segunda opinião profissional. Escute seu instinto sem se autodiagnosticar.",
+    "espiritual": "Pede discernimento: nem todo guia merece sua confiança. Mantenha o senso crítico junto da fé."
+  },
+  "conselho": "Confie, mas confira. Use a inteligência para se proteger, não para passar por cima de alguém.",
+  "sombra": "Ver armadilha em tudo isola você. A esperteza também pode virar mentira, inclusive a que contamos para nós mesmas.",
+  "tempo": "Incerto: o momento parece bom, mas ainda não é o certo.",
+  "pessoa": "Alguém esperto, observador e independente. Pode ser um colega hábil ou uma pessoa que cuida demais dos próprios interesses.",
+  "variacoes": "As fontes antigas insistem em falsidade e astúcia, e a linha brasileira mantém o alerta de armadilha. Alguns autores atuais também leem a Raposa como trabalho e emprego, costume atribuído à escola francesa, embora a divisão por países seja discutida.",
+  "compor": {
+    "sujeito": "uma estratégia discreta",
+    "qualidade": "com um pé atrás e muita astúcia",
+    "desfecho": "uma necessidade de conferir cada detalhe",
+    "amor": "desconfiança e atitudes que precisam bater com as palavras",
+    "trabalho": "política interna, esperteza e atenção às entrelinhas",
+    "conselho": "confira os fatos antes de confiar"
+  },
+  "dia": {
+    "tema": "Atenção esperta",
+    "observar": "Note o detalhe que não combina com o resto da história.",
+    "conselho": "Releia, compare e pergunte antes de aceitar uma proposta.",
+    "proximas24h": "Algo pode parecer mais simples do que é. Um minuto de verificação evita dor de cabeça.",
+    "pergunta": "Estou sendo prudente ou vendo perigo onde não há?"
+  },
+  "combinacoes": [
+    {
+      "com": 6,
+      "titulo": "História mal contada",
+      "texto": "A neblina ajuda quem não quer ser claro. Peça provas e não preencha as lacunas sozinha."
+    },
+    {
+      "com": 7,
+      "titulo": "Esperteza dos dois lados",
+      "texto": "Todos escondem parte do jogo. Preserve seus limites e evite acordos feitos só de palavras."
+    },
+    {
+      "com": 10,
+      "titulo": "Armadilha desfeita",
+      "texto": "Uma decisão rápida corta a manobra ou revela o erro. Saia sem prolongar a disputa."
+    },
+    {
+      "com": 13,
+      "titulo": "Golpe na ingenuidade",
+      "texto": "Uma pessoa inexperiente precisa de orientação para não ser enganada. Explique o risco com paciência."
+    },
+    {
+      "com": 15,
+      "titulo": "Chefe estrategista",
+      "texto": "Poder e astúcia se unem, talvez em uma negociação. Entenda os interesses antes de enfrentar alguém maior."
+    },
+    {
+      "com": 18,
+      "titulo": "Amizade em teste",
+      "texto": "Há dúvida sobre a lealdade de alguém próximo. Observe a constância das atitudes antes de julgar."
+    },
+    {
+      "com": 24,
+      "titulo": "Afeto com interesse",
+      "texto": "O sentimento pode vir misturado com vantagem ou carência. Pergunte se existe cuidado dos dois lados."
+    },
+    {
+      "com": 26,
+      "titulo": "Pista escondida",
+      "texto": "A investigação mostra uma informação guardada ou incorreta. Confira fontes e guarde segredo até entender."
+    },
+    {
+      "com": 27,
+      "titulo": "Mensagem suspeita",
+      "texto": "Um texto, link ou documento pede verificação. Não envie dados nem assine por impulso."
+    },
+    {
+      "com": 34,
+      "titulo": "Oferta boa demais",
+      "texto": "Há esperteza perto do dinheiro. Compare preços, leia as condições e desconfie da pressa do vendedor."
+    }
+  ]
+}

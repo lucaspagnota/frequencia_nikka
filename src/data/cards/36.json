@@ -1,0 +1,104 @@
+{
+  "id": 36,
+  "nome": "A Cruz",
+  "nomeCurto": "Cruz",
+  "outrosNomes": [
+    "A Vitória"
+  ],
+  "naipe": {
+    "valor": "6",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "talvez",
+  "simNaoTexto": "Na leitura brasileira, sim depois do esforço. Na europeia, costuma pesar para o não.",
+  "palavrasChave": [
+    "provação",
+    "fé",
+    "dever",
+    "superação",
+    "propósito",
+    "aprendizado"
+  ],
+  "essencia": "A Cruz fala do peso que dá sentido à caminhada: deveres, provas e fé. Ela reconhece a dificuldade e aponta para o fim de uma etapa. Na tradição brasileira, é a vitória que chega depois do esforço.",
+  "simbolo": "A linha deitada lembra a vida na terra e a linha em pé lembra a ligação com algo maior. No cruzamento das duas está quem carrega, aprende e supera.",
+  "temas": {
+    "amor": "Pode haver sacrifício, saudade ou lição importante. O amor saudável divide o peso entre os dois.",
+    "trabalho": "Responsabilidade grande ou tarefa cansativa, com chance de conquista no final. Peça apoio e defina limites.",
+    "dinheiro": "Compromissos e dívidas exigem disciplina. Um plano realista transforma peso em etapa vencida.",
+    "saude": "Lembra que você não precisa carregar tudo. Descanse e procure profissionais e pessoas de confiança.",
+    "espiritual": "É a carta da fé, do propósito e das lições de vida. Uma prática espiritual pode dar sustento."
+  },
+  "conselho": "Pergunte quais pesos são seus de verdade. Carregue esses com fé e devolva os outros.",
+  "sombra": "Culpa, papel de vítima e sacrifício sem limite.",
+  "tempo": "No fim de um ciclo, quando a prova se completa.",
+  "pessoa": "Alguém de fé, muito responsável ou que passa por uma prova.",
+  "variacoes": "Aqui está a maior diferença entre as escolas. Na Europa, a Cruz costuma falar de sofrimento, fardo e destino, e os textos antigos dizem que, perto da pessoa, a fase difícil passa logo. No Brasil muita gente a chama de A Vitória e a lê como superação, embora nem todos os leitores brasileiros concordem. As cartas ao redor ajudam a definir o tom.",
+  "compor": {
+    "sujeito": "uma prova de fé e responsabilidade",
+    "qualidade": "com peso, fé e aprendizado",
+    "desfecho": "uma superação depois do esforço",
+    "amor": "uma lição sobre dar e dividir",
+    "trabalho": "responsabilidade grande com chance de conquista",
+    "conselho": "carregue só o que é seu"
+  },
+  "dia": {
+    "tema": "Fé e superação",
+    "observar": "Note os pesos que você carrega por amor, por dever ou por culpa.",
+    "conselho": "Peça ajuda em uma tarefa ou encerre um dever que não é mais seu.",
+    "proximas24h": "Uma responsabilidade pode exigir firmeza. Terminar uma etapa trará alívio.",
+    "pergunta": "Que lição esta dificuldade está me mostrando?"
+  },
+  "combinacoes": [
+    {
+      "com": 4,
+      "titulo": "Dever de família",
+      "texto": "Responsabilidades da casa pesam sobre alguém. Conversem para repartir cuidados e custos."
+    },
+    {
+      "com": 5,
+      "titulo": "Força para se cuidar",
+      "texto": "O cansaço pede fé, paciência e acompanhamento profissional. Uma rotina leve ajuda a recuperar o fôlego."
+    },
+    {
+      "com": 6,
+      "titulo": "Fé em meio à dúvida",
+      "texto": "O sentido da dificuldade ainda não está claro. Espere a névoa baixar e se apoie em quem confia."
+    },
+    {
+      "com": 8,
+      "titulo": "Encerramento de uma prova",
+      "texto": "Um ciclo pesado termina. Há despedida, mas também descanso depois da carga."
+    },
+    {
+      "com": 16,
+      "titulo": "Fé que orienta",
+      "texto": "A espiritualidade dá direção e esperança. O esforço se liga a um propósito maior."
+    },
+    {
+      "com": 21,
+      "titulo": "Subida exigente",
+      "texto": "Peso e obstáculo aparecem juntos. Vá por etapas e aceite apoio."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor posto à prova",
+      "texto": "O sentimento passa por sacrifício ou saudade. Vale perguntar se há reciprocidade."
+    },
+    {
+      "com": 25,
+      "titulo": "Compromisso pesado",
+      "texto": "Uma promessa exige muito. Honre o que tem sentido e renegocie o que machuca."
+    },
+    {
+      "com": 31,
+      "titulo": "Vitória depois da luta",
+      "texto": "A luz chega e o esforço é reconhecido. É uma combinação clara de superação."
+    },
+    {
+      "com": 33,
+      "titulo": "Alívio encontrado",
+      "texto": "A saída aparece e o fardo diminui. O que você aprendeu ajuda a abrir a porta."
+    }
+  ]
+}

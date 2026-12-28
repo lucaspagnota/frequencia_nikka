@@ -1,0 +1,104 @@
+{
+  "id": 3,
+  "nome": "O Navio",
+  "nomeCurto": "Navio",
+  "outrosNomes": [
+    "O Barco",
+    "O Mar"
+  ],
+  "naipe": {
+    "valor": "10",
+    "simbolo": "espadas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, mas o resultado vem de longe ou leva tempo. Prepare-se para a travessia.",
+  "palavrasChave": [
+    "viagem",
+    "distância",
+    "expansão",
+    "comércio",
+    "travessia"
+  ],
+  "essencia": "O Navio leva você para além do conhecido. Fala de viagens, distância, negócios e da vontade de crescer. A mudança é gradual: o porto some aos poucos antes que o destino apareça.",
+  "simbolo": "O navio só cumpre sua função quando deixa o cais. A imagem lembra que toda expansão pede uma despedida.",
+  "temas": {
+    "amor": "Pode indicar relação à distância, viagem a dois ou alguém de outro lugar. Também mostra sentimentos em travessia, ainda sem porto definido.",
+    "trabalho": "Favorece expansão, contatos distantes, comércio e mudança de rumo. Olhe para além do seu círculo habitual.",
+    "dinheiro": "O comércio e os projetos de longo prazo ganham força. O retorno demora, então planeje as despesas do percurso.",
+    "saude": "Sugere mudar de ares e respirar mais fundo. Um descanso longe da rotina pode renovar sua disposição.",
+    "espiritual": "É a viagem para dentro, guiada pela confiança no invisível. Permita que suas crenças amadureçam com novas experiências."
+  },
+  "conselho": "Solte a corda que prende você ao cais e planeje a rota. Vá, mas saiba o que quer encontrar.",
+  "sombra": "O desejo de partir pode ser fuga. Também há risco de viver esperando o destino e esquecer o presente.",
+  "tempo": "Demorado: semanas a meses, no ritmo de uma viagem.",
+  "pessoa": "Alguém viajante, inquieto, de outra cidade ou país. Pode ser também quem trabalha com transporte ou comércio.",
+  "variacoes": "Viagem e comércio aparecem em quase todas as escolas. No Brasil, o Navio costuma ser ligado a Iemanjá e a uma vida que avança bem. Nas leituras em inglês, ganham destaque a despedida e a distância.",
+  "compor": {
+    "sujeito": "uma travessia",
+    "qualidade": "com horizonte distante",
+    "desfecho": "uma expansão gradual",
+    "amor": "distância, saudade ou uma viagem que aproxima",
+    "trabalho": "contatos de longe e planos de crescimento",
+    "conselho": "trace a rota antes de partir"
+  },
+  "dia": {
+    "tema": "Horizontes maiores",
+    "observar": "Perceba o que chama você para longe da rotina: um lugar, um curso, um contato.",
+    "conselho": "Faça hoje uma pequena ação ligada a um plano distante.",
+    "proximas24h": "Um assunto de fora ou uma ideia de viagem pode ganhar espaço. Pesquise antes de se decidir.",
+    "pergunta": "Que porto eu preciso deixar para crescer?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Notícia de longe",
+      "texto": "Chega um recado de outra cidade ou de alguém distante. Ele pode apressar um plano de viagem."
+    },
+    {
+      "com": 4,
+      "titulo": "Partir ou voltar ao lar",
+      "texto": "Fala de deixar a casa, mudar para longe ou fazer uma viagem com destino familiar. A pergunta mostra qual delas."
+    },
+    {
+      "com": 5,
+      "titulo": "Viagem que revigora",
+      "texto": "O percurso traz bem-estar, raízes e tempo para respirar. Viagens ligadas à natureza ou à família combinam bem."
+    },
+    {
+      "com": 6,
+      "titulo": "Rota sem visibilidade",
+      "texto": "O plano existe, mas o destino está nebuloso. Confirme datas, documentos e intenções antes de embarcar."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim da viagem",
+      "texto": "Uma travessia se encerra ou um plano de partida é deixado de lado. Avalie se é cancelamento ou apenas chegada."
+    },
+    {
+      "com": 21,
+      "titulo": "Viagem adiada",
+      "texto": "Um obstáculo segura o embarque. Use a espera para revisar a rota e buscar alternativas."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor distante",
+      "texto": "Romance durante uma viagem ou com alguém que mora longe. O afeto cresce se houver conversa e planos concretos."
+    },
+    {
+      "com": 33,
+      "titulo": "Porta para o mundo",
+      "texto": "A expansão se confirma e a viagem abre uma solução importante. Bom par para estudos ou trabalho fora."
+    },
+    {
+      "com": 34,
+      "titulo": "Comércio que prospera",
+      "texto": "Negócios, vendas e clientes distantes entram em cena. É a dupla clássica das trocas comerciais."
+    },
+    {
+      "com": 35,
+      "titulo": "Porto seguro",
+      "texto": "A travessia chega a um lugar firme. O esforço de sair vira estabilidade, com trabalho ou morada mais duradouros."
+    }
+  ]
+}

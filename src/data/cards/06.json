@@ -1,0 +1,104 @@
+{
+  "id": 6,
+  "nome": "As Nuvens",
+  "nomeCurto": "Nuvens",
+  "outrosNomes": [
+    "A Nuvem",
+    "O Vento"
+  ],
+  "naipe": {
+    "valor": "Rei",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "talvez",
+  "simNaoTexto": "Talvez. Faltam informações, então espere o céu abrir antes de decidir.",
+  "palavrasChave": [
+    "confusão",
+    "dúvida",
+    "instabilidade",
+    "neblina",
+    "fase passageira"
+  ],
+  "essencia": "As Nuvens cobrem a vista. Mostram dúvida, mal-entendido e emoções instáveis, quando nada parece bem definido. O consolo é que nuvem passa: a carta fala de uma fase, não de um destino.",
+  "simbolo": "A imagem costuma ter um lado escuro e um lado claro. O sol continua atrás das nuvens, mesmo quando você não o vê.",
+  "temas": {
+    "amor": "Sinais trocados, inseguranças ou conversa pela metade. Antes de imaginar o pior, pergunte com clareza e escute.",
+    "trabalho": "Ordens confusas, mudanças sem explicação ou falta de direção. Registre combinados e peça informações por escrito.",
+    "dinheiro": "Os números ainda não estão claros. Adie compromissos grandes até entender todas as condições.",
+    "saude": "A mente pode estar cansada e pedir silêncio, sono e menos estímulos. Se o desconforto persistir, converse com um profissional.",
+    "espiritual": "A dúvida também faz parte do caminho. Recolha-se e deixe a intuição assentar antes de seguir uma resposta."
+  },
+  "conselho": "Não decida no meio da neblina. Busque fatos, durma sobre o assunto e olhe de novo.",
+  "sombra": "O perigo está em alimentar o medo com suposições. Também há quem use a confusão para adiar uma conversa necessária.",
+  "tempo": "Indefinido, de passagem. Algumas leituras apontam o outono.",
+  "pessoa": "Alguém instável, reservado ou confuso, que não deixa claro o que sente. Às vezes é apenas quem atravessa uma fase difícil.",
+  "variacoes": "Na leitura europeia clássica, importa o lado das nuvens: as cartas perto do lado escuro ficam mais pesadas, e as do lado claro indicam alívio. No Brasil, a carta fala de fase nebulosa e passageira, e algumas linhas a ligam a Iansã, senhora dos ventos.",
+  "compor": {
+    "sujeito": "uma fase de dúvida",
+    "qualidade": "com contornos ainda confusos",
+    "desfecho": "uma pausa para enxergar melhor",
+    "amor": "sinais trocados e necessidade de conversa clara",
+    "trabalho": "informações incompletas e rumos incertos",
+    "conselho": "espere o céu abrir antes de decidir"
+  },
+  "dia": {
+    "tema": "Dia de neblina",
+    "observar": "Perceba onde você está completando com imaginação aquilo que não sabe.",
+    "conselho": "Troque uma suposição por uma pergunta direta.",
+    "proximas24h": "Pode haver ruído nas conversas ou mudança de humor. Adie o que for definitivo, se puder.",
+    "pergunta": "O que eu sei de fato e o que estou apenas supondo?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Mensagem ambígua",
+      "texto": "A confusão traz um recado difícil de interpretar. Confirme a fonte e o sentido antes de responder."
+    },
+    {
+      "com": 7,
+      "titulo": "Clima de desconfiança",
+      "texto": "Há algo sinuoso por trás da dúvida. Observe os fatos com calma, sem acusar por impulso."
+    },
+    {
+      "com": 14,
+      "titulo": "Névoa e esperteza",
+      "texto": "A falta de clareza pode favorecer alguém. Leia as letras miúdas e proteja suas informações."
+    },
+    {
+      "com": 16,
+      "titulo": "Esperança encoberta",
+      "texto": "A direção existe, mas está difícil acreditar nela. Volte ao que você sonhava antes da dúvida."
+    },
+    {
+      "com": 21,
+      "titulo": "Dúvida que paralisa",
+      "texto": "A incerteza vira bloqueio. Resolva uma informação por vez para voltar a andar."
+    },
+    {
+      "com": 22,
+      "titulo": "Indecisão no caminho",
+      "texto": "Há caminhos demais e clareza de menos. Compare as opções no papel e evite escolher sob pressão."
+    },
+    {
+      "com": 24,
+      "titulo": "Coração confuso",
+      "texto": "O sentimento está misturado com medo ou lembranças. Dê nome ao que sente antes de cobrar uma resposta do outro."
+    },
+    {
+      "com": 26,
+      "titulo": "Verdade ainda oculta",
+      "texto": "Uma informação está guardada e aumenta a incerteza. Pesquise com paciência, sem inventar respostas."
+    },
+    {
+      "com": 31,
+      "titulo": "Céu que se abre",
+      "texto": "A confusão se dissipa e o que era dúvida ganha luz. Uma das saídas mais felizes desta carta."
+    },
+    {
+      "com": 33,
+      "titulo": "Solução à vista",
+      "texto": "Uma informação decisiva desfaz a neblina. Procure a pergunta certa, porque ela funciona como chave."
+    }
+  ]
+}

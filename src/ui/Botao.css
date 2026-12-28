@@ -1,0 +1,18 @@
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 11px 22px;
+  border: 0; border-radius: var(--raio); font-weight: 650; line-height: 1.2; text-align: center; text-decoration: none;
+  transition: background-color 160ms, scale 200ms var(--sai);
+}
+.botao-principal { background: var(--destaque); color: var(--sobre-destaque); }
+.botao-suave { background: var(--superficie2); color: var(--texto); }
+.botao-texto { background: transparent; color: var(--destaque); padding-inline: 12px; }
+.botao-largo { width: 100%; }
+.botao:disabled { background: var(--superficie); color: var(--texto-suave); }
+.botao-texto:disabled { background: transparent; opacity: 0.5; }
+.botao:focus-visible { border-radius: var(--raio); }
+@media (hover: hover) {
+  .botao-principal:not(:disabled):hover { background: color-mix(in oklab, var(--destaque) 88%, var(--texto)); }
+  .botao-suave:not(:disabled):hover { background: color-mix(in oklab, var(--superficie2) 90%, var(--texto)); }
+  .botao-texto:not(:disabled):hover { background: var(--superficie); }
+}
+@media (prefers-reduced-motion: no-preference) { .botao:not(:disabled):active { scale: 0.97; } }

@@ -1,0 +1,105 @@
+{
+  "id": 28,
+  "nome": "O Homem",
+  "nomeCurto": "Homem",
+  "outrosNomes": [
+    "O Cigano",
+    "O Cavalheiro"
+  ],
+  "naipe": {
+    "valor": "Ás",
+    "simbolo": "copas"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "A carta mostra uma pessoa, não um sim ou não. Veja as cartas ao redor.",
+  "palavrasChave": [
+    "consulente",
+    "pessoa importante",
+    "presença",
+    "ação",
+    "iniciativa",
+    "identidade"
+  ],
+  "essencia": "O Homem representa uma pessoa: você, se assim se identifica, ou alguém importante na questão. Pode ser parceiro, parente, amigo ou colega. As cartas ao redor contam o que essa pessoa pensa, sente e vive.",
+  "simbolo": "A figura humana no baralho funciona como um marcador que diz \"olhe para esta pessoa\". Repare para onde ela está virada e quais cartas tem à frente.",
+  "temas": {
+    "amor": "Pode ser você, a pessoa amada ou alguém que desperta interesse, em qualquer tipo de relação. As cartas próximas mostram a disposição dessa pessoa.",
+    "trabalho": "Destaca um colega, cliente ou chefia, ou pede que você tome a iniciativa. Observe quem conduz o assunto.",
+    "dinheiro": "A decisão financeira passa por alguém específico. Defina quem é responsável por cada parte.",
+    "saude": "O foco é a pessoa inteira: rotina, descanso e emoções. Procure um profissional sempre que algo preocupar.",
+    "espiritual": "Convida a assumir a própria história e a agir de acordo com seus valores."
+  },
+  "conselho": "Pergunte quem é a pessoa central desta história e qual parte cabe a você.",
+  "sombra": "Rigidez, pressa em resolver tudo sem ajuda ou foco excessivo em outra pessoa.",
+  "tempo": "Sem prazo próprio. O tempo vem das cartas próximas.",
+  "pessoa": "Você, se escolher esta carta para se representar, ou alguém importante na sua vida.",
+  "variacoes": "Na tradição, O Homem indica o consulente homem ou o parceiro de uma consulente. Hoje muitos leitores deixam a pessoa escolher a carta com que se identifica, e em relações entre pessoas do mesmo gênero O Homem e A Mulher podem representar qualquer dos dois. No Brasil também se diz O Cigano.",
+  "compor": {
+    "sujeito": "uma pessoa importante na questão",
+    "qualidade": "com influência de alguém próximo",
+    "desfecho": "uma atitude pessoal mais clara",
+    "amor": "alguém que se faz presente",
+    "trabalho": "um colega, cliente ou chefia em destaque",
+    "conselho": "tome a iniciativa que cabe a você"
+  },
+  "dia": {
+    "tema": "Presença e atitude",
+    "observar": "Note quem ocupa seus pensamentos e que papel você assume perto dessa pessoa.",
+    "conselho": "Tome uma iniciativa que só depende de você.",
+    "proximas24h": "Alguém importante pode aparecer, ligar ou influenciar uma decisão.",
+    "pergunta": "Como eu quero me posicionar nesta situação?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Alguém em movimento",
+      "texto": "Essa pessoa chega, volta ou traz novidade. Pode ser alguém dinâmico que muda o ritmo dos seus dias."
+    },
+    {
+      "com": 7,
+      "titulo": "Pessoa complexa",
+      "texto": "Alguém sedutor, inteligente ou difícil de decifrar. Observe as intenções sem julgar depressa."
+    },
+    {
+      "com": 14,
+      "titulo": "Alguém cauteloso",
+      "texto": "A pessoa protege os próprios interesses ou trabalha com estratégia. Peça clareza sobre o que ela quer."
+    },
+    {
+      "com": 15,
+      "titulo": "Figura de força",
+      "texto": "Chefe, protetor ou alguém de presença marcante. O apoio é bom quando não vira controle."
+    },
+    {
+      "com": 18,
+      "titulo": "Amigo leal",
+      "texto": "Alguém confiável, de atitudes constantes. A relação cresce sobre amizade."
+    },
+    {
+      "com": 19,
+      "titulo": "Pessoa reservada",
+      "texto": "Alguém distante, sério ou ligado a uma instituição. Dê espaço e fale de forma direta."
+    },
+    {
+      "com": 24,
+      "titulo": "Pessoa apaixonada",
+      "texto": "Alguém movido pelo afeto, disposto a demonstrar o que sente. Bom sinal para relações."
+    },
+    {
+      "com": 25,
+      "titulo": "Alguém comprometido",
+      "texto": "A pessoa tem um vínculo, um contrato ou quer assumir um. Esclareça a situação antes de criar expectativas."
+    },
+    {
+      "com": 29,
+      "titulo": "Encontro de duas pessoas",
+      "texto": "A relação entre os dois fica no centro da leitura. Veja quais cartas estão entre eles."
+    },
+    {
+      "com": 31,
+      "titulo": "Pessoa radiante",
+      "texto": "Alguém confiante, em boa fase e que anima quem está perto. O sucesso atrai atenção."
+    }
+  ]
+}

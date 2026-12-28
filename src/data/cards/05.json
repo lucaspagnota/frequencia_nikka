@@ -1,0 +1,103 @@
+{
+  "id": 5,
+  "nome": "A Árvore",
+  "nomeCurto": "Árvore",
+  "outrosNomes": [
+    "A Árvore da Vida"
+  ],
+  "naipe": {
+    "valor": "7",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, mas devagar. O que é cuidado com constância cria raiz.",
+  "palavrasChave": [
+    "crescimento",
+    "raízes",
+    "vitalidade",
+    "paciência",
+    "ancestralidade"
+  ],
+  "essencia": "A Árvore fala do que cresce devagar e dura. Mostra vitalidade, raízes familiares e ligação profunda com a vida. Quando aparece, o assunto precisa de tempo, cuidado e paciência.",
+  "simbolo": "Raiz embaixo, tronco no meio, copa em cima: passado, presente e futuro em um só corpo. Uma árvore não cresce porque alguém a puxa.",
+  "temas": {
+    "amor": "Vínculo profundo, que amadurece com convivência. Pode mostrar um laço antigo ou a sensação de já conhecer a pessoa.",
+    "trabalho": "Carreira construída passo a passo, com experiência que se acumula. Resultados sólidos vêm da constância.",
+    "dinheiro": "Favorece poupança e investimentos de crescimento gradual. Evite mexer na semente antes que ela brote.",
+    "saude": "É a carta ligada à vitalidade e pede atenção ao corpo como um todo. Observe descanso e hábitos e procure um profissional se algo preocupar.",
+    "espiritual": "Conecta você à natureza, aos ancestrais e à própria fé. Práticas simples e regulares fortalecem suas raízes."
+  },
+  "conselho": "Dê tempo ao que você plantou e cuide todos os dias. Constância vale mais do que intensidade.",
+  "sombra": "A paciência pode virar imobilidade. Raízes também prendem quando o passado decide tudo por você.",
+  "tempo": "Lento: de nove meses a um ano, ou mais.",
+  "pessoa": "Alguém calmo, enraizado, ligado à natureza ou à cura. Pode ser também uma pessoa da sua ancestralidade.",
+  "variacoes": "Na leitura europeia por distância, a Árvore perto da pessoa pede atenção à saúde, e longe indica bem-estar. No Brasil, ela costuma ser vista de forma mais positiva: fartura, fé e vigor, com ligação frequente a Oxóssi.",
+  "compor": {
+    "sujeito": "um crescimento profundo",
+    "qualidade": "em ritmo lento e com raízes firmes",
+    "desfecho": "um amadurecimento duradouro",
+    "amor": "um vínculo que cresce com tempo e cuidado",
+    "trabalho": "uma construção paciente, de longo prazo",
+    "conselho": "cultive com constância"
+  },
+  "dia": {
+    "tema": "Crescer com calma",
+    "observar": "Note como seu corpo e sua energia respondem ao ritmo do dia.",
+    "conselho": "Faça uma pausa ao ar livre ou retome um hábito que nutre você.",
+    "proximas24h": "O avanço pode ser discreto. Um pequeno cuidado repetido hoje vale mais que uma grande promessa.",
+    "pergunta": "O que em minha vida precisa de tempo, e não de pressa?"
+  },
+  "combinacoes": [
+    {
+      "com": 30,
+      "titulo": "Maturidade serena",
+      "texto": "O crescimento chega a um ponto de paz e experiência. Bom par para sabedoria dos mais velhos e escolhas feitas sem pressa."
+    },
+    {
+      "com": 4,
+      "titulo": "Raízes da família",
+      "texto": "Histórias antigas, herança afetiva e uma casa bem plantada. O passado familiar explica parte do presente."
+    },
+    {
+      "com": 6,
+      "titulo": "Energia oscilante",
+      "texto": "O bem-estar parece difícil de entender. Evite adivinhar: descanse, observe seus sinais e busque orientação profissional se precisar."
+    },
+    {
+      "com": 8,
+      "titulo": "Pausa para se cuidar",
+      "texto": "Pede recolhimento e respeito ao cansaço. Encerrar um hábito desgastante pode ser o começo da recuperação, com apoio profissional quando necessário."
+    },
+    {
+      "com": 9,
+      "titulo": "Bem-estar que floresce",
+      "texto": "A vitalidade melhora com cuidado, beleza e gentileza. Bom momento para tratar você mesma com carinho."
+    },
+    {
+      "com": 10,
+      "titulo": "Poda necessária",
+      "texto": "Um corte preciso preserva o que é vital, como abandonar um excesso. Se a pergunta for sobre o corpo, conte com avaliação profissional."
+    },
+    {
+      "com": 16,
+      "titulo": "Recuperação e fé",
+      "texto": "A esperança ajuda a renovar as forças. Par muito citado para cura emocional e caminho espiritual."
+    },
+    {
+      "com": 23,
+      "titulo": "Desgaste das raízes",
+      "texto": "Preocupações pequenas consomem energia aos poucos. Identifique o que rói seu descanso e reduza a carga."
+    },
+    {
+      "com": 24,
+      "titulo": "Laço profundo",
+      "texto": "Amor com raiz, capaz de atravessar estações. O sentimento cresce na presença e na paciência."
+    },
+    {
+      "com": 35,
+      "titulo": "Estabilidade cultivada",
+      "texto": "Hábitos firmes sustentam o bem-estar e o crescimento. O resultado demora, mas permanece."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": 35,
+  "nome": "A Âncora",
+  "nomeCurto": "Âncora",
+  "outrosNomes": [
+    "A Segurança"
+  ],
+  "naipe": {
+    "valor": "9",
+    "simbolo": "espadas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com firmeza e perseverança. O resultado tende a durar.",
+  "palavrasChave": [
+    "estabilidade",
+    "segurança",
+    "perseverança",
+    "trabalho",
+    "esperança",
+    "permanência"
+  ],
+  "essencia": "A Âncora fala de chegar a um porto seguro e permanecer. Traz estabilidade, constância e objetivos de longo prazo. Também pergunta se a firmeza vem de uma escolha ou só do hábito.",
+  "simbolo": "A âncora segura o barco na tempestade, mas precisa ser levantada para a viagem continuar. Segurança e movimento têm cada um a sua hora.",
+  "temas": {
+    "amor": "Relação estável, fiel e feita para durar. Verifiquem se existe carinho vivo além do costume.",
+    "trabalho": "Emprego firme, rotina e metas que pedem dedicação. O esforço constante rende.",
+    "dinheiro": "Favorece segurança, reserva e investimento conservador. Pense em prazos longos.",
+    "saude": "Constância é a palavra: sono, alimentação e movimento em ritmo possível. Mantenha o acompanhamento profissional.",
+    "espiritual": "Representa esperança e fé que sustentam nos dias difíceis. Volte às práticas que lhe dão chão."
+  },
+  "conselho": "Firme-se no que é essencial e continue, um dia de cada vez.",
+  "sombra": "Apego, acomodação e medo de sair do lugar conhecido.",
+  "tempo": "Longo prazo, com permanência.",
+  "pessoa": "Alguém confiável, constante, trabalhador ou resistente a mudanças.",
+  "variacoes": "Os textos antigos a ligam a bons negócios no mar e amor fiel. Hoje predominam estabilidade e esperança, e alguns leitores, sobretudo em métodos de língua alemã, a usam como carta de trabalho. No Brasil também se diz A Segurança, com o alerta para atrasos ou prisão quando há cartas difíceis.",
+  "compor": {
+    "sujeito": "uma base segura",
+    "qualidade": "com firmeza e permanência",
+    "desfecho": "uma estabilidade duradoura",
+    "amor": "fidelidade, constância e segurança",
+    "trabalho": "emprego firme e metas de longo prazo",
+    "conselho": "persista no que tem fundamento"
+  },
+  "dia": {
+    "tema": "Firmeza",
+    "observar": "Repare no que dá chão a você e no que apenas impede seu movimento.",
+    "conselho": "Repita um hábito bom, mesmo em versão pequena.",
+    "proximas24h": "Um assunto de trabalho ou compromisso antigo pode se firmar.",
+    "pergunta": "Isto me sustenta ou me prende?"
+  },
+  "combinacoes": [
+    {
+      "com": 3,
+      "titulo": "Porto e partida",
+      "texto": "Viagem com destino seguro ou trabalho ligado a lugares distantes. Também pergunta se é hora de levantar âncora."
+    },
+    {
+      "com": 4,
+      "titulo": "Lar seguro",
+      "texto": "Casa estável, raízes e imóvel que permanece. A família serve de porto."
+    },
+    {
+      "com": 5,
+      "titulo": "Raízes profundas",
+      "texto": "Constância traz bem-estar e crescimento. O processo é lento e sólido."
+    },
+    {
+      "com": 10,
+      "titulo": "Âncora solta",
+      "texto": "Uma estabilidade é cortada de repente. Reorganize a base e aceite o movimento."
+    },
+    {
+      "com": 15,
+      "titulo": "Segurança material",
+      "texto": "Proteção, patrimônio ou apoio de alguém forte. Boa estrutura para manter."
+    },
+    {
+      "com": 17,
+      "titulo": "Hora de zarpar",
+      "texto": "Mudança em algo que parecia fixo, como casa ou trabalho. Avance com planejamento."
+    },
+    {
+      "com": 21,
+      "titulo": "Parado no porto",
+      "texto": "Firmeza demais vira bloqueio. Examine se insistir ainda faz sentido."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor constante",
+      "texto": "Fidelidade e sentimento que permanece. O carinho cotidiano sustenta a relação."
+    },
+    {
+      "com": 25,
+      "titulo": "Compromisso firme",
+      "texto": "Contrato longo, casamento estável ou emprego seguro. Avalie se as condições continuam boas."
+    },
+    {
+      "com": 34,
+      "titulo": "Trabalho que rende",
+      "texto": "Negócio sólido e renda regular. O lucro cresce com persistência."
+    }
+  ]
+}

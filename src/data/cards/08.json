@@ -1,0 +1,103 @@
+{
+  "id": 8,
+  "nome": "O Caixão",
+  "nomeCurto": "Caixão",
+  "outrosNomes": [
+    "As Perdas"
+  ],
+  "naipe": {
+    "valor": "9",
+    "simbolo": "ouros"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não, ou não mais desta forma. Algo precisa terminar antes de recomeçar.",
+  "palavrasChave": [
+    "fim de ciclo",
+    "encerramento",
+    "luto simbólico",
+    "pausa",
+    "renovação"
+  ],
+  "essencia": "O Caixão marca o fim de um ciclo. Um hábito, uma fase ou uma expectativa chega ao limite e precisa ser guardada. Ele não anuncia morte: pede despedida, silêncio e espaço para o novo.",
+  "simbolo": "Um caixão fecha e guarda. Pense também na semente, que desaparece debaixo da terra antes de brotar.",
+  "temas": {
+    "amor": "Uma fase da relação se encerra: pode ser um padrão, uma mágoa ou o próprio vínculo. A honestidade ajuda a entender o que ainda vive.",
+    "trabalho": "Projeto, função ou modo de trabalhar perdeu a força. Feche pendências com cuidado e guarde o aprendizado.",
+    "dinheiro": "Período de contenção: corte o que já não faz sentido e evite novos riscos. Reorganizar agora protege o recomeço.",
+    "saude": "Pede descanso e atenção ao cansaço acumulado. Não é diagnóstico; se algo preocupa você, busque um profissional.",
+    "espiritual": "Convida ao recolhimento e ao desapego. Um pequeno ritual de despedida pode ajudar a honrar o que passou."
+  },
+  "conselho": "Deixe terminar o que já terminou. Despeça-se com respeito e não apresse o próximo começo.",
+  "sombra": "A dificuldade é se agarrar ao que acabou, ou se fechar na tristeza. Peça companhia se o peso ficar grande.",
+  "tempo": "Lento ou parado, até o ciclo se completar.",
+  "pessoa": "Alguém reservado, triste ou em período de luto e transformação. Também pode ser alguém que saiu da sua história.",
+  "variacoes": "Fim, perda e transformação aparecem em todas as escolas. Textos antigos e algumas apostilas são duros e falam em doença grave; este app prefere fim de ciclo e pausa. No Brasil, a carta também pode lembrar os ancestrais e o que ficou no passado.",
+  "compor": {
+    "sujeito": "um ciclo no fim",
+    "qualidade": "em clima de encerramento",
+    "desfecho": "um fechamento que abre espaço ao novo",
+    "amor": "uma fase que se despede e pede honestidade",
+    "trabalho": "um projeto ou uma forma de trabalhar no limite",
+    "conselho": "deixe ir o que já se completou"
+  },
+  "dia": {
+    "tema": "Encerrar com respeito",
+    "observar": "Veja o que você continua carregando por hábito, mesmo sem sentido.",
+    "conselho": "Feche uma pendência ou jogue fora algo que guarda uma fase antiga.",
+    "proximas24h": "O dia pode pedir menos barulho e mais recolhimento. Descanse sem culpa.",
+    "pergunta": "De que fase já encerrada eu ainda não me despedi?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Fim da espera",
+      "texto": "Depois do encerramento, uma notícia põe a vida em movimento. O silêncio começa a se romper."
+    },
+    {
+      "com": 4,
+      "titulo": "Fase da casa termina",
+      "texto": "Um ciclo doméstico se encerra, como sair de um imóvel ou mudar costumes familiares. Honre as lembranças antes de fechar a porta."
+    },
+    {
+      "com": 5,
+      "titulo": "Renovar a energia",
+      "texto": "O corpo e a vida pedem descanso e reorganização. Procure cuidado profissional quando necessário e respeite o próprio tempo."
+    },
+    {
+      "com": 10,
+      "titulo": "Corte definitivo",
+      "texto": "Um final rápido e sem rodeios. Pode assustar, mas evita que o desgaste continue."
+    },
+    {
+      "com": 13,
+      "titulo": "Fim que vira começo",
+      "texto": "Depois do fechamento, algo pequeno nasce. Proteja essa novidade como se cuida de um broto."
+    },
+    {
+      "com": 17,
+      "titulo": "Transformação profunda",
+      "texto": "O ciclo antigo termina para uma mudança real acontecer. O alívio pode chegar junto com a saudade."
+    },
+    {
+      "com": 24,
+      "titulo": "Luto do coração",
+      "texto": "Um sentimento muda ou se despede. Acolha a tristeza sem concluir que o amor acabou para sempre."
+    },
+    {
+      "com": 25,
+      "titulo": "Fim de acordo",
+      "texto": "Um contrato, promessa ou vínculo se completa. Releia as condições e encerre com clareza."
+    },
+    {
+      "com": 31,
+      "titulo": "Luz depois do fim",
+      "texto": "A tristeza dá lugar a energia e confiança. O encerramento prova ser um passo para viver melhor."
+    },
+    {
+      "com": 34,
+      "titulo": "Prejuízo a conter",
+      "texto": "Um fluxo de dinheiro se interrompe ou um gasto pesa. Revise as contas e encerre o que não dá retorno."
+    }
+  ]
+}

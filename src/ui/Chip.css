@@ -1,0 +1,11 @@
+.chip {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 8px 16px; border: 0; border-radius: 22px;
+  background: var(--superficie); color: var(--texto); font-size: 0.9375rem; font-weight: 550; line-height: 1.2; white-space: nowrap;
+  transition: background-color 160ms, color 160ms;
+}
+button.chip > svg { color: var(--cor-tema, var(--texto-suave)); }
+button.chip[aria-pressed='true'] { background: var(--cor-tema, var(--destaque)); color: var(--sobre-destaque); }
+button.chip[aria-pressed='true'] > svg { color: inherit; }
+button.chip:focus-visible { border-radius: 22px; }
+.chip-etiqueta { min-height: 0; padding: 6px 13px; border-radius: 9px; background: var(--fundo-tema, var(--superficie2)); white-space: normal; }
+@media (hover: hover) { button.chip[aria-pressed='false']:hover { background: var(--superficie2); } }

@@ -1,0 +1,105 @@
+{
+  "id": 30,
+  "nome": "Os Lírios",
+  "nomeCurto": "Lírios",
+  "outrosNomes": [
+    "O Lírio",
+    "Os Rios"
+  ],
+  "naipe": {
+    "valor": "Rei",
+    "simbolo": "espadas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com calma. O resultado amadurece no próprio tempo.",
+  "palavrasChave": [
+    "paz",
+    "maturidade",
+    "harmonia",
+    "sabedoria",
+    "pureza",
+    "sensualidade"
+  ],
+  "essencia": "Os Lírios trazem serenidade, experiência e valores firmes. Falam de paz construída com o tempo, de família e de respeito. Em algumas escolas, também falam de prazer e sensualidade madura.",
+  "simbolo": "O lírio une a flor clara, ligada à pureza, e um perfume marcante, ligado aos sentidos. Por isso a carta reúne virtude e desejo na mesma imagem.",
+  "temas": {
+    "amor": "Relação tranquila, madura e respeitosa. Também pode falar de intimidade vivida com confiança e consentimento.",
+    "trabalho": "Experiência e ética contam a seu favor. Pode envolver um mentor, carreira longa ou aposentadoria.",
+    "dinheiro": "Favorece reserva, patrimônio e decisões sem pressa. Conselhos de quem tem experiência ajudam.",
+    "saude": "Pede descanso, serenidade e um ritmo gentil com o corpo. Acompanhamento profissional regular traz tranquilidade.",
+    "espiritual": "É uma carta de paz interior, bênção e ancestralidade. Pequenos rituais de silêncio combinam com ela."
+  },
+  "conselho": "Escolha a resposta que preserva sua paz e seus valores, mesmo que demore um pouco mais.",
+  "sombra": "Passividade, moralismo e frieza. Evitar conflitos a ponto de engolir o que precisa ser dito.",
+  "tempo": "Lento. Muitos leitores europeus associam ao inverno.",
+  "pessoa": "Alguém maduro, sereno ou mais velho, como um pai, uma mãe, avós ou um mentor.",
+  "variacoes": "É uma das cartas que mais mudam. Os textos antigos falam de vida virtuosa, e leituras europeias posteriores acrescentam maturidade, inverno e, para parte dos autores, sensualidade. No Brasil prevalecem paz, pureza e harmonia, e a carta também aparece como Os Rios, ligada em algumas casas a Oxum.",
+  "compor": {
+    "sujeito": "uma paz construída com o tempo",
+    "qualidade": "com calma e maturidade",
+    "desfecho": "um período de harmonia",
+    "amor": "serenidade, respeito e intimidade",
+    "trabalho": "experiência, ética e apoio de um mentor",
+    "conselho": "aja com calma e fidelidade aos seus valores"
+  },
+  "dia": {
+    "tema": "Serenidade",
+    "observar": "Perceba o que tira sua paz e o que a devolve.",
+    "conselho": "Fale mais baixo, ande mais devagar e escolha uma discussão para deixar passar.",
+    "proximas24h": "Um momento tranquilo ou o conselho de alguém experiente pode ajudar.",
+    "pergunta": "O que muda quando eu escolho a paz sem me calar?"
+  },
+  "combinacoes": [
+    {
+      "com": 2,
+      "titulo": "Prazer simples",
+      "texto": "Alegria leve, descanso e pequenos agrados. Aproveite sem transformar em tarefa."
+    },
+    {
+      "com": 4,
+      "titulo": "Paz no lar",
+      "texto": "Casa harmoniosa, família madura e respeito entre gerações. Bom para resolver assuntos antigos."
+    },
+    {
+      "com": 5,
+      "titulo": "Vida em equilíbrio",
+      "texto": "Bem-estar cultivado com constância. Ritmo regular, natureza e sono formam a base."
+    },
+    {
+      "com": 10,
+      "titulo": "Paz interrompida",
+      "texto": "Uma decisão brusca mexe com a harmonia. Responda com maturidade e proteja o essencial."
+    },
+    {
+      "com": 11,
+      "titulo": "Calma na tensão",
+      "texto": "Discussão ou desejo intenso testa seus limites. Combine as regras com clareza e respeito."
+    },
+    {
+      "com": 15,
+      "titulo": "Proteção de quem viveu",
+      "texto": "Uma pessoa madura e forte oferece amparo. O conselho vem com firmeza e carinho."
+    },
+    {
+      "com": 16,
+      "titulo": "Paz inspirada",
+      "texto": "Serenidade para ouvir a intuição. Projetos espirituais e criativos ganham clareza."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor maduro",
+      "texto": "Sentimento profundo, sem pressa e com cumplicidade. Ternura e desejo podem caminhar juntos."
+    },
+    {
+      "com": 34,
+      "titulo": "Patrimônio tranquilo",
+      "texto": "Reserva, aposentadoria ou dinheiro bem administrado. O ganho vem de anos de cuidado."
+    },
+    {
+      "com": 36,
+      "titulo": "Fé e virtude",
+      "texto": "Valores sustentam você em um período exigente. Cuide para que o dever não vire culpa."
+    }
+  ]
+}

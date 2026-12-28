@@ -1,0 +1,104 @@
+{
+  "id": 16,
+  "nome": "As Estrelas",
+  "nomeCurto": "Estrelas",
+  "outrosNomes": [
+    "A Estrela",
+    "A Sorte"
+  ],
+  "naipe": {
+    "valor": "6",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim. Siga a direção que inspira você e mantenha a confiança.",
+  "palavrasChave": [
+    "esperança",
+    "direção",
+    "inspiração",
+    "espiritualidade",
+    "desejo"
+  ],
+  "essencia": "As Estrelas mostram direção no escuro. Trazem esperança, inspiração e proteção espiritual, com chance de realizar desejos. Elas iluminam o rumo, mas quem caminha é você.",
+  "simbolo": "Navegantes liam o céu para encontrar o caminho. A estrela está distante, mas ajuda você a saber para onde ir.",
+  "temas": {
+    "amor": "Sintonia, sonhos em comum e fé no encontro. Cuide para amar a pessoa real, não apenas a ideia dela.",
+    "trabalho": "Talento e reconhecimento ganham brilho. Favorece arte, internet, pesquisa e projetos com visão de futuro.",
+    "dinheiro": "Perspectiva boa para planos bem desenhados. Transforme a inspiração em metas e valores concretos.",
+    "saude": "Traz serenidade e esperança para a recuperação das forças. Dormir bem e manter os cuidados profissionais fazem parte do caminho.",
+    "espiritual": "É uma das cartas mais luminosas para intuição e guia. Reze, medite ou contemple o céu para reencontrar o rumo."
+  },
+  "conselho": "Escolha uma estrela, ou seja, uma direção, e dê um passo até ela. Confie sem deixar de agir.",
+  "sombra": "O brilho pode levar à fantasia e à dispersão. Ter muitos sonhos ao mesmo tempo também confunde.",
+  "tempo": "À noite ou em um prazo longo, com sinais no caminho.",
+  "pessoa": "Alguém inspirador, sensível, talentoso ou conhecido. Pode ser um artista, um guia ou uma pessoa ligada à espiritualidade.",
+  "variacoes": "Esperança e orientação são comuns às escolas. No Brasil, ganham força a boa sorte, o carisma e a proteção. Leituras europeias atuais acrescentam ciência, tecnologia e redes, pela ideia de muitos pontos ligados.",
+  "compor": {
+    "sujeito": "uma esperança clara",
+    "qualidade": "com brilho e direção",
+    "desfecho": "um rumo inspirador",
+    "amor": "sintonia, sonhos em comum e confiança",
+    "trabalho": "talento visto e metas com visão de futuro",
+    "conselho": "siga a direção que inspira você"
+  },
+  "dia": {
+    "tema": "Luz para o caminho",
+    "observar": "Perceba as ideias e coincidências que lembram seus sonhos.",
+    "conselho": "Escreva um desejo e escolha um passo possível para hoje.",
+    "proximas24h": "Uma inspiração pode mostrar a direção certa. Reserve um momento quieto para escutá-la.",
+    "pergunta": "Que sonho ainda guia minhas escolhas?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Boa notícia inspirada",
+      "texto": "Uma mensagem renova a esperança e aponta o próximo passo. Aja enquanto a motivação está viva."
+    },
+    {
+      "com": 32,
+      "titulo": "Céu da intuição",
+      "texto": "Sonhos, sensibilidade e imaginação ficam mais fortes à noite. Anote o que sentir e confie, sem se perder em devaneios."
+    },
+    {
+      "com": 5,
+      "titulo": "Serenidade que renova",
+      "texto": "Esperança e vitalidade se apoiam no tempo. É um par tradicional de recuperação, sem dispensar cuidados profissionais."
+    },
+    {
+      "com": 6,
+      "titulo": "Fé sob nuvens",
+      "texto": "O sonho perde nitidez por causa da dúvida. Descanse e volte a olhar para o que é essencial."
+    },
+    {
+      "com": 21,
+      "titulo": "Meta distante",
+      "texto": "O desejo encontra um grande obstáculo. Divida a subida em etapas para não desistir do céu."
+    },
+    {
+      "com": 22,
+      "titulo": "Escolha guiada",
+      "texto": "Há mais de um caminho, e seus valores servem de bússola. Prefira o que aproxima você do sonho."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor inspirado",
+      "texto": "Afeto com sintonia de alma e planos em comum. Leve a poesia também para os gestos diários."
+    },
+    {
+      "com": 31,
+      "titulo": "Sucesso luminoso",
+      "texto": "Direção e energia se juntam em uma conquista visível. Um dos pares mais favoráveis do baralho."
+    },
+    {
+      "com": 33,
+      "titulo": "Desejo realizado",
+      "texto": "A inspiração encontra a solução. Você entende o que quer e a porta certa se abre."
+    },
+    {
+      "com": 34,
+      "titulo": "Prosperidade à vista",
+      "texto": "Bons planos podem atrair recursos e fluxo. Una criatividade, organização e constância."
+    }
+  ]
+}

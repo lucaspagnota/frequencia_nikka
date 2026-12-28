@@ -1,0 +1,5 @@
+.progresso { width: 100%; max-width: 560px; }
+.progresso-texto { display: flex; justify-content: space-between; gap: var(--e3); font-size: 0.9375rem; font-weight: 550; }
+.progresso-texto > :last-child { color: var(--texto-suave); font-weight: 400; }
+.progresso svg { width: 100%; }
+.progresso svg path { transition: fill 400ms, stroke-dasharray 500ms var(--sai); }

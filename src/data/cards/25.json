@@ -1,0 +1,105 @@
+{
+  "id": 25,
+  "nome": "O Anel",
+  "nomeCurto": "Anel",
+  "outrosNomes": [
+    "A Aliança",
+    "As Alianças"
+  ],
+  "naipe": {
+    "valor": "Ás",
+    "simbolo": "paus"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, desde que haja compromisso dos dois lados.",
+  "palavrasChave": [
+    "compromisso",
+    "aliança",
+    "contrato",
+    "parceria",
+    "promessa",
+    "ciclo"
+  ],
+  "essencia": "O Anel representa tudo o que une: promessas, contratos, parcerias e casamentos. Ele lembra que um laço traz direitos e deveres. Também pode mostrar um ciclo que se repete até ser entendido.",
+  "simbolo": "Um anel não tem começo nem fim, por isso serve de sinal para alianças. O mesmo círculo que abraça pode apertar quando já não serve.",
+  "temas": {
+    "amor": "Fala de relação firme, noivado, casamento ou de renovar votos. O importante é que os dois queiram a mesma coisa.",
+    "trabalho": "Contratos, sociedades e propostas entram em destaque. Leia todas as cláusulas antes de assinar.",
+    "dinheiro": "Bom para acordos e pagamentos recorrentes. Confira prazos, juros e o que você assume a longo prazo.",
+    "saude": "A constância faz diferença: horários, hábitos e acompanhamento regular com quem cuida de você.",
+    "espiritual": "Convida a honrar promessas feitas a si e ao que você considera sagrado. Observe os ciclos que se repetem."
+  },
+  "conselho": "Comprometa-se apenas com o que você pode sustentar, e deixe os termos claros.",
+  "sombra": "Dependência, obrigação sem afeto e padrões que giram no mesmo lugar.",
+  "tempo": "Ao completar um ciclo. Pode indicar repetição ou um processo contínuo.",
+  "pessoa": "Alguém comprometido, leal à palavra dada, ou um parceiro de negócios.",
+  "variacoes": "União e contrato são comuns a todas as escolas. Na tradição da distância, a posição importa: à direita da pessoa sugere união feliz e, à esquerda, afastamento. No Brasil a carta é mais conhecida como A Aliança ou As Alianças.",
+  "compor": {
+    "sujeito": "um compromisso entre partes",
+    "qualidade": "com compromisso e continuidade",
+    "desfecho": "um acordo firmado",
+    "amor": "aliança, promessa e reciprocidade",
+    "trabalho": "contratos, sociedades e parcerias",
+    "conselho": "deixe os termos do acordo claros"
+  },
+  "dia": {
+    "tema": "Honrar compromissos",
+    "observar": "Note quais promessas dão segurança e quais viraram peso.",
+    "conselho": "Cumpra um combinado pequeno ou renegocie aquilo que você não consegue manter.",
+    "proximas24h": "Uma proposta, um acordo ou um assunto repetido pode voltar à mesa.",
+    "pergunta": "Quais compromissos ainda fazem sentido para mim?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Proposta chegando",
+      "texto": "Vem aí notícia de noivado, convite de parceria ou contrato novo. Ouça os detalhes antes do sim."
+    },
+    {
+      "com": 4,
+      "titulo": "Aliança com a casa",
+      "texto": "União que vira lar, contrato de aluguel ou compra de imóvel. Os planos pedem base concreta."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim de um acordo",
+      "texto": "Um contrato ou vínculo se encerra. Formalize o fechamento para que o novo ciclo comece leve."
+    },
+    {
+      "com": 10,
+      "titulo": "Risco de rompimento",
+      "texto": "O laço corre risco de corte rápido. Se quiser preservar o acordo, converse antes de decidir no calor da hora."
+    },
+    {
+      "com": 18,
+      "titulo": "Pacto de lealdade",
+      "texto": "Parceria construída sobre amizade e confiança. A relação resiste porque um pode contar com o outro."
+    },
+    {
+      "com": 21,
+      "titulo": "Compromisso adiado",
+      "texto": "A assinatura ou o próximo passo encontra resistência. Descubra qual condição está travando."
+    },
+    {
+      "com": 23,
+      "titulo": "Laço desgastado",
+      "texto": "Pequenas falhas corroem o acordo. Reparar cedo é mais simples que refazer tudo."
+    },
+    {
+      "com": 24,
+      "titulo": "União amorosa",
+      "texto": "O compromisso ganha sentimento e calor. Favorece casamento, reconciliação e promessas sinceras."
+    },
+    {
+      "com": 27,
+      "titulo": "Contrato por escrito",
+      "texto": "O combinado vai para o papel. Leia, pergunte e guarde uma cópia."
+    },
+    {
+      "com": 35,
+      "titulo": "Vínculo duradouro",
+      "texto": "Aliança estável, feita para permanecer. Só confirme se a segurança não virou acomodação."
+    }
+  ]
+}

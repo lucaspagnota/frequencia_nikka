@@ -1,0 +1,104 @@
+{
+  "id": 33,
+  "nome": "A Chave",
+  "nomeCurto": "Chave",
+  "outrosNomes": [
+    "As Soluções"
+  ],
+  "naipe": {
+    "valor": "8",
+    "simbolo": "ouros"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim. Existe solução, e ela está ao seu alcance.",
+  "palavrasChave": [
+    "solução",
+    "certeza",
+    "abertura",
+    "descoberta",
+    "acesso",
+    "sucesso"
+  ],
+  "essencia": "A Chave mostra que há resposta para a questão. Ela abre portas, revela o que importa e dá segurança ao resultado. O detalhe é que alguém precisa girá-la: a ação é sua.",
+  "simbolo": "Uma chave pequena abre uma porta enorme. A imagem ensina a procurar o ponto certo em vez de usar mais força.",
+  "temas": {
+    "amor": "Abertura, confiança e um passo importante. Uma conversa sincera pode destravar a relação.",
+    "trabalho": "Oportunidade, acesso ou ideia que resolve o problema. Mostre a solução de forma objetiva.",
+    "dinheiro": "Saída prática para uma pendência ou bom negócio. Aja, mas confira as condições.",
+    "saude": "Indica clareza para buscar o cuidado certo. Um bom profissional ajuda a encontrar respostas.",
+    "espiritual": "Fala de despertar, de lições importantes e de portas internas que se abrem."
+  },
+  "conselho": "Identifique o ponto que resolve o maior pedaço do problema e comece por ele.",
+  "sombra": "Certeza demais, pressa em abrir tudo ou posse do segredo como forma de controle.",
+  "tempo": "Assim que você agir. Indica um resultado definido.",
+  "pessoa": "Alguém que resolve, abre portas ou tem a informação decisiva.",
+  "variacoes": "As escolas concordam em sucesso e certeza. Na tradição da distância, longe da pessoa ela perde segurança. No Brasil aparece como As Soluções e valoriza a ação de quem consulta, enquanto parte dos leitores a relaciona ao destino e a lições de vida.",
+  "compor": {
+    "sujeito": "uma solução ao alcance",
+    "qualidade": "com solução e portas abertas",
+    "desfecho": "uma resposta clara",
+    "amor": "abertura, confiança e um passo decisivo",
+    "trabalho": "acesso, oportunidade e solução prática",
+    "conselho": "use a oportunidade que está à mão"
+  },
+  "dia": {
+    "tema": "Abrir portas",
+    "observar": "Procure o detalhe simples que muda o conjunto.",
+    "conselho": "Dê o passo prático que você já sabe qual é.",
+    "proximas24h": "Uma resposta, um acesso ou uma ideia pode destravar algo.",
+    "pergunta": "Que porta eu já posso abrir e continuo só observando?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Resposta decisiva",
+      "texto": "Uma notícia resolve a espera. Responda logo, porque ela abre o próximo passo."
+    },
+    {
+      "com": 3,
+      "titulo": "Porta para longe",
+      "texto": "Viagem, comércio ou estudo em outro lugar é liberado. Prepare os documentos."
+    },
+    {
+      "com": 4,
+      "titulo": "Chave da casa",
+      "texto": "Mudança, imóvel ou solução para um assunto de família. Um novo lar também cabe aqui."
+    },
+    {
+      "com": 8,
+      "titulo": "Aceitar o fim",
+      "texto": "A saída está em encerrar o que já terminou. Depois disso, outra porta fica disponível."
+    },
+    {
+      "com": 19,
+      "titulo": "Acesso à instituição",
+      "texto": "Autorização, aprovação ou cargo ganha espaço. Alguém com autoridade pode ajudar."
+    },
+    {
+      "com": 21,
+      "titulo": "Chave difícil de girar",
+      "texto": "A solução existe, mas exige persistência. Tente por etapas e revise a estratégia."
+    },
+    {
+      "com": 22,
+      "titulo": "Escolha que abre",
+      "texto": "Uma decisão libera várias possibilidades. Defina a direção antes que as opções esfriem."
+    },
+    {
+      "com": 24,
+      "titulo": "Entrada no coração",
+      "texto": "Confiança para amar e perdoar. O afeto resolve o que a discussão não resolveu."
+    },
+    {
+      "com": 26,
+      "titulo": "Segredo decifrado",
+      "texto": "Estudo ou investigação revela a resposta. O conhecimento muda sua posição."
+    },
+    {
+      "com": 34,
+      "titulo": "Porta da abundância",
+      "texto": "Uma oportunidade financeira concreta aparece. Boa ideia, cliente ou negociação pode render."
+    }
+  ]
+}

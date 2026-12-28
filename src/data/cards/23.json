@@ -1,0 +1,106 @@
+{
+  "id": 23,
+  "nome": "Os Ratos",
+  "nomeCurto": "Ratos",
+  "outrosNomes": [
+    "O Rato",
+    "O Ratinho",
+    "Os Desgastes"
+  ],
+  "naipe": {
+    "valor": "7",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não, ou não do jeito atual. Algo está se desgastando e precisa de cuidado antes.",
+  "palavrasChave": [
+    "desgaste",
+    "perda gradual",
+    "preocupação",
+    "estresse",
+    "vazamento",
+    "atenção"
+  ],
+  "essencia": "Os Ratos mostram o que some aos poucos: energia, dinheiro, tempo ou confiança. Quase sempre começa pequeno e passa despercebido. Perceber cedo é a melhor forma de interromper o desgaste.",
+  "simbolo": "Um rato rói um pedacinho por noite. Quando alguém nota, o buraco já está grande, por isso a carta ensina a olhar os detalhes.",
+  "temas": {
+    "amor": "Pequenas mágoas, ciúme ou rotina podem consumir o carinho. Cuide do que incomoda antes que vire distância.",
+    "trabalho": "Alerta para sobrecarga, retrabalho e tarefas que comem seu dia. Reveja processos e proteja seus materiais.",
+    "dinheiro": "Procure gastos invisíveis, taxas e assinaturas esquecidas. Guarde bem seus pertences e confira cobranças.",
+    "saude": "Fala de energia baixa, ansiedade e noites mal dormidas. Desacelere e busque um profissional se o cansaço persistir.",
+    "espiritual": "Pensamentos repetitivos roubam sua paz. Limpeza, silêncio e rotina simples ajudam a recuperar a presença."
+  },
+  "conselho": "Encontre o vazamento. Escolha uma preocupação concreta e resolva a menor parte dela hoje.",
+  "sombra": "Ansiedade, desconfiança constante e hábito de se contentar com migalhas.",
+  "tempo": "Aos poucos, em semanas de desgaste gradual. Quanto antes você agir, melhor.",
+  "pessoa": "Alguém preocupado, esgotado ou que consome a energia de quem está por perto.",
+  "variacoes": "As escolas concordam em perda, desgaste e furto. Os textos antigos perguntam se o que foi perdido pode voltar: perto da pessoa, a chance é maior. No Brasil a carta também é chamada de Os Desgastes, e as leituras atuais dão ênfase ao estresse e à energia que se esgota.",
+  "compor": {
+    "sujeito": "um desgaste silencioso",
+    "qualidade": "com desgaste e preocupação",
+    "desfecho": "uma perda gradual que pede atenção",
+    "amor": "mágoas pequenas que consomem o carinho",
+    "trabalho": "sobrecarga e recursos que escapam",
+    "conselho": "descubra o que está consumindo sua energia"
+  },
+  "dia": {
+    "tema": "Cuidar do que se desgasta",
+    "observar": "Veja para onde vão seu tempo, seu dinheiro e sua energia ao longo do dia.",
+    "conselho": "Resolva uma pendência pequena que vem incomodando há semanas.",
+    "proximas24h": "Pequenos imprevistos ou esquecimentos podem aparecer. Confira bolsos, senhas e contas.",
+    "pergunta": "O que está me roendo por dentro e já pode ser resolvido?"
+  },
+  "combinacoes": [
+    {
+      "com": 2,
+      "titulo": "Sorte que escapa",
+      "texto": "Uma oportunidade pequena se perde por distração ou demora. Fique atento aos detalhes."
+    },
+    {
+      "com": 4,
+      "titulo": "Desgaste em casa",
+      "texto": "Contas, reparos ou tensões consomem a família. Dividir tarefas alivia o ambiente."
+    },
+    {
+      "com": 5,
+      "titulo": "Energia baixa",
+      "texto": "O corpo pede pausa e rotina gentil. Se o cansaço continuar, procure orientação profissional."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim do desgaste",
+      "texto": "O que vinha se arrastando chega ao limite e se encerra. Depois do fechamento, sobra espaço para respirar."
+    },
+    {
+      "com": 14,
+      "titulo": "Atenção redobrada",
+      "texto": "Algo pequeno pode estar sendo escondido ou desviado. Verifique fatos antes de acusar alguém."
+    },
+    {
+      "com": 18,
+      "titulo": "Confiança abalada",
+      "texto": "Uma amizade sofre com cobranças ou descuidos. Uma conversa sincera mostra se vale reconstruir."
+    },
+    {
+      "com": 24,
+      "titulo": "Carinho em desgaste",
+      "texto": "O afeto perde força por falta de cuidado diário. Gestos simples podem alimentar o que ainda existe."
+    },
+    {
+      "com": 25,
+      "titulo": "Acordo corroído",
+      "texto": "Promessas não cumpridas enfraquecem o vínculo ou o contrato. Reveja os termos com clareza."
+    },
+    {
+      "com": 27,
+      "titulo": "Mensagem extraviada",
+      "texto": "Informação incompleta, documento perdido ou conversa que se deteriora. Confirme e guarde cópias."
+    },
+    {
+      "com": 34,
+      "titulo": "Dinheiro que escorre",
+      "texto": "Pequenos gastos somados fazem falta. Anote tudo por alguns dias e feche os vazamentos."
+    }
+  ]
+}

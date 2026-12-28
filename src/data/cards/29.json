@@ -1,0 +1,105 @@
+{
+  "id": 29,
+  "nome": "A Mulher",
+  "nomeCurto": "Mulher",
+  "outrosNomes": [
+    "A Cigana",
+    "A Dama"
+  ],
+  "naipe": {
+    "valor": "Ás",
+    "simbolo": "espadas"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "A carta aponta para uma pessoa. A resposta está nas cartas vizinhas.",
+  "palavrasChave": [
+    "consulente",
+    "pessoa importante",
+    "acolhimento",
+    "intuição",
+    "presença",
+    "identidade"
+  ],
+  "essencia": "A Mulher representa uma pessoa: você, se assim se identifica, ou alguém importante na questão. Pode ser parceira, mãe, amiga ou colega. O restante da leitura gira em torno dela e do que está por perto.",
+  "simbolo": "Como O Homem, ela é um ponto de referência na mesa. O que está à frente do olhar costuma mostrar o que vem, e o que está atrás mostra o que ficou.",
+  "temas": {
+    "amor": "Pode ser você, a pessoa amada ou alguém que desperta interesse, em qualquer tipo de relação. Escute o que ela sente e deseja.",
+    "trabalho": "Destaca uma colega, cliente ou líder, ou valoriza sua sensibilidade para lidar com pessoas.",
+    "dinheiro": "Uma pessoa específica tem peso na decisão sobre dinheiro. Combine prioridades com franqueza.",
+    "saude": "Pede escuta do próprio corpo e respeito ao seu ritmo. Se algo incomodar, busque um profissional de confiança.",
+    "espiritual": "Valoriza a intuição, a receptividade e a sabedoria que nasce da experiência."
+  },
+  "conselho": "Escute sua percepção e dê a ela o mesmo valor que dá à opinião dos outros.",
+  "sombra": "Anular-se para agradar, esperar que adivinhem seus desejos ou absorver problemas alheios.",
+  "tempo": "Ela não marca prazo. Procure o tempo nas cartas vizinhas.",
+  "pessoa": "Pode ser você, se for a carta com que se identifica, ou alguém que tem peso na sua vida.",
+  "variacoes": "Na tradição, A Mulher indica a consulente ou a parceira de um consulente. Muitos leitores atuais deixam cada pessoa escolher sua carta, sem prender o significado ao gênero ou à orientação. No Brasil também se diz A Cigana.",
+  "compor": {
+    "sujeito": "uma pessoa especial na história",
+    "qualidade": "com sensibilidade e presença pessoal",
+    "desfecho": "uma escuta mais atenta de si",
+    "amor": "alguém que deseja escuta e presença",
+    "trabalho": "uma colega, cliente ou líder em destaque",
+    "conselho": "confie na sua percepção"
+  },
+  "dia": {
+    "tema": "Escuta de si",
+    "observar": "Observe seus sentimentos antes de atender às expectativas dos outros.",
+    "conselho": "Diga uma necessidade sua com clareza e gentileza.",
+    "proximas24h": "Uma pessoa importante pode oferecer apoio ou pedir sua atenção.",
+    "pergunta": "O que eu sinto quando paro de tentar agradar?"
+  },
+  "combinacoes": [
+    {
+      "com": 3,
+      "titulo": "Alguém que parte",
+      "texto": "A pessoa viaja, muda ou sonha com lugares distantes. Pode haver relação com outra cidade ou cultura."
+    },
+    {
+      "com": 4,
+      "titulo": "Pessoa da casa",
+      "texto": "Alguém ligado à família, ao lar ou à vida privada. Busca segurança e aconchego."
+    },
+    {
+      "com": 7,
+      "titulo": "Pessoa estratégica",
+      "texto": "Alguém inteligente e envolvente, que percebe muito e nem sempre conta tudo. Faça perguntas diretas."
+    },
+    {
+      "com": 9,
+      "titulo": "Pessoa encantadora",
+      "texto": "Gentileza, beleza e bom gosto. Pode receber um convite, um presente ou um elogio merecido."
+    },
+    {
+      "com": 13,
+      "titulo": "Alguém recomeçando",
+      "texto": "A pessoa vive uma fase nova, com curiosidade e certa inexperiência. Também pode falar da relação com uma criança."
+    },
+    {
+      "com": 17,
+      "titulo": "Pessoa em mudança",
+      "texto": "Transformação de vida, casa ou jeito de ser. Apoie o processo sem apressar."
+    },
+    {
+      "com": 24,
+      "titulo": "Coração em destaque",
+      "texto": "Alguém amoroso ou em plena paixão. Há disposição para demonstrar afeto."
+    },
+    {
+      "com": 26,
+      "titulo": "Pessoa discreta",
+      "texto": "Alguém que estuda, sabe algo ou guarda um segredo. Respeite o tempo de contar."
+    },
+    {
+      "com": 28,
+      "titulo": "Encontro de duas pessoas",
+      "texto": "A leitura pede atenção ao diálogo entre elas. Repare se as figuras se olham ou se dão as costas."
+    },
+    {
+      "com": 32,
+      "titulo": "Pessoa intuitiva",
+      "texto": "Sensibilidade, criatividade e emoções fortes. Também pode mostrar reconhecimento pelo que ela faz."
+    }
+  ]
+}

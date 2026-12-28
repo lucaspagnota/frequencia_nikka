@@ -1,0 +1,104 @@
+{
+  "id": 26,
+  "nome": "O Livro",
+  "nomeCurto": "Livro",
+  "outrosNomes": [
+    "Os Livros"
+  ],
+  "naipe": {
+    "valor": "10",
+    "simbolo": "ouros"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "Ainda não dá para saber. Falta uma informação que não foi revelada.",
+  "palavrasChave": [
+    "conhecimento",
+    "segredo",
+    "estudo",
+    "pesquisa",
+    "sabedoria",
+    "discrição"
+  ],
+  "essencia": "O Livro guarda o que ainda não foi lido. Pode ser um estudo, uma informação reservada ou um segredo. Quando ele aparece, investigar vale mais que concluir depressa.",
+  "simbolo": "Fechado, o livro esconde. Aberto, ensina. A mesma imagem lembra que todo segredo pode virar conhecimento, no momento certo.",
+  "temas": {
+    "amor": "Há algo não dito ou uma pessoa reservada. Pergunte com delicadeza e evite preencher o silêncio com suposições.",
+    "trabalho": "Favorece estudo, especialização, pesquisa e projetos ainda confidenciais. Seu conhecimento é seu diferencial.",
+    "dinheiro": "Busque dados antes de investir ou assinar. Pode haver valor em cursos, livros e consultoria.",
+    "saude": "Informe-se por fontes confiáveis e leve suas dúvidas a um profissional. Anotar como você se sente ajuda na conversa.",
+    "espiritual": "Simboliza ensinamentos, tradição e mistério. Estude com constância e respeite o que se revela aos poucos."
+  },
+  "conselho": "Pesquise, leia as entrelinhas e só compartilhe o que estiver pronto para ser dito.",
+  "sombra": "Segredos que afastam, excesso de teoria e uso do conhecimento para se sentir superior.",
+  "tempo": "Ainda oculto. O prazo aparece depois que a informação vier à tona.",
+  "pessoa": "Alguém estudioso, discreto, professor, pesquisador ou que guarda um segredo.",
+  "variacoes": "O segredo e o estudo aparecem lado a lado em quase todas as fontes, e cada leitor dá mais peso a um deles. Leituras brasileiras valorizam bastante a sabedoria, a verdade que vem à tona e os documentos importantes.",
+  "compor": {
+    "sujeito": "um conhecimento ainda reservado",
+    "qualidade": "com segredo ou necessidade de estudo",
+    "desfecho": "uma descoberta importante",
+    "amor": "algo que ainda não foi dito",
+    "trabalho": "estudo, pesquisa e informação confidencial",
+    "conselho": "investigue antes de concluir"
+  },
+  "dia": {
+    "tema": "Aprender e guardar",
+    "observar": "Preste atenção ao que as pessoas evitam dizer e ao que você ainda não sabe.",
+    "conselho": "Dedique meia hora a estudar um assunto que importa para você.",
+    "proximas24h": "Uma informação nova pode surgir. Verifique a fonte antes de passar adiante.",
+    "pergunta": "O que eu ainda preciso saber antes de decidir?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Segredo que chega",
+      "texto": "Uma informação reservada vem à tona por mensagem ou visita. Receba com discrição."
+    },
+    {
+      "com": 4,
+      "titulo": "Segredo de família",
+      "texto": "História da casa, documento antigo ou assunto que ninguém comenta. Converse com respeito pelo tempo de cada um."
+    },
+    {
+      "com": 6,
+      "titulo": "Página borrada",
+      "texto": "Os dados estão confusos ou incompletos. Estude mais e evite concluir agora."
+    },
+    {
+      "com": 13,
+      "titulo": "Novo aprendizado",
+      "texto": "Começo de curso, matéria nova ou curiosidade que renasce. Permita-se perguntar o básico."
+    },
+    {
+      "com": 14,
+      "titulo": "Informação duvidosa",
+      "texto": "O que foi contado pode servir ao interesse de alguém. Confira em outra fonte."
+    },
+    {
+      "com": 19,
+      "titulo": "Estudo formal",
+      "texto": "Universidade, concurso, biblioteca ou arquivo oficial. O caminho pede disciplina."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor guardado",
+      "texto": "Um sentimento existe em silêncio. Descubra se o segredo protege ou se só impede a conversa."
+    },
+    {
+      "com": 27,
+      "titulo": "Conteúdo revelado",
+      "texto": "Um documento, texto ou relatório traz dados importantes. Leia com calma até o fim."
+    },
+    {
+      "com": 31,
+      "titulo": "Verdade às claras",
+      "texto": "O segredo é iluminado ou o estudo dá resultado. Boa carta para provas e publicações."
+    },
+    {
+      "com": 33,
+      "titulo": "Descoberta decisiva",
+      "texto": "Você encontra a informação que faltava. O conhecimento abre a porta certa."
+    }
+  ]
+}

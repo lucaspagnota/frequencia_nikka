@@ -1,0 +1,106 @@
+{
+  "id": 22,
+  "nome": "Os Caminhos",
+  "nomeCurto": "Caminhos",
+  "outrosNomes": [
+    "O Caminho",
+    "As Encruzilhadas",
+    "A Estrada"
+  ],
+  "naipe": {
+    "valor": "Dama",
+    "simbolo": "ouros"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "A resposta depende da sua escolha. Há mais de uma possibilidade aberta.",
+  "palavrasChave": [
+    "escolhas",
+    "alternativas",
+    "decisão",
+    "liberdade",
+    "direção",
+    "abertura"
+  ],
+  "essencia": "Os Caminhos mostram que existe mais de uma saída. A carta fala de decisão, liberdade e responsabilidade sobre o próprio rumo. As cartas vizinhas revelam como é cada estrada.",
+  "simbolo": "Diante de uma bifurcação, ficar parado também é uma escolha. A imagem ensina a olhar as placas, sentir a direção e dar o primeiro passo.",
+  "temas": {
+    "amor": "Pode haver dúvida, desejo de liberdade ou necessidade de definir o rumo da relação. Conversem sobre o que cada um quer.",
+    "trabalho": "Novas opções aparecem: outra vaga, outro projeto ou um caminho próprio. Compare antes de responder.",
+    "dinheiro": "Há mais de uma fonte de renda ou modo de investir. Diversificar ajuda, desde que você não se espalhe demais.",
+    "saude": "Convida a experimentar hábitos diferentes e a ouvir mais de uma opinião profissional quando houver dúvida.",
+    "espiritual": "Fala de livre-arbítrio e abertura de caminhos. Cada escolha consciente aproxima você do que acredita."
+  },
+  "conselho": "Liste as opções reais, escolha o critério que mais importa e decida. Você pode ajustar a rota depois.",
+  "sombra": "Indecisão, dispersão e medo de perder algo. Querer todas as estradas acaba deixando você no mesmo lugar.",
+  "tempo": "No momento da decisão. O prazo só começa a correr quando você escolhe.",
+  "pessoa": "Alguém independente, versátil ou que ainda não se definiu.",
+  "variacoes": "Na leitura europeia o foco está na escolha, na bifurcação e às vezes na separação. No Brasil a carta costuma ser ligada a caminhos abertos e, em algumas casas, a Ogum, por isso muita gente a recebe como sinal favorável.",
+  "compor": {
+    "sujeito": "uma escolha a fazer",
+    "qualidade": "com mais de uma opção em aberto",
+    "desfecho": "uma decisão sobre o rumo",
+    "amor": "liberdade e definição do que cada um quer",
+    "trabalho": "novas alternativas e mudança de rota",
+    "conselho": "decida com base no que mais importa"
+  },
+  "dia": {
+    "tema": "Escolha consciente",
+    "observar": "Note as pequenas decisões que você toma no automático.",
+    "conselho": "Escreva duas opções e o que cada uma pede de você.",
+    "proximas24h": "Uma alternativa pode aparecer. Avalie antes de descartar.",
+    "pergunta": "Que caminho eu escolheria se o medo não decidisse por mim?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Novo rumo à vista",
+      "texto": "Uma novidade abre outra possibilidade. Ela chega depressa, então saiba o que você quer."
+    },
+    {
+      "com": 3,
+      "titulo": "Estrada longa",
+      "texto": "Viagem, mudança de cidade ou decisão que leva para longe. Planeje o trajeto e também a volta."
+    },
+    {
+      "com": 6,
+      "titulo": "Rota sem visibilidade",
+      "texto": "Você precisa escolher sem todas as informações. Adie o que puder e faça mais perguntas."
+    },
+    {
+      "com": 7,
+      "titulo": "Caminho cheio de curvas",
+      "texto": "A escolha tem voltas, desejos cruzados ou alguém tentando influenciar. Vá com atenção."
+    },
+    {
+      "com": 10,
+      "titulo": "Decisão definitiva",
+      "texto": "Hora de cortar uma das opções. A clareza vem quando você aceita o que ficará para trás."
+    },
+    {
+      "com": 16,
+      "titulo": "Estrada iluminada",
+      "texto": "Sua intuição mostra a direção. Siga o caminho ligado a um sonho de longo prazo."
+    },
+    {
+      "com": 21,
+      "titulo": "Passagem fechada",
+      "texto": "Uma das rotas está bloqueada no momento. Use isso como informação e olhe a alternativa."
+    },
+    {
+      "com": 24,
+      "titulo": "Escolha do coração",
+      "texto": "Os sentimentos pesam na decisão, talvez entre dois desejos importantes. Tenha honestidade com todos, começando por você."
+    },
+    {
+      "com": 25,
+      "titulo": "Decidir o compromisso",
+      "texto": "É preciso escolher entre assumir um laço ou seguir livre. Também pode mostrar dois contratos em comparação."
+    },
+    {
+      "com": 33,
+      "titulo": "Caminho certo",
+      "texto": "Uma opção se destaca e destrava as outras. Avance com segurança."
+    }
+  ]
+}

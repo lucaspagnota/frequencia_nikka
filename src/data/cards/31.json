@@ -1,0 +1,104 @@
+{
+  "id": 31,
+  "nome": "O Sol",
+  "nomeCurto": "Sol",
+  "outrosNomes": [
+    "Die Sonne"
+  ],
+  "naipe": {
+    "valor": "Ás",
+    "simbolo": "ouros"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com clareza e energia. É uma das respostas mais favoráveis do baralho.",
+  "palavrasChave": [
+    "sucesso",
+    "alegria",
+    "vitalidade",
+    "clareza",
+    "confiança",
+    "calor"
+  ],
+  "essencia": "O Sol traz sucesso, energia e clareza. Ele ilumina o que estava escondido e fortalece as cartas ao redor. É hora de aparecer, agir com confiança e aproveitar o que dá certo.",
+  "simbolo": "Quando o sol nasce, as formas ficam nítidas e a vida se move. A mesma luz que aquece também pode queimar, por isso medida faz parte da lição.",
+  "temas": {
+    "amor": "Alegria, calor e uma relação vivida às claras. Bom momento para se mostrar como você é.",
+    "trabalho": "Reconhecimento, liderança e bons resultados. Apresente ideias e assuma o destaque.",
+    "dinheiro": "Fase favorável a ganhos e crescimento. Use a boa maré para organizar também o futuro.",
+    "saude": "Sugere disposição e vontade de se mover. Tome sol com cuidado e mantenha seu acompanhamento profissional em dia.",
+    "espiritual": "Representa consciência, verdade e fé na vida. Agradecer amplia a sensação de luz."
+  },
+  "conselho": "Confie no que você sabe fazer e coloque sua energia no que pode crescer.",
+  "sombra": "Vaidade, excesso de confiança e desgaste por querer brilhar o tempo todo.",
+  "tempo": "De dia, no verão ou em prazo curto e claro.",
+  "pessoa": "Alguém confiante, caloroso, bem-sucedido ou que lidera com entusiasmo.",
+  "variacoes": "É positiva em todas as escolas. Na tradição da distância, seu calor perde força quando está longe da pessoa. No Brasil algumas casas a associam a Oxalá, e ela também é muito ligada a dinheiro e prosperidade.",
+  "compor": {
+    "sujeito": "um sucesso bem visível",
+    "qualidade": "com brilho, energia e clareza",
+    "desfecho": "uma conquista feliz",
+    "amor": "alegria, calor e verdade entre as pessoas",
+    "trabalho": "reconhecimento e bons resultados",
+    "conselho": "mostre seu valor com confiança"
+  },
+  "dia": {
+    "tema": "Energia e clareza",
+    "observar": "Veja onde sua energia cresce naturalmente e o que ela ilumina.",
+    "conselho": "Comece pela tarefa que mais importa, enquanto a disposição está alta.",
+    "proximas24h": "Uma boa notícia, um elogio ou uma resposta clara pode animar você.",
+    "pergunta": "Onde eu posso brilhar sem me esgotar?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Notícia feliz",
+      "texto": "Chega uma informação positiva, clara e rápida. Pode vir acompanhada de convite ou aprovação."
+    },
+    {
+      "com": 2,
+      "titulo": "Sorte luminosa",
+      "texto": "Oportunidade leve com chance de crescer. Aproveite enquanto a janela está aberta."
+    },
+    {
+      "com": 5,
+      "titulo": "Vitalidade em alta",
+      "texto": "Boa energia para cuidar de si e criar raízes. Mantenha hábitos simples e regulares."
+    },
+    {
+      "com": 6,
+      "titulo": "Luz entre nuvens",
+      "texto": "O sucesso existe, mas alguma dúvida ainda encobre a visão. Espere a confusão passar para comemorar."
+    },
+    {
+      "com": 8,
+      "titulo": "Fim que ilumina",
+      "texto": "Um ciclo termina e a verdade fica clara. O encerramento traz consciência e abre um novo dia."
+    },
+    {
+      "com": 13,
+      "titulo": "Começo radiante",
+      "texto": "Projeto novo cheio de energia, ou alegria ligada a uma criança. Proteja o entusiasmo inicial."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor feliz",
+      "texto": "Afeto recíproco, calor e orgulho de estar junto. A relação se fortalece na alegria."
+    },
+    {
+      "com": 32,
+      "titulo": "Encontro de dia e noite",
+      "texto": "Razão e emoção trabalham juntas. Favorece reconhecimento e realização criativa."
+    },
+    {
+      "com": 33,
+      "titulo": "Sucesso bem encaminhado",
+      "texto": "A solução é clara e o caminho se abre. É uma das duplas mais confiantes do baralho."
+    },
+    {
+      "com": 34,
+      "titulo": "Prosperidade à vista",
+      "texto": "O dinheiro flui com mais facilidade e os negócios aparecem. Planeje para o ganho durar."
+    }
+  ]
+}

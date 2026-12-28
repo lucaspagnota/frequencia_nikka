@@ -1,0 +1,191 @@
+/* Seis paletas. Só variáveis: trocar data-paleta no <html> (ou em qualquer bloco, para prévia).
+   Contraste AA conferido por script. As cores --papel... são do baralho e não mudam com a paleta. */
+:root {
+  --papel: #f6eddb;
+  --papel-2: #eadcc1;
+  --tinta: #20264b;
+  --coral: #e0705c;
+  --blush: #f0b3a0;
+  --ocre: #d79f3f;
+  --salvia: #8fa88c;
+  --salvia-escura: #5e7d6a;
+
+  --fonte-titulo: 'Yeseva One', Georgia, serif;
+  --fonte-texto: 'Figtree Variable', system-ui, sans-serif;
+
+  --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 24px; --e6: 36px; --e7: 56px;
+  --raio: 14px;
+  --raio-grande: 26px;
+  --nav-altura: 0px;
+  --sai: cubic-bezier(0.22, 1, 0.36, 1);
+  --vai-e-vem: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root,
+[data-paleta='vinho'] {
+  color-scheme: dark;
+  --fundo: #2b0f1e;
+  --superficie: #3c1729;
+  --superficie2: #512338;
+  --texto: #f8eddd;
+  --texto-suave: #d9b7b5;
+  --destaque: #f28d78;
+  --sobre-destaque: #2b0f1e;
+  --apoio: #e0ab4f;
+  --linha: #6a374d;
+  --positiva: #a9c698;
+  --neutra: #e0ab4f;
+  --desafiadora: #f58f8c;
+  --tema-amor: #f59a94;
+  --tema-amor-fundo: #5d2232;
+  --tema-trabalho: #9dbbe6;
+  --tema-trabalho-fundo: #223b5d;
+  --tema-dinheiro: #e6b65e;
+  --tema-dinheiro-fundo: #47371a;
+  --tema-saude: #a9c698;
+  --tema-saude-fundo: #2a4519;
+  --tema-espiritual: #cfb0e4;
+  --tema-espiritual-fundo: #4b2565;
+  --sombra-rgb: 15 5 10;
+  --sombra-forca: 1;
+}
+
+[data-paleta='meia-noite'] {
+  color-scheme: dark;
+  --fundo: #151b40;
+  --superficie: #202854;
+  --superficie2: #2e386c;
+  --texto: #f7f0df;
+  --texto-suave: #b9c0dd;
+  --destaque: #e8b04e;
+  --sobre-destaque: #181c3c;
+  --apoio: #f39a86;
+  --linha: #434e86;
+  --positiva: #a8c9a0;
+  --neutra: #e8b04e;
+  --desafiadora: #f59888;
+  --tema-amor: #f5a096;
+  --tema-amor-fundo: #5d2232;
+  --tema-trabalho: #9cc1ee;
+  --tema-trabalho-fundo: #223d5d;
+  --tema-dinheiro: #e8b968;
+  --tema-dinheiro-fundo: #47361a;
+  --tema-saude: #a8c9a0;
+  --tema-saude-fundo: #224519;
+  --tema-espiritual: #cbb4ec;
+  --tema-espiritual-fundo: #3f2565;
+  --sombra-rgb: 7 9 22;
+  --sombra-forca: 1;
+}
+
+[data-paleta='floresta'] {
+  color-scheme: dark;
+  --fundo: #0f271f;
+  --superficie: #19382c;
+  --superficie2: #254b3c;
+  --texto: #f4efdd;
+  --texto-suave: #b0c7b5;
+  --destaque: #f4b6a5;
+  --sobre-destaque: #14281f;
+  --apoio: #dcb763;
+  --linha: #3a6350;
+  --positiva: #a9d09a;
+  --neutra: #dcb763;
+  --desafiadora: #f5a08d;
+  --tema-amor: #f4aca4;
+  --tema-amor-fundo: #5d2232;
+  --tema-trabalho: #a3c6e6;
+  --tema-trabalho-fundo: #22415d;
+  --tema-dinheiro: #e2bf6d;
+  --tema-dinheiro-fundo: #47391a;
+  --tema-saude: #a9d09a;
+  --tema-saude-fundo: #264519;
+  --tema-espiritual: #d0bbe6;
+  --tema-espiritual-fundo: #442565;
+  --sombra-rgb: 5 14 11;
+  --sombra-forca: 1;
+}
+
+[data-paleta='lavanda'] {
+  color-scheme: light;
+  --fundo: #e4ddf1;
+  --superficie: #f5f1fb;
+  --superficie2: #d5cae8;
+  --texto: #2a1f47;
+  --texto-suave: #574a7a;
+  --destaque: #5b3d96;
+  --sobre-destaque: #fbf8ff;
+  --apoio: #8f3a2a;
+  --linha: #bbadd7;
+  --positiva: #33603a;
+  --neutra: #73500a;
+  --desafiadora: #9c2f3c;
+  --tema-amor: #9c2d4c;
+  --tema-amor-fundo: #f0ccd5;
+  --tema-trabalho: #284f8a;
+  --tema-trabalho-fundo: #ccdaf0;
+  --tema-dinheiro: #704e06;
+  --tema-dinheiro-fundo: #f0e4cc;
+  --tema-saude: #2f5f39;
+  --tema-saude-fundo: #ccf0d3;
+  --tema-espiritual: #653a92;
+  --tema-espiritual-fundo: #ddccf0;
+  --sombra-rgb: 42 31 71;
+  --sombra-forca: 0.55;
+}
+
+[data-paleta='rosa-cha'] {
+  color-scheme: light;
+  --fundo: #f5dcd2;
+  --superficie: #fdf1ea;
+  --superficie2: #ecc8bb;
+  --texto: #451620;
+  --texto-suave: #73404a;
+  --destaque: #9a2d37;
+  --sobre-destaque: #fff6f0;
+  --apoio: #4e5b2b;
+  --linha: #d9a999;
+  --positiva: #3f5e2c;
+  --neutra: #754b06;
+  --desafiadora: #98282f;
+  --tema-amor: #9d2a44;
+  --tema-amor-fundo: #f0ccd5;
+  --tema-trabalho: #2d4f80;
+  --tema-trabalho-fundo: #ccdbf0;
+  --tema-dinheiro: #724a04;
+  --tema-dinheiro-fundo: #f0e3cc;
+  --tema-saude: #3a5e31;
+  --tema-saude-fundo: #d3f0cc;
+  --tema-espiritual: #6a3c80;
+  --tema-espiritual-fundo: #e4ccf0;
+  --sombra-rgb: 69 22 32;
+  --sombra-forca: 0.55;
+}
+
+[data-paleta='roxo-dourado'] {
+  color-scheme: dark;
+  --fundo: #1d0a3a;
+  --superficie: #2c1552;
+  --superficie2: #3d236b;
+  --texto: #f6eedb;
+  --texto-suave: #c6b4de;
+  --destaque: #e3c23c;
+  --sobre-destaque: #1d0a3a;
+  --apoio: #eb9aae;
+  --linha: #573a8a;
+  --positiva: #a8cf9c;
+  --neutra: #e3c23c;
+  --desafiadora: #f79a94;
+  --tema-amor: #f7a0ae;
+  --tema-amor-fundo: #5d2232;
+  --tema-trabalho: #a5bff2;
+  --tema-trabalho-fundo: #22365d;
+  --tema-dinheiro: #e5c754;
+  --tema-dinheiro-fundo: #473e1a;
+  --tema-saude: #a8cf9c;
+  --tema-saude-fundo: #244519;
+  --tema-espiritual: #d3b0f5;
+  --tema-espiritual-fundo: #452565;
+  --sombra-rgb: 10 4 20;
+  --sombra-forca: 1;
+}

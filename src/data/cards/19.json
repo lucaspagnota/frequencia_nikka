@@ -1,0 +1,104 @@
+{
+  "id": 19,
+  "nome": "A Torre",
+  "nomeCurto": "Torre",
+  "outrosNomes": [
+    "A Espiritualidade"
+  ],
+  "naipe": {
+    "valor": "6",
+    "simbolo": "espadas"
+  },
+  "polaridade": "neutra",
+  "simNao": "talvez",
+  "simNaoTexto": "Depende de regras, prazos ou de alguém com autoridade. Se há base sólida, tende a sim, com o tempo.",
+  "palavrasChave": [
+    "instituições",
+    "autoridade",
+    "limites",
+    "recolhimento",
+    "visão ampla",
+    "solidez"
+  ],
+  "essencia": "A Torre fala do que foi construído para durar: instituições, regras, cargos e limites. Também fala de se afastar um pouco para enxergar melhor. Quem está no alto vê longe, mas pode se sentir só.",
+  "simbolo": "Pense em uma torre de pedra: poucas portas, paredes grossas e uma vista enorme. Ela protege quem está dentro e, pelo mesmo motivo, separa.",
+  "temas": {
+    "amor": "Pede espaço e limites claros. Pode mostrar alguém reservado ou um período de solidão que ajuda a entender o que você quer.",
+    "trabalho": "Aponta para empresas grandes, órgãos públicos, hierarquia e chefias. O crescimento existe, mas segue degraus e regras.",
+    "dinheiro": "Bancos, impostos, contratos oficiais e investimentos de longo prazo entram em cena. Prefira o que é seguro e documentado.",
+    "saude": "Convida ao descanso e a um ritmo mais quieto. Se algo preocupa você, procure um profissional ou serviço de confiança.",
+    "espiritual": "É a carta do retiro interior: silêncio, oração, meditação e contato com o próprio eixo."
+  },
+  "conselho": "Suba um degrau e olhe a situação de cima antes de decidir. Mantenha seus limites, mas deixe a porta destrancada para quem merece entrar.",
+  "sombra": "Orgulho, frieza e isolamento. O muro que protegia passa a impedir qualquer aproximação.",
+  "tempo": "Longo prazo: processos que levam meses ou anos.",
+  "pessoa": "Alguém reservado, sério ou em posição de autoridade, como chefia, juiz ou funcionário público.",
+  "variacoes": "Na leitura europeia predominam instituições, governo, justiça e isolamento, e os textos antigos a ligam a uma velhice feliz. No Brasil ela é muito associada à espiritualidade e ao recolhimento, e em alguns baralhos recebe o nome de A Espiritualidade.",
+  "compor": {
+    "sujeito": "uma estrutura firme",
+    "qualidade": "com distância e limites claros",
+    "desfecho": "uma visão mais ampla da situação",
+    "amor": "respeito ao espaço de cada um",
+    "trabalho": "regras, hierarquia e assuntos oficiais",
+    "conselho": "cuide dos seus limites sem fechar a porta"
+  },
+  "dia": {
+    "tema": "Recolhimento e visão ampla",
+    "observar": "Repare nos muros do seu dia: quais protegem você e quais só afastam as pessoas.",
+    "conselho": "Reserve um tempo a sós para organizar as ideias antes de responder a algo importante.",
+    "proximas24h": "Um assunto oficial, uma regra ou uma conversa com alguém de autoridade pode pedir sua atenção.",
+    "pergunta": "Em que ponto da minha vida a distância está me ajudando, e em que ponto está me isolando?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Aviso oficial",
+      "texto": "Uma notícia vem de empresa, banco ou órgão público. Leia com calma, porque ela costuma trazer prazo ou exigência."
+    },
+    {
+      "com": 4,
+      "titulo": "Muros em família",
+      "texto": "A casa ganha regras e distância. Pode ser a autoridade de um parente, um condomínio ou a necessidade de ter seu próprio canto."
+    },
+    {
+      "com": 5,
+      "titulo": "Cuidado com estrutura",
+      "texto": "Une instituição e saúde, por isso costuma lembrar clínicas e hospitais. É um bom momento para colocar consultas de rotina em dia."
+    },
+    {
+      "com": 10,
+      "titulo": "Rompimento com a estrutura",
+      "texto": "Um vínculo com empresa ou autoridade é cortado de repente. Confira documentos e direitos antes de sair."
+    },
+    {
+      "com": 14,
+      "titulo": "Regras com segundas intenções",
+      "texto": "Alguém dentro da instituição pode estar defendendo os próprios interesses. Confirme informações por mais de um caminho."
+    },
+    {
+      "com": 15,
+      "titulo": "Poder concentrado",
+      "texto": "Chefia forte, dono ou diretoria com a palavra final. Negocie com respeito, apresentando fatos."
+    },
+    {
+      "com": 20,
+      "titulo": "Instituição aberta ao público",
+      "texto": "Escolas, prefeituras, museus e grandes eventos. Também mostra alguém reservado que volta a circular."
+    },
+    {
+      "com": 26,
+      "titulo": "Casa do saber",
+      "texto": "Universidade, curso formal ou arquivo oficial. Estudar com método e ter um diploma pode abrir espaço."
+    },
+    {
+      "com": 27,
+      "titulo": "Papel timbrado",
+      "texto": "Documento, notificação ou certidão. Guarde cópias e responda por escrito."
+    },
+    {
+      "com": 33,
+      "titulo": "A porta da torre",
+      "texto": "O acesso que parecia fechado é liberado. Uma autorização chega, ou a solidão perde força porque você decide se abrir."
+    }
+  ]
+}

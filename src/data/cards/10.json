@@ -1,0 +1,103 @@
+{
+  "id": 10,
+  "nome": "A Foice",
+  "nomeCurto": "Foice",
+  "outrosNomes": [
+    "As Transformações"
+  ],
+  "naipe": {
+    "valor": "Valete",
+    "simbolo": "ouros"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não, com um corte claro. Se algo avançar, será por uma decisão brusca.",
+  "palavrasChave": [
+    "corte",
+    "decisão",
+    "rapidez",
+    "ruptura",
+    "colheita"
+  ],
+  "essencia": "A Foice corta. Mostra decisões rápidas, interrupções e surpresas que mudam o rumo. O corte pode assustar, mas também é colheita: separa o que serve do que já passou do ponto.",
+  "simbolo": "A foice é ferramenta de lavoura. A mesma lâmina que machuca o distraído colhe o trigo maduro.",
+  "temas": {
+    "amor": "Uma decisão pode mudar a relação, com distância, limite ou conversa definitiva. Evite cortar no calor da raiva.",
+    "trabalho": "Mudança repentina de plano, corte de tarefas ou decisão que não espera. Também pode ser hora de colher o que você preparou.",
+    "dinheiro": "Reduza excessos e revise contratos com firmeza. Decisões por impulso podem sair caras.",
+    "saude": "Pede atenção ao se movimentar e ao lidar com objetos, sem medo exagerado. Consulte um profissional diante de dor ou decisão importante.",
+    "espiritual": "Convida a cortar crenças e hábitos que prendem. O desapego fica mais fácil quando você sabe o que quer preservar."
+  },
+  "conselho": "Decida com precisão e corte só o necessário. Firmeza funciona melhor do que agressividade.",
+  "sombra": "A lâmina apressada fere sem precisar. Cuidado com palavras definitivas ditas por impulso.",
+  "tempo": "De repente, quando menos se espera.",
+  "pessoa": "Alguém direto, decidido e às vezes cortante. Pode trabalhar com instrumentos de precisão ou tomar decisões difíceis.",
+  "variacoes": "As leituras europeias destacam perigo, corte súbito e a direção da lâmina, que mostra onde ela atua. No Brasil, o nome As Transformações também aparece, e o corte pode ser bom ou ruim conforme as vizinhas. Algumas linhas associam a carta a Obaluaê.",
+  "compor": {
+    "sujeito": "um corte decisivo",
+    "qualidade": "com um corte repentino",
+    "desfecho": "uma ruptura que limpa o caminho",
+    "amor": "uma decisão clara ou um limite necessário",
+    "trabalho": "uma mudança brusca ou a hora da colheita",
+    "conselho": "corte apenas o que já não serve"
+  },
+  "dia": {
+    "tema": "Decidir com precisão",
+    "observar": "Perceba onde a indecisão está custando mais que a escolha.",
+    "conselho": "Corte um excesso: uma tarefa, um gasto ou uma conversa sem fim.",
+    "proximas24h": "Um imprevisto pode mudar o plano. Respire antes de reagir e vá com atenção.",
+    "pergunta": "O que eu preciso cortar para poder colher?"
+  },
+  "combinacoes": [
+    {
+      "com": 2,
+      "titulo": "Alívio repentino",
+      "texto": "Um corte abre espaço para uma chance simples. O que parecia perda pode livrar você de um peso."
+    },
+    {
+      "com": 4,
+      "titulo": "Ruptura no lar",
+      "texto": "Uma decisão mexe com a casa ou com um costume de família. Planeje as consequências práticas antes de agir."
+    },
+    {
+      "com": 5,
+      "titulo": "Cuidado com o corpo",
+      "texto": "Pede atenção e avaliação profissional quando houver preocupação. Também simboliza podar o hábito que gasta suas forças."
+    },
+    {
+      "com": 7,
+      "titulo": "Corte da intriga",
+      "texto": "Uma atitude objetiva encerra manipulações ou complicações. Diga pouco e mantenha o limite."
+    },
+    {
+      "com": 8,
+      "titulo": "Final sem volta",
+      "texto": "O corte confirma um encerramento. Resolva o que falta e permita um período de descanso."
+    },
+    {
+      "com": 11,
+      "titulo": "Discussão afiada",
+      "texto": "As palavras podem ferir mais que o motivo da briga. Interrompa a conversa e retome quando a raiva baixar."
+    },
+    {
+      "com": 21,
+      "titulo": "Bloqueio rompido",
+      "texto": "A lâmina abre passagem onde tudo estava travado. A mudança vem de uma só vez, então prepare o próximo passo."
+    },
+    {
+      "com": 24,
+      "titulo": "Coração ferido",
+      "texto": "Uma separação ou frase dura machuca o afeto. Dê tempo ao sentimento e não transforme a dor em vingança."
+    },
+    {
+      "com": 25,
+      "titulo": "Acordo rompido",
+      "texto": "Um compromisso é cortado ou precisa de novos limites. Confira direitos e responsabilidades antes de sair."
+    },
+    {
+      "com": 27,
+      "titulo": "Resposta cortante",
+      "texto": "Uma mensagem breve e definitiva encerra a dúvida. Releia o texto antes de enviar ou responder."
+    }
+  ]
+}

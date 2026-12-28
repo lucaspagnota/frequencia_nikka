@@ -1,0 +1,24 @@
+.registro-topo { display: flex; align-items: flex-start; gap: var(--e2); margin: 0 0 var(--e5) -12px; }
+.registro-topo > div { padding-top: 9px; }
+.registro-topo p { line-height: 1.4; margin-top: 2px; }
+.registro-topo .registro-questao { margin-top: var(--e2); font-size: 1.1rem; }
+.registro-ausente { display: flex; flex-direction: column; align-items: center; gap: var(--e4); padding-block: var(--e7); text-align: center; }
+.registro-dia { display: grid; gap: var(--e5); }
+.registro-dia > .carta { width: min(62%, 260px); margin-inline: auto; }
+.registro-p { margin-top: 6px; }
+.registro-rotulo { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; font-family: var(--fonte-texto); font-size: 1rem; font-weight: 650; color: var(--destaque); }
+.registro-pergunta { margin-bottom: var(--e4); font-family: var(--fonte-titulo); line-height: 1.3; }
+.registro-conteudo { display: flex; flex-direction: column; gap: var(--e6); }
+.registro-opcoes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--e2); margin-top: var(--e3); }
+.registro-opcoes button {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 6px; min-height: 76px; padding: 12px 4px;
+  border: 0; border-radius: var(--raio); background: var(--superficie); font-size: max(13px, 0.875rem); font-weight: 600; line-height: 1.15; transition: background-color 160ms, color 160ms;
+}
+.registro-opcoes button > svg { color: var(--cor-retorno); }
+.registro-opcoes button[aria-pressed='true'] { background: var(--cor-retorno); color: var(--fundo); }
+:is([data-paleta='lavanda'], [data-paleta='rosa-cha']) .registro-opcoes button[aria-pressed='true'] { color: var(--superficie); }
+.registro-opcoes button[aria-pressed='true'] > svg { color: inherit; }
+@media (hover: hover) { .registro-opcoes button[aria-pressed='false']:hover { background: var(--superficie2); } }
+.registro-abre { margin-top: var(--e4); }
+.registro-apagar { align-self: flex-start; color: var(--desafiadora); }
+@media (min-width: 800px) { .registro-dia { grid-template-columns: minmax(220px, 320px) minmax(0, 1fr); gap: var(--e6); align-items: start; } .registro-dia > .carta { width: 100%; } }

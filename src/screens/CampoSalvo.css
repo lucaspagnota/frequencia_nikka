@@ -1,0 +1,4 @@
+.campo-salvo { display: grid; gap: var(--e2); }
+.campo-salvo-rotulo { font-weight: 600; }
+.campo-salvo-situacao { display: flex; align-items: center; gap: 6px; min-height: 1.5em; }
+.campo-salvo-situacao svg { color: var(--positiva); flex: none; }

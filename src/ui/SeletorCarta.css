@@ -1,0 +1,8 @@
+/* altura estável: a folha não encolhe enquanto se busca, e o campo fica acima do teclado */
+.seletor { min-height: min(72dvh, 640px); }
+.seletor-busca { position: sticky; top: calc(var(--e2) * -1); z-index: 2; margin-bottom: var(--e3); padding-bottom: var(--e2); background: var(--superficie); }
+.seletor-busca > svg { top: 25px; z-index: 1; }
+.seletor-busca > .campo { background-color: var(--superficie2); padding-right: 52px; }
+.seletor-limpar { position: absolute; right: 2px; top: 1px; }
+.seletor-vazio { padding: var(--e5) 0; text-align: center; margin-inline: auto; }
+@media (min-width: 700px) { .seletor .grade-cartas { grid-template-columns: repeat(auto-fill, minmax(116px, 1fr)); padding: 4px 6px; } }

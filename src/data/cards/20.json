@@ -1,0 +1,105 @@
+{
+  "id": 20,
+  "nome": "O Jardim",
+  "nomeCurto": "Jardim",
+  "outrosNomes": [
+    "As Ervas",
+    "O Parque"
+  ],
+  "naipe": {
+    "valor": "8",
+    "simbolo": "espadas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, principalmente quando a questão envolve pessoas, encontros ou divulgação.",
+  "palavrasChave": [
+    "encontros",
+    "vida social",
+    "público",
+    "comunidade",
+    "lazer",
+    "divulgação"
+  ],
+  "essencia": "O Jardim é o espaço onde as pessoas se encontram. Ele traz convívio, eventos, grupos e tudo o que se torna público. O que você cultiva junto dos outros tem chance de florescer.",
+  "simbolo": "Imagine um parque aberto em um dia bonito: qualquer um pode entrar, conversar e ser visto. Um jardim também precisa de cuidado frequente para continuar bonito.",
+  "temas": {
+    "amor": "Favorece conhecer gente, sair e assumir a relação diante dos outros. Um encontro pode nascer entre amigos ou em uma festa.",
+    "trabalho": "Bom para redes de contato, eventos, atendimento ao público e divulgação. Mostre seu trabalho.",
+    "dinheiro": "O dinheiro circula por meio de clientes, parcerias e indicações. Cuidado com gastos de lazer feitos por impulso.",
+    "saude": "Ar livre, natureza e boa companhia ajudam a renovar a energia. Inclua pausas agradáveis na semana.",
+    "espiritual": "Fala de crescer em grupo e de sentir o sagrado na natureza. Círculos, rodas e celebrações fazem bem."
+  },
+  "conselho": "Saia do seu canto e participe. Escolha com carinho os ambientes que frequenta, porque eles também cultivam você.",
+  "sombra": "Superficialidade, exposição excessiva e preocupação com a imagem. Muita gente em volta e pouca intimidade.",
+  "tempo": "Durante um evento, uma festa ou um encontro já marcado.",
+  "pessoa": "Alguém sociável, conhecido por muitos, que gosta de reunir as pessoas.",
+  "variacoes": "O sentido de público e convívio é comum às escolas europeias e à brasileira. No Brasil, a carta também aparece como As Ervas e é ligada em algumas casas a Ossãe, orixá das folhas, o que reforça a cura pela natureza.",
+  "compor": {
+    "sujeito": "um encontro entre pessoas",
+    "qualidade": "com participação de outras pessoas",
+    "desfecho": "uma vida social mais aberta",
+    "amor": "programas a dois e convívio com amigos",
+    "trabalho": "contatos, público e divulgação",
+    "conselho": "participe e deixe que vejam você"
+  },
+  "dia": {
+    "tema": "Convívio e abertura",
+    "observar": "Observe com quem você conversa hoje e como se sente depois de cada encontro.",
+    "conselho": "Aceite um convite ou puxe uma conversa que você vinha adiando.",
+    "proximas24h": "Um encontro, um grupo ou uma publicação pode movimentar seu dia.",
+    "pergunta": "Quais companhias fazem florescer o melhor de mim?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Convite a caminho",
+      "texto": "Chega um convite, uma visita ou a notícia de um evento. Também pode ser alguém novo entrando no seu círculo."
+    },
+    {
+      "com": 4,
+      "titulo": "Festa em casa",
+      "texto": "O público encontra o íntimo: reunião de família, almoço com amigos ou casa aberta. Decida até onde quer abrir sua privacidade."
+    },
+    {
+      "com": 9,
+      "titulo": "Celebração bonita",
+      "texto": "Festa, homenagem ou encontro elegante. A gentileza abre portas e deixa boa lembrança."
+    },
+    {
+      "com": 12,
+      "titulo": "Conversa que se espalha",
+      "texto": "Muitas vozes ao mesmo tempo. Serve para divulgar um projeto, mas pede cuidado com fofocas."
+    },
+    {
+      "com": 13,
+      "titulo": "Turma nova",
+      "texto": "Escola, parque, festa infantil ou um grupo que está começando. Chegue com curiosidade."
+    },
+    {
+      "com": 16,
+      "titulo": "Projeção pública",
+      "texto": "Seu nome ou sua ideia ganha alcance. Ótimo para redes, arte e tudo que precisa de público."
+    },
+    {
+      "com": 19,
+      "titulo": "Evento oficial",
+      "texto": "O encontro acontece dentro de uma instituição ou segue protocolo. Conheça as regras antes de aparecer."
+    },
+    {
+      "com": 24,
+      "titulo": "Amor à vista de todos",
+      "texto": "Um afeto pode nascer em ambiente social, ou uma relação passa a ser mostrada com naturalidade."
+    },
+    {
+      "com": 25,
+      "titulo": "Compromisso público",
+      "texto": "Noivado, casamento, contrato anunciado ou parceria com um grupo. A promessa tem testemunhas."
+    },
+    {
+      "com": 27,
+      "titulo": "Convite publicado",
+      "texto": "Convite, anúncio, post ou comunicado aberto. Releia antes de enviar, porque muita gente verá."
+    }
+  ]
+}

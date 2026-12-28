@@ -1,0 +1,44 @@
+.mesa { container-type: inline-size; width: 100%; display: grid; align-content: center; --vao-x: 12px; --vao-y: 14px; --legenda: 30px; --menor: 84px; --maior: 190px; --reserva: 262px; }
+/* a carta cabe na largura e, quando dá, a tiragem inteira cabe na altura da tela */
+.mesa-quadro {
+  --carta: min(
+    (100cqw - (var(--colunas) - 1) * var(--vao-x)) / var(--colunas),
+    max(var(--menor), ((100dvh - var(--reserva)) / var(--linhas) - var(--legenda) - var(--vao-y)) / 1.59),
+    var(--maior));
+  display: flex; flex-direction: column; align-items: center; gap: var(--vao-y);
+}
+.mesa-linha { display: flex; justify-content: center; gap: var(--vao-x); }
+.mesa-casa, .mesa-vao { flex: none; width: var(--carta); }
+.mesa-casa { position: relative; }
+.mesa-casa .carta-legenda, .mesa-vazia .carta-legenda { margin-top: 7px; font-size: max(13px, 0.875rem); line-height: 1.2; overflow-wrap: normal; }
+
+.mesa[data-n='1'] { --maior: 260px; --reserva: 330px; }
+.mesa[data-tiragem='cinco'] { --vao-x: 6px; }
+.mesa[data-tiragem='piramide'] { --vao-x: 8px; --vao-y: 10px; --menor: 78px; }
+.mesa[data-n='10'], .mesa[data-n='11'], .mesa[data-n='12'] { --vao-x: 8px; --menor: 78px; }
+.mesa[data-tiragem='tableau'] { --vao-x: 4px; --vao-y: 5px; --legenda: 0px; --menor: 40px; --maior: 116px; }
+
+.mesa-vazia { display: block; width: 100%; padding: 0; background: none; border: 0; text-align: center; color: var(--texto-suave); }
+.mesa-vazia-corpo { display: grid; place-items: center; aspect-ratio: 100 / 159; border-radius: 8px; background: var(--superficie); font-family: var(--fonte-titulo); font-size: clamp(0.9rem, 5cqw, 1.8rem); }
+.mesa-vazia[data-atual] .mesa-vazia-corpo { background: var(--superficie2); color: var(--destaque); box-shadow: 0 0 0 2px var(--destaque); }
+
+.mesa-resumo { display: flex; flex-direction: column; align-items: flex-start; gap: var(--e3); animation: mesa-resumo 260ms; }
+@keyframes mesa-resumo { from { opacity: 0; } }
+.mesa-resumo-topo { display: grid; grid-template-columns: minmax(120px, 150px) minmax(0, 1fr); gap: var(--e4); align-items: center; width: 100%; margin: var(--e1) 0; }
+.mesa-resumo-topo ul { margin-top: var(--e2); line-height: 1.5; }
+.mesa-resumo .botao { margin-left: -12px; }
+.mesa-passos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e2); width: 100%; }
+.mesa-proxima { flex-direction: row-reverse; }
+
+/* mesa à esquerda e leitura à direita no computador */
+.duo { display: grid; gap: var(--e6); }
+.duo > * { min-width: 0; }
+@media (min-width: 700px) {
+  .mesa { --vao-x: 18px; --vao-y: 18px; }
+  .mesa[data-tiragem='tableau'] { --vao-x: 10px; --vao-y: 12px; }
+}
+@media (min-width: 900px) { .mesa { --reserva: 250px; } .mesa[data-tiragem='tableau'] { --reserva: 170px; --menor: 78px; } }
+@media (min-width: 1100px) {
+  .duo:not([data-largo]) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  .duo:not([data-largo]) > :first-child { position: sticky; top: var(--e5); }
+}

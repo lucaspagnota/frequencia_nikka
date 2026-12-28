@@ -1,0 +1,104 @@
+{
+  "id": 21,
+  "nome": "A Montanha",
+  "nomeCurto": "Montanha",
+  "outrosNomes": [
+    "As Pedras"
+  ],
+  "naipe": {
+    "valor": "8",
+    "simbolo": "paus"
+  },
+  "polaridade": "desafiadora",
+  "simNao": "nao",
+  "simNaoTexto": "Não por agora. Há um bloqueio que pede paciência ou outro caminho.",
+  "palavrasChave": [
+    "obstáculo",
+    "bloqueio",
+    "demora",
+    "resistência",
+    "desafio",
+    "firmeza"
+  ],
+  "essencia": "A Montanha mostra algo grande no meio do caminho: um atraso, um limite ou alguém que resiste. Ela pede paciência e estratégia. Forçar a passagem cansa, enquanto contornar ou subir por etapas funciona melhor.",
+  "simbolo": "Uma montanha não sai do lugar porque você tem pressa. Quem caminha até ela aprende a escolher a trilha, dosar o fôlego e respeitar o tempo.",
+  "temas": {
+    "amor": "Há distância, orgulho ou uma dificuldade que ninguém quer nomear. Fale do bloqueio antes de cobrar movimento.",
+    "trabalho": "Projetos travam, respostas demoram ou a concorrência pesa. Divida a meta em etapas menores.",
+    "dinheiro": "Pagamentos e negociações podem atrasar. Monte uma reserva e evite contar com valores ainda não recebidos.",
+    "saude": "Sugere cansaço e rigidez, como quem carrega peso demais. Descanse, movimente-se com gentileza e busque um profissional se o incômodo continuar.",
+    "espiritual": "A dificuldade ensina firmeza e silêncio. Olhe para a montanha como lugar de aprendizado e força."
+  },
+  "conselho": "Pare de empurrar a pedra e estude o terreno. Escolha entre esperar, contornar ou pedir ajuda para subir.",
+  "sombra": "Teimosia, frieza e estagnação. Às vezes o maior obstáculo é a recusa em mudar de ideia.",
+  "tempo": "Demorado: meses ou mais. Indica atraso no que já estava previsto.",
+  "pessoa": "Alguém teimoso, fechado ou difícil de convencer. Pode representar um adversário.",
+  "variacoes": "A leitura europeia destaca obstáculo, demora e inimigo, e a tradição de distância diz que, longe da pessoa, ela pode indicar amigos influentes. No Brasil ela também surge como As Pedras, associada em algumas casas a Xangô, e ganha um sentido de justiça e força para resistir.",
+  "compor": {
+    "sujeito": "um obstáculo no caminho",
+    "qualidade": "com demora e resistência",
+    "desfecho": "uma pausa que exige estratégia",
+    "amor": "distância ou orgulho a vencer",
+    "trabalho": "atrasos e metas difíceis",
+    "conselho": "contorne o obstáculo por etapas"
+  },
+  "dia": {
+    "tema": "Paciência diante do obstáculo",
+    "observar": "Perceba o que está parado e se a sua pressa ajuda ou piora.",
+    "conselho": "Escolha uma única parte do problema e avance só nela.",
+    "proximas24h": "Algo pode atrasar ou exigir mais esforço. Deixe folga na agenda.",
+    "pergunta": "Este obstáculo pede que eu suba, contorne ou espere?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Notícia atrasada",
+      "texto": "A resposta demora ou chega pela metade. Confirme o recebimento e tenha um plano para a espera."
+    },
+    {
+      "com": 3,
+      "titulo": "Viagem travada",
+      "texto": "Deslocamento, mudança ou negócio distante encontra barreiras. Revise datas, documentos e custos."
+    },
+    {
+      "com": 6,
+      "titulo": "Neblina no alto",
+      "texto": "O problema parece maior porque faltam informações. Espere clarear antes de tomar uma decisão grande."
+    },
+    {
+      "com": 10,
+      "titulo": "Corte no bloqueio",
+      "texto": "Uma decisão rápida abre passagem. O alívio vem, mas pode exigir abrir mão de algo."
+    },
+    {
+      "com": 17,
+      "titulo": "Mudança emperrada",
+      "texto": "A transformação existe, só que encontra resistência. Prepare o terreno e avance aos poucos."
+    },
+    {
+      "com": 22,
+      "titulo": "Desvio necessário",
+      "texto": "O caminho direto está fechado, mas há alternativas. Compare as rotas em vez de insistir na mesma."
+    },
+    {
+      "com": 23,
+      "titulo": "Pedra que se desgasta",
+      "texto": "O obstáculo diminui devagar. Também alerta para o cansaço de lutar sem pausa."
+    },
+    {
+      "com": 24,
+      "titulo": "Coração guardado",
+      "texto": "Sentimentos existem atrás de uma defesa alta. Paciência e constância aproximam mais que cobrança."
+    },
+    {
+      "com": 33,
+      "titulo": "Solução encontrada",
+      "texto": "A chave mostra a passagem. O problema tem saída concreta, e a persistência compensa."
+    },
+    {
+      "com": 36,
+      "titulo": "Peso em dobro",
+      "texto": "A caminhada fica pesada e pede apoio. Reduza a carga, peça ajuda e lembre que fases difíceis também terminam."
+    }
+  ]
+}

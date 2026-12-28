@@ -1,0 +1,104 @@
+{
+  "id": 24,
+  "nome": "O Coração",
+  "nomeCurto": "Coração",
+  "outrosNomes": [
+    "Os Sentimentos"
+  ],
+  "naipe": {
+    "valor": "Valete",
+    "simbolo": "copas"
+  },
+  "polaridade": "positiva",
+  "simNao": "sim",
+  "simNaoTexto": "Sim, com sentimento verdadeiro. O coração está envolvido na resposta.",
+  "palavrasChave": [
+    "amor",
+    "afeto",
+    "carinho",
+    "paixão",
+    "generosidade",
+    "perdão"
+  ],
+  "essencia": "O Coração fala do que você sente e valoriza de verdade. Traz amor, carinho, alegria e vontade de cuidar. Em qualquer assunto, mostra onde está a emoção que move a história.",
+  "simbolo": "O coração bate sem ninguém mandar. A imagem lembra que o sentimento é vivo, precisa de ritmo e dá calor a tudo o que está perto.",
+  "temas": {
+    "amor": "É a carta central do amor: atração, ternura e reciprocidade. Bom momento para demonstrar o que sente.",
+    "trabalho": "Aponta para fazer algo com gosto e para um ambiente mais humano. Seu entusiasmo contagia.",
+    "dinheiro": "O dinheiro segue o que você ama, e pode surgir vontade de presentear. Equilibre generosidade e orçamento.",
+    "saude": "Cuidar das emoções também é cuidar de si. Reserve tempo para afeto e descanso e busque apoio profissional quando precisar.",
+    "espiritual": "Convida à compaixão, ao perdão e à gratidão. Amar com presença é uma forma de oração."
+  },
+  "conselho": "Diga o que sente com simplicidade e escute a resposta com a mesma abertura.",
+  "sombra": "Idealização, carência e decisões tomadas só pela emoção. Dar demais e esquecer de si.",
+  "tempo": "Quando o sentimento amadurecer. Quem marca o ritmo é a emoção.",
+  "pessoa": "Alguém afetuoso, generoso ou por quem há sentimento.",
+  "variacoes": "É uma das cartas com menos divergência: amor e afeto aparecem em todas as escolas. A leitura brasileira costuma ampliar o tema para os sentimentos em geral, inclusive os desequilíbrios emocionais quando há cartas pesadas ao redor.",
+  "compor": {
+    "sujeito": "um sentimento verdadeiro",
+    "qualidade": "com carinho e emoção",
+    "desfecho": "uma abertura afetiva",
+    "amor": "amor, ternura e vontade de estar junto",
+    "trabalho": "entusiasmo e gosto pelo que se faz",
+    "conselho": "demonstre o que sente com simplicidade"
+  },
+  "dia": {
+    "tema": "Afeto em primeiro lugar",
+    "observar": "Perceba o que aquece e o que aperta seu coração hoje.",
+    "conselho": "Faça um gesto de carinho sem esperar uma data especial.",
+    "proximas24h": "Uma conversa afetuosa ou um gesto de cuidado pode mudar o tom do dia.",
+    "pergunta": "O que eu amo e estou deixando para depois?"
+  },
+  "combinacoes": [
+    {
+      "com": 1,
+      "titulo": "Amor chegando",
+      "texto": "Uma pessoa nova, uma declaração ou um convite mexe com seus sentimentos. O ritmo é rápido e animado."
+    },
+    {
+      "com": 4,
+      "titulo": "Amor em casa",
+      "texto": "Afeto com clima de família, estabilidade e aconchego. Pode falar de morar junto."
+    },
+    {
+      "com": 8,
+      "titulo": "Luto afetivo",
+      "texto": "Um sentimento encerra seu ciclo e precisa de tempo para ser sentido. Acolha a tristeza sem pressa."
+    },
+    {
+      "com": 10,
+      "titulo": "Emoção cortante",
+      "texto": "Uma palavra ou decisão brusca machuca. Respire antes de responder e cuide da ferida."
+    },
+    {
+      "com": 14,
+      "titulo": "Afeto com cautela",
+      "texto": "Desejo e desconfiança andam juntos. Observe se as atitudes combinam com as palavras."
+    },
+    {
+      "com": 25,
+      "titulo": "Compromisso por amor",
+      "texto": "É uma das combinações mais citadas para namoro sério, noivado ou casamento. O sentimento quer virar promessa."
+    },
+    {
+      "com": 27,
+      "titulo": "Carta de amor",
+      "texto": "Mensagem carinhosa, declaração ou pedido de desculpas. Escrever ajuda a dizer o que a voz evita."
+    },
+    {
+      "com": 31,
+      "titulo": "Amor radiante",
+      "texto": "Alegria, calor e reciprocidade. A relação cresce às claras e faz bem aos dois."
+    },
+    {
+      "com": 33,
+      "titulo": "Coração aberto",
+      "texto": "Uma barreira emocional se desfaz. O amor também aparece como solução para um impasse."
+    },
+    {
+      "com": 36,
+      "titulo": "Amor que pesa",
+      "texto": "O sentimento envolve sacrifício, dever ou saudade. Verifique se o peso está sendo dividido."
+    }
+  ]
+}

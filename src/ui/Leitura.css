@@ -1,0 +1,57 @@
+.leitura { display: flex; flex-direction: column; gap: var(--e6); }
+.leitura-lista { display: flex; flex-direction: column; gap: var(--e2); margin-top: var(--e3); }
+
+.leitura-frase { padding: var(--e5); border-radius: var(--raio-grande); background: var(--papel); color: var(--tinta); }
+.leitura-frase h3 { font-size: 1rem; color: #8f2f2a; margin-bottom: 6px; }
+.leitura-frase p { font-family: var(--fonte-titulo); font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem); line-height: 1.32; }
+
+.leitura-centro { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--e4); align-items: center; }
+.leitura-centro p { margin-top: 6px; }
+
+.origem { display: inline-block; padding: 3px 10px; border-radius: 8px; font-size: max(13px, 0.8125rem); font-weight: 600; line-height: 1.4; background: var(--superficie2); color: var(--texto); }
+.origem[data-origem='tradicao'] { background: var(--apoio); color: var(--fundo); }
+:is([data-paleta='lavanda'], [data-paleta='rosa-cha']) .origem[data-origem='tradicao'] { color: var(--superficie); }
+
+.temas { display: flex; flex-direction: column; gap: var(--e2); }
+.temas > div { padding: 12px var(--e4) 14px; border-radius: var(--raio); background: var(--fundo-tema, var(--superficie2)); }
+.temas dt { display: flex; align-items: center; gap: 8px; font-weight: 650; color: var(--cor-tema, var(--destaque)); }
+.temas dd { margin: 2px 0 0; line-height: 1.45; }
+
+/* Recolhíveis ----------------------------------------------------------- */
+summary { list-style: none; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+.par, .grupo { border-radius: var(--raio); background: var(--superficie); }
+.par > summary, .grupo > summary { display: flex; align-items: center; gap: var(--e3); min-height: 64px; padding: 10px 12px; border-radius: var(--raio); }
+.par > summary > svg, .grupo > summary > svg { flex: none; color: var(--texto-suave); rotate: 90deg; transition: rotate 220ms var(--sai); }
+[open] > summary > svg { rotate: -90deg !important; }
+.par-cartas { flex: none; display: flex; gap: 4px; }
+.par-cartas .carta { width: 44px; }
+.par-texto { flex: 1; min-width: 0; }
+.par-texto > * { display: block; line-height: 1.25; }
+.par-texto strong { font-family: var(--fonte-titulo); font-weight: 400; font-size: 1.1rem; }
+.par-corpo { display: flex; flex-direction: column; align-items: flex-start; gap: var(--e3); padding: 2px var(--e4) var(--e4); animation: leitura-abre 260ms var(--sai); }
+.par-corpo .temas { width: 100%; }
+@keyframes leitura-abre { from { opacity: 0; translate: 0 -6px; } }
+@media (hover: hover) { .par > summary:hover, .grupo > summary:hover { background: var(--superficie2); } }
+
+.grupo > summary { padding: 14px var(--e4); }
+.grupo > summary > :first-child { flex: 1; }
+.grupo > summary > :first-child > * { display: block; line-height: 1.3; }
+.grupo > summary strong { font-family: var(--fonte-titulo); font-weight: 400; font-size: 1.2rem; }
+.grupo-n { white-space: nowrap; }
+.grupo > .leitura-lista { margin: 0; padding: 4px var(--e3) var(--e3); }
+.grupo .par { background: var(--superficie2); }
+.grupo .par .temas > div:not([data-tema]) { background: var(--superficie); }
+.leitura > .grupo + .grupo { margin-top: calc(var(--e5) * -1); }
+
+.posicao { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: var(--e4); align-items: start; padding: var(--e3) 0; }
+.posicao h4 { font-size: 1.1rem; line-height: 1.25; }
+.posicao h4 span { display: block; font-family: var(--fonte-texto); font-size: 0.9375rem; font-weight: 650; }
+.posicao .pequeno { margin-bottom: 6px; }
+
+/* Grand Tableau --------------------------------------------------------- */
+.grupos { display: grid; gap: var(--e6) var(--e5); }
+.fecho-cartas { display: grid; grid-template-columns: repeat(4, minmax(0, 92px)); gap: var(--e2); margin: var(--e3) 0 var(--e2); }
+@media (min-width: 700px) { .grupos { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } .leitura-tableau { gap: var(--e5); } }
+@media (prefers-reduced-motion: reduce) { @keyframes leitura-abre { from { opacity: 0; } } .par > summary > svg, .grupo > summary > svg { transition: none; } }
+.maiuscula::first-letter { text-transform: uppercase; }
