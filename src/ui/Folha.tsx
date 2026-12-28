@@ -18,6 +18,29 @@ if (typeof window !== 'undefined') {
   })
 }
 
+/** Enquanto aberta, o "voltar" do aparelho fecha em vez de sair da tela. */
+export function useVoltarFecha(aberta: boolean, aoFechar: () => void) {
+  const id = useId()
+  const fechar = useRef(aoFechar)
+  useEffect(() => { fechar.current = aoFechar })
+  useEffect(() => {
+    if (!aberta) return
+    const chave = `${id}-${history.length}-${Math.round(performance.now())}`
+    const eu: Aberta = { id: chave, fechar: () => fechar.current() }
+    // adiado: o ciclo duplo do StrictMode não chega a criar entrada
+    const t = setTimeout(() => {
+      history.pushState({ ...(history.state as object | null), folha: chave }, '')
+      pilha.push(eu)
+    })
+    return () => {
+      clearTimeout(t)
+      const i = pilha.indexOf(eu)
+      if (i >= 0) pilha.splice(i, 1)
+      if (marca() === chave) history.back()
+    }
+  }, [aberta, id])
+}
+
 export function Folha({ aberta, aoFechar, titulo, children, rodape, larga }: {
   aberta: boolean; aoFechar: () => void; titulo: string; children: ReactNode
   /** ações fixas embaixo */
@@ -27,8 +50,7 @@ export function Folha({ aberta, aoFechar, titulo, children, rodape, larga }: {
 }) {
   const ref = useRef<HTMLDialogElement>(null)
   const id = useId()
-  const fechar = useRef(aoFechar)
-  useEffect(() => { fechar.current = aoFechar })
+  useVoltarFecha(aberta, aoFechar)
 
   // mantém o conteúdo durante a saída
   const [montada, setMontada] = useState(aberta)
@@ -47,23 +69,6 @@ export function Folha({ aberta, aoFechar, titulo, children, rodape, larga }: {
     const t = setTimeout(() => setMontada(false), 340)
     return () => clearTimeout(t)
   }, [aberta])
-
-  useEffect(() => {
-    if (!aberta) return
-    const chave = `${id}-${history.length}-${Math.round(performance.now())}`
-    const eu: Aberta = { id: chave, fechar: () => fechar.current() }
-    // adiado: o ciclo duplo do StrictMode não chega a criar entrada
-    const t = setTimeout(() => {
-      history.pushState({ ...(history.state as object | null), folha: chave }, '')
-      pilha.push(eu)
-    })
-    return () => {
-      clearTimeout(t)
-      const i = pilha.indexOf(eu)
-      if (i >= 0) pilha.splice(i, 1)
-      if (marca() === chave) history.back()
-    }
-  }, [aberta, id])
 
   // rolagem: nada atrás se move, nem onde overscroll-behavior não alcança
   useEffect(() => {

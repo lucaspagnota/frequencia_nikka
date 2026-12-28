@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { useRota } from '../lib/rota'
+import { TrocaVersao } from './TrocaVersao'
 import { Icone, type NomeIcone } from './Icone'
 import { Flor, FolhaDesenho, PetalasFlor } from './Motivos'
 import './Estrutura.css'
@@ -21,6 +22,7 @@ export function Estrutura({ children, imersiva = false }: { children: ReactNode;
     <div className="estrutura" data-imersiva={imersiva || undefined}>
       <header className="topo">
         <a className="marca" href="#hoje">Frequência Nikka</a>
+        <TrocaVersao />
         <a className="botao-icone topo-ajustes" href="#ajustes" aria-label="Ajustes" aria-current={atual(base === 'ajustes')}><Icone nome="ajustes" /></a>
       </header>
       <nav className="nav" aria-label="Principal">

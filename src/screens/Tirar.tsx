@@ -123,10 +123,17 @@ export function Tirar() {
 function Escolha({ s, t, mudar, aoEmbaralhar, aoMontar }: {
   s: Sessao; t: Tiragem; mudar: (p: Partial<Sessao>) => void; aoEmbaralhar: () => void; aoMontar: () => void
 }) {
+  // no layout 2 os tipos correm para o lado: a escolha atual começa à vista
+  const tipos = useRef<HTMLFieldSetElement>(null)
+  useEffect(() => {
+    const el = tipos.current!
+    const atual = el.querySelector<HTMLElement>('label:has(:checked)')
+    if (atual) el.scrollLeft = atual.offsetLeft - (el.clientWidth - atual.offsetWidth) / 2
+  }, [])
   return (
     <div className="pagina tirar-escolha">
       <h1 className="titulo-1">Tirar as cartas</h1>
-      <fieldset className="tirar-tipos">
+      <fieldset className="tirar-tipos" ref={tipos}>
         <legend className="so-leitor">Escolha a tiragem</legend>
         {TIRAGENS.map((x) => (
           <label key={x.id} className="tirar-tipo">

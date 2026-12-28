@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { RegistroDia } from '../types'
-import { arte, carta } from '../lib/cartas'
-import { acoes, hoje, useEstado } from '../lib/estado'
+import { carta } from '../lib/cartas'
+import { acoes, useEstado } from '../lib/estado'
 import { ir } from '../lib/rota'
 import { sortear } from '../lib/sorteio'
 import { avisar } from '../ui/Aviso'
@@ -13,39 +13,14 @@ import { FolhaDesenho, PetalasFlor } from '../ui/Motivos'
 import { Instalar } from '../ui/Instalar'
 import { SeletorCarta } from '../ui/SeletorCarta'
 import { CampoSalvo } from './CampoSalvo'
-import { useNoTopo } from './comum'
+import { arteChegar, dataPorExtenso, useDia, useNoTopo } from './comum'
 import './Hoje.css'
 
 const GIRO = 720
 
-/** Data local, atualizada quando o app volta à frente em outro dia. */
-function useDia(): string {
-  const [dia, setDia] = useState(() => hoje())
-  useEffect(() => {
-    const conferir = () => setDia(hoje())
-    document.addEventListener('visibilitychange', conferir)
-    const t = setInterval(conferir, 60_000)
-    return () => { document.removeEventListener('visibilitychange', conferir); clearInterval(t) }
-  }, [])
-  return dia
-}
-
-function dataPorExtenso(dia: string): string {
-  const [a, m, d] = dia.split('-').map(Number)
-  const texto = new Date(a, m - 1, d).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' })
-  return texto[0].toUpperCase() + texto.slice(1)
-}
-
 /** Fechar a folha volta uma entrada no histórico e o navegador repõe a rolagem antiga; só depois dá para subir até a carta. */
 function depoisDaFolha(f: () => void) {
   setTimeout(() => { scrollTo(0, 0); f() }, 160)
-}
-
-/** Espera a arte, mas não mais que um instante: sem ela a carta mostra a versão provisória. */
-function arteChegar(id: number): Promise<unknown> {
-  const img = new Image()
-  img.src = arte(id, 'g')
-  return Promise.race([img.decode().catch(() => {}), new Promise((r) => setTimeout(r, 700))])
 }
 
 export function Hoje() {

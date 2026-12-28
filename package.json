@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/lucaspagnota/frequencia_nikka#readme",
   "dependencies": {
+    "@fontsource-variable/anybody": "^6.0.1",
     "@fontsource-variable/figtree": "^6.0.0",
     "@fontsource/yeseva-one": "^6.0.1",
     "react": "^19.3.1",

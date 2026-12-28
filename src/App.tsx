@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef } from 'react'
+import { useEffect } from 'react'
 import { useEstado } from './lib/estado'
 import { pintarBarras } from './lib/aparelho'
 import { useRota } from './lib/rota'
@@ -13,7 +13,8 @@ import { Combinar } from './screens/Combinar'
 import { Tirar } from './screens/Tirar'
 import { Diario } from './screens/Diario'
 import { Registro } from './screens/Registro'
-import { focarTitulo } from './screens/comum'
+import { useChegada } from './screens/chegada'
+import { App2 } from './v2/App2'
 
 function Tela({ rota }: { rota: string }) {
   const [area, ...resto] = rota.split('-')
@@ -30,40 +31,23 @@ function Tela({ rota }: { rota: string }) {
   }
 }
 
-const cartaDa = (tela: string) => /^carta-(\d+)$/.exec(tela)?.[1]
-
-/** Ao trocar de tela: rolagem no alto e foco no título. Ao voltar de uma ficha, o foco volta à carta que a abriu. */
-function useChegada(rota: string) {
-  // Combinar muda o endereço a cada carta escolhida, mas é uma tela só
-  const tela = rota.startsWith('combinar') ? 'combinar' : rota
-  const anterior = useRef(tela)
-  const origens = useRef(new Map<string, string>())
-
-  // Cartas cuida da própria rolagem
-  useLayoutEffect(() => { if (tela !== 'cartas') scrollTo(0, 0) }, [tela])
-
-  useEffect(() => {
-    const antes = anterior.current
-    if (antes === tela) return
-    anterior.current = tela
-    const aberta = cartaDa(tela)
-    if (aberta && !cartaDa(antes)) origens.current.set(antes, aberta)
-    const origem = cartaDa(antes) && origens.current.get(tela)
-    origens.current.delete(tela)
-    const botao = origem && document.querySelector<HTMLElement>(`#conteudo button[data-carta="${origem}"]`)
-    if (botao) botao.focus({ preventScroll: true })
-    else focarTitulo()
-  }, [tela])
+function App1() {
+  const rota = useRota()
+  useChegada(rota)
+  return (
+    <Estrutura imersiva={rota.startsWith('carta-') || rota === 'treino'}>
+      <Tela rota={rota} />
+    </Estrutura>
+  )
 }
 
 export function App() {
-  const rota = useRota()
   const ajustes = useEstado((e) => e.ajustes)
-  useChegada(rota)
 
   useEffect(() => {
     const raiz = document.documentElement
     raiz.dataset.paleta = ajustes.paleta
+    raiz.dataset.visual = String(ajustes.visual)
     if (ajustes.texto === 'normal') delete raiz.dataset.texto
     else raiz.dataset.texto = ajustes.texto
     const fundo = getComputedStyle(raiz).getPropertyValue('--fundo').trim()
@@ -72,9 +56,7 @@ export function App() {
 
   return (
     <>
-      <Estrutura imersiva={rota.startsWith('carta-') || rota === 'treino'}>
-        <Tela rota={rota} />
-      </Estrutura>
+      {ajustes.visual === 2 ? <App2 /> : <App1 />}
       <Avisos />
     </>
   )

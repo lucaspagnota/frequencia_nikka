@@ -100,7 +100,7 @@ export function validarEstado(v: unknown): { ok: true; estado: Estado } | { ok: 
       ok: true,
       estado: {
         versao: 1,
-        ajustes: { paleta: umDe(a.paleta, PALETAS, 'paleta'), texto: umDe(a.texto, TEXTOS, 'tamanho do texto'), horaLembrete: a.horaLembrete },
+        ajustes: { paleta: umDe(a.paleta, PALETAS, 'paleta'), texto: umDe(a.texto, TEXTOS, 'tamanho do texto'), horaLembrete: a.horaLembrete, visual: a.visual === 2 ? 2 : 1 },
         progresso, diario,
       },
     }

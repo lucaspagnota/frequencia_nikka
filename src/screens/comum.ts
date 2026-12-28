@@ -1,4 +1,6 @@
-import { useEffect, useLayoutEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { arte } from '../lib/cartas'
+import { hoje } from '../lib/estado'
 
 /** Trocar de tela por hash não mexe na rolagem: cada tela começa do alto. */
 export function useNoTopo(chave?: unknown): void {
@@ -21,4 +23,29 @@ export function useFocoNoTitulo(etapa: unknown): void {
     anterior.current = etapa
     focarTitulo()
   }, [etapa])
+}
+
+/** Data local, atualizada quando o app volta à frente em outro dia. */
+export function useDia(): string {
+  const [dia, setDia] = useState(() => hoje())
+  useEffect(() => {
+    const conferir = () => setDia(hoje())
+    document.addEventListener('visibilitychange', conferir)
+    const t = setInterval(conferir, 60_000)
+    return () => { document.removeEventListener('visibilitychange', conferir); clearInterval(t) }
+  }, [])
+  return dia
+}
+
+export function dataPorExtenso(dia: string): string {
+  const [a, m, d] = dia.split('-').map(Number)
+  const texto = new Date(a, m - 1, d).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' })
+  return texto[0].toUpperCase() + texto.slice(1)
+}
+
+/** Espera a arte, mas não mais que um instante: sem ela a carta mostra a versão provisória. */
+export function arteChegar(id: number): Promise<unknown> {
+  const img = new Image()
+  img.src = arte(id, 'g')
+  return Promise.race([img.decode().catch(() => {}), new Promise((r) => setTimeout(r, 700))])
 }
