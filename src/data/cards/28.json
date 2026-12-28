@@ -36,12 +36,12 @@
   "pessoa": "Você, se escolher esta carta para se representar, ou alguém importante na sua vida.",
   "variacoes": "Na tradição, O Homem indica o consulente homem ou o parceiro de uma consulente. Hoje muitos leitores deixam a pessoa escolher a carta com que se identifica, e em relações entre pessoas do mesmo gênero O Homem e A Mulher podem representar qualquer dos dois. No Brasil também se diz O Cigano.",
   "compor": {
-    "sujeito": "uma pessoa importante na questão",
-    "qualidade": "com influência de alguém próximo",
-    "desfecho": "uma atitude pessoal mais clara",
-    "amor": "alguém que se faz presente",
-    "trabalho": "um colega, cliente ou chefia em destaque",
-    "conselho": "tome a iniciativa que cabe a você"
+    "sujeito": "alguém de atitude",
+    "qualidade": "nas mãos de alguém",
+    "desfecho": "põe alguém no comando",
+    "amor": "um interesse demonstrado em atos",
+    "trabalho": "um colega ou cliente que decide",
+    "conselho": "faça a sua parte"
   },
   "dia": {
     "tema": "Presença e atitude",
@@ -93,7 +93,7 @@
     },
     {
       "com": 29,
-      "titulo": "Encontro de duas pessoas",
+      "titulo": "Relação em foco",
       "texto": "A relação entre os dois fica no centro da leitura. Veja quais cartas estão entre eles."
     },
     {

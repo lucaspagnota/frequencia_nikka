@@ -62,6 +62,15 @@ export function Combinar({ inicial }: { inicial: number[] }) {
     return () => olho.disconnect()
   }, [])
 
+  // no computador a coluna acompanha a grade; se for mais alta que a janela, só gruda depois de mostrar o fim da leitura
+  const lado = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = lado.current!
+    const medir = new ResizeObserver(() => el.style.setProperty('--alto', `${el.offsetHeight}px`))
+    medir.observe(el)
+    return () => medir.disconnect()
+  }, [])
+
   const cartasDe = (ref: RefObject<HTMLElement | null>) => [...(ref.current?.querySelectorAll<HTMLElement>('[data-espaco]') ?? [])]
   /** medido na hora: o observador pode ainda não ter avisado */
   const faixaVisivel = () => palco.current!.getBoundingClientRect().bottom < 60 && getComputedStyle(faixa.current!).display !== 'none'
@@ -107,7 +116,7 @@ export function Combinar({ inicial }: { inicial: number[] }) {
     aplicar(novos, origem ? { voo: { de: origem, caixa: origem.getBoundingClientRect(), em } } : null)
     setTexto('')
     // completou agora, com as cartas fora da vista: sobe para mostrar a leitura
-    if (!completa && novos.every((x) => x !== null) && faixaVisivel()) {
+    if (!completa && novos.every((x) => x !== null) && palco.current!.getBoundingClientRect().bottom < 60) {
       setTimeout(subir, calmo() ? 0 : 480)
     }
   }
@@ -128,7 +137,7 @@ export function Combinar({ inicial }: { inicial: number[] }) {
 
   return (
     <div className="pagina combinar">
-      <div className="comb-lado">
+      <div className="comb-lado" ref={lado}>
         <header className="comb-topo">
           <h1 className="titulo-1">Combinar</h1>
           <Botao variante="texto" icone="embaralhar" onClick={surpresa}>Sortear</Botao>

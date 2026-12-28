@@ -7,7 +7,13 @@ import { Icone, type NomeIcone } from './Icone'
 import './Leitura.css'
 
 export function Origem({ origem }: { origem: LeituraPar['origem'] }) {
-  return <span className="origem" data-origem={origem}>{origem === 'tradicao' ? 'Da tradição' : 'Composta pelo app'}</span>
+  const classica = origem === 'tradicao'
+  return (
+    <span className="origem-linha">
+      <span className="origem" data-origem={origem}>{classica ? 'Dupla clássica' : 'Leitura composta'}</span>
+      <span className="pequeno texto-suave">{classica ? 'texto escrito para este par' : 'junta o sentido das cartas'}</span>
+    </span>
+  )
 }
 
 const TEMAS: { chave: 'amor' | 'trabalho' | 'conselho'; nome: string; icone: NomeIcone }[] = [

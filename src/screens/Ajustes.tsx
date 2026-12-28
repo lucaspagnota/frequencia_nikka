@@ -244,8 +244,8 @@ function Sobre() {
         <dd>São as 36 cartas do Baralho Cigano, também conhecido como Petit Lenormand.</dd>
         <dt>A ordem importa</dt>
         <dd>Numa dupla, a primeira carta diz o assunto e a segunda conta como ele acontece. Inverter muda a leitura.</dd>
-        <dt>Da tradição ou composta</dt>
-        <dd>Duplas da tradição têm texto escrito uma a uma. As outras são compostas pelo app a partir das duas cartas.</dd>
+        <dt>Dupla clássica ou leitura composta</dt>
+        <dd>As duplas clássicas têm um texto escrito para cada par. As outras leituras são compostas pelo app, juntando o sentido das cartas.</dd>
         <dt>Quando as escolas divergem</dt>
         <dd>Cada ficha conta as diferenças entre a leitura brasileira e a europeia. Se você aprendeu de outro jeito, anote na carta.</dd>
         <dt>De onde vêm os textos</dt>

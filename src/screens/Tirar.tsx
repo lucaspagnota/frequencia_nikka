@@ -14,7 +14,7 @@ import { Leitura } from '../ui/Leitura'
 import { Mesa } from '../ui/Mesa'
 import { MiniTiragem } from '../ui/MiniTiragem'
 import { CampoSalvo } from './CampoSalvo'
-import { useNoTopo } from './comum'
+import { focarTitulo, useFocoNoTitulo, useNoTopo } from './comum'
 import { SeletorCarta } from '../ui/SeletorCarta'
 import './Tirar.css'
 
@@ -43,6 +43,8 @@ function recuperar(): Sessao {
   }
 }
 let guardada: Sessao | undefined
+/** Fecha o "Tiragem descartada": desfazer depois de começar outra apagaria a nova. */
+let fecharDescarte = () => {}
 
 function useSessao() {
   const [s, set] = useState<Sessao>(() => (guardada ??= recuperar()))
@@ -62,19 +64,22 @@ export function Tirar() {
 
   // cada etapa ocupa a mesma mesa: começa do alto
   useNoTopo(s.etapa)
+  useFocoNoTitulo(s.etapa)
 
   const recomecar = () => {
     const antes = guardada!
     mudar({ ...NOVA, tiragem: antes.tiragem, n: antes.n })
     setDistribuir(false)
-    if (antes.etapa === 'mesa' && !antes.registro) avisar('Tiragem descartada.', { desfazer: () => mudar(antes) })
+    if (antes.etapa === 'mesa' && !antes.registro) fecharDescarte = avisar('Tiragem descartada.', { desfazer: () => mudar(antes) })
   }
+
+  const comecar = (parte: Partial<Sessao>) => { fecharDescarte(); mudar({ ...parte, registro: null, notas: '' }) }
 
   if (s.etapa === 'escolha') {
     return (
       <Escolha s={s} t={t} mudar={mudar}
-        aoEmbaralhar={() => mudar({ etapa: 'embaralhar', externa: false, baralho: embaralhar(baralhoCompleto()), registro: null, notas: '' })}
-        aoMontar={() => mudar({ etapa: 'montar', externa: true, cartas: Array(total).fill(null), abertas: [], registro: null, notas: '' })} />
+        aoEmbaralhar={() => comecar({ etapa: 'embaralhar', externa: false, baralho: embaralhar(baralhoCompleto()) })}
+        aoMontar={() => comecar({ etapa: 'montar', externa: true, cartas: Array(total).fill(null), abertas: [] })} />
     )
   }
 
@@ -167,9 +172,9 @@ function Montar({ topo, t, s, mudar }: { topo: ReactNode; t: Tiragem; s: Sessao;
   const nome = (i: number) => (t.id === 'tableau' || t.id === 'livre' ? `${t.posicoes[i].nome} de ${total}` : `${i + 1} de ${total}: ${t.posicoes[i].nome}`)
 
   return (
-    <div className="pagina">{topo}
+    <div className="pagina tirar-montar">{topo}
       <p className="tirar-guia-2">{proxima < 0 ? 'Todas no lugar. Toque em uma carta se quiser trocar.' : 'Toque em um lugar e escolha a carta que saiu.'}</p>
-      <Mesa tiragem={t} cartas={s.cartas} aoEscolher={setEm} atual={proxima < 0 ? null : proxima} />
+      <Mesa caber tiragem={t} cartas={s.cartas} aoEscolher={setEm} atual={proxima < 0 ? null : proxima} />
       <div className="tirar-barra">
         {proxima < 0
           ? <Botao largo icone="avancar" onClick={() => mudar({ etapa: 'mesa', abertas: Array(total).fill(true) })}>Ver a leitura</Botao>
@@ -195,6 +200,7 @@ function NaMesa({ topo, t, s, mudar, distribuir }: { topo: ReactNode; t: Tiragem
   const tudo = abertas === cartas.length
   const leitura = useRef<HTMLDivElement>(null)
   const [aVista, setAVista] = useState(false)
+  const pelaBarra = useRef(false)
   // apagada no diário depois de salva: volta a poder salvar
   const salva = useEstado(useCallback((e) => e.diario.some((r) => r.id === s.registro), [s.registro]))
 
@@ -204,6 +210,12 @@ function NaMesa({ topo, t, s, mudar, distribuir }: { topo: ReactNode; t: Tiragem
     const olho = new IntersectionObserver((es) => { const e = es[es.length - 1]; setAVista(e.isIntersecting || e.boundingClientRect.top < 0) }, { rootMargin: '0px 0px -30% 0px' })
     olho.observe(el)
     return () => olho.disconnect()
+  }, [tudo])
+
+  // o botão "Virar todas" some quando a última vira
+  useEffect(() => {
+    if (tudo && pelaBarra.current) focarTitulo()
+    pelaBarra.current = false
   }, [tudo])
 
   const salvar = () => {
@@ -219,10 +231,10 @@ function NaMesa({ topo, t, s, mudar, distribuir }: { topo: ReactNode; t: Tiragem
           <p className="tirar-guia-2" aria-live="polite">
             {tudo ? 'Toque na carta para ver o resumo.' : abertas ? `${abertas} de ${cartas.length} viradas` : cartas.length === 1 ? 'Toque na carta para virar.' : 'Toque nas cartas para virar, uma a uma.'}
           </p>
-          <Mesa tiragem={t} cartas={cartas} abertas={s.abertas} distribuir={distribuir} aoVirar={(i) => mudar({ abertas: guardada!.abertas.with(i, true) })} />
+          <Mesa caber tiragem={t} cartas={cartas} abertas={s.abertas} distribuir={distribuir} aoVirar={(i) => mudar({ abertas: guardada!.abertas.with(i, true) })} />
           {!tudo && (
             <div className="tirar-barra">
-              <Botao largo variante={abertas || cartas.length === 1 ? 'principal' : 'suave'} icone="virar" onClick={() => mudar({ abertas: Array(cartas.length).fill(true) })}>
+              <Botao largo variante={abertas || cartas.length === 1 ? 'principal' : 'suave'} icone="virar" onClick={() => { pelaBarra.current = true; mudar({ abertas: Array(cartas.length).fill(true) }) }}>
                 {cartas.length === 1 ? 'Virar a carta' : abertas ? 'Virar as outras' : 'Virar todas'}
               </Botao>
             </div>

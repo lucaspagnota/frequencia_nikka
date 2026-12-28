@@ -35,12 +35,12 @@
   "pessoa": "Alguém estudioso, discreto, professor, pesquisador ou que guarda um segredo.",
   "variacoes": "O segredo e o estudo aparecem lado a lado em quase todas as fontes, e cada leitor dá mais peso a um deles. Leituras brasileiras valorizam bastante a sabedoria, a verdade que vem à tona e os documentos importantes.",
   "compor": {
-    "sujeito": "um conhecimento ainda reservado",
-    "qualidade": "com segredo ou necessidade de estudo",
-    "desfecho": "uma descoberta importante",
+    "sujeito": "um segredo",
+    "qualidade": "nas entrelinhas",
+    "desfecho": "guarda parte da história e pede estudo",
     "amor": "algo que ainda não foi dito",
-    "trabalho": "estudo, pesquisa e informação confidencial",
-    "conselho": "investigue antes de concluir"
+    "trabalho": "uma pesquisa ou informação sigilosa",
+    "conselho": "investigue sem pressa"
   },
   "dia": {
     "tema": "Aprender e guardar",

@@ -45,14 +45,14 @@ button.treino-alternativa[data-situacao='errada'] { background: var(--desafiador
 .treino-cartas [data-situacao='errada'] .treino-selo { background: var(--desafiadora); }
 @keyframes selo { from { scale: 0; } }
 
-.treino-retorno { position: sticky; bottom: 0; z-index: 3; display: grid; gap: var(--e4); padding: var(--e4) var(--e4) calc(var(--e4) + env(safe-area-inset-bottom)); border-radius: var(--raio-grande) var(--raio-grande) 0 0; background: var(--superficie2); animation: retorno 420ms var(--sai); }
+.treino-retorno { display: grid; gap: var(--e4); padding: var(--e4) var(--e4) calc(var(--e4) + env(safe-area-inset-bottom)); border-radius: var(--raio-grande) var(--raio-grande) 0 0; background: var(--superficie2); animation: retorno 420ms var(--sai); }
 .treino-retorno:focus { outline: none; }
 .treino-retorno h2 { color: var(--desafiadora); }
 .treino-retorno[data-acertou] h2 { color: var(--positiva); }
 .treino-retorno p { margin-top: var(--e1); line-height: 1.45; }
 @keyframes retorno { from { opacity: 0; translate: 0 40px; } }
 
-/* no celular, a explicação cobre a parte de baixo: ficam à vista a certa e a escolhida */
+/* no celular, a explicação ocupa a parte de baixo: ficam só a certa e a escolhida */
 @media (max-width: 699px) {
   .treino .treino-alternativa[data-situacao='fora'] { display: none; }
   .treino-opcao .titulo-2 { font-size: min(1.4rem, 6.4vw); }
@@ -103,7 +103,7 @@ button.treino-alternativa[data-situacao='errada'] { background: var(--desafiador
   .treino-par :nth-child(2).carta { transform: translate(42px, 4px) rotate(6deg); }
   .treino-pergunta { padding-inline: var(--e6); align-content: center; }
   .treino-enunciado { font-size: 1.9rem; }
-  .treino-retorno { grid-template-columns: minmax(0, 1fr) auto; align-items: center; margin: 0 var(--e5) var(--e5); bottom: var(--e5); padding: var(--e4) var(--e5); border-radius: var(--raio-grande); }
+  .treino-retorno { grid-template-columns: minmax(0, 1fr) auto; align-items: center; margin: 0 var(--e5) var(--e5); padding: var(--e4) var(--e5); border-radius: var(--raio-grande); }
 }
 @media (min-width: 900px) {
   .treino-pergunta:not([data-modo='significado']) { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--e7); }

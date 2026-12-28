@@ -91,6 +91,7 @@ function Pagina({ id }: { id: number }) {
       <div className="ficha-barra">
         <button type="button" className="botao-icone" aria-label="Voltar" onClick={voltar}><Icone nome="voltar" /></button>
         <span className="numeros texto-suave">{id} de {TOTAL_CARTAS}</span>
+        <button type="button" className="ficha-atalho" onClick={irParaCombinacoes}>Combinações</button>
         <button type="button" className="botao-icone" aria-label={p.favorita ? 'Tirar das favoritas' : 'Guardar nas favoritas'} aria-pressed={p.favorita}
           onClick={() => acoes.favoritar(id)}><Icone nome={p.favorita ? 'estrelaCheia' : 'estrela'} /></button>
       </div>
@@ -107,7 +108,8 @@ function Pagina({ id }: { id: number }) {
             <p className="ficha-palavras">{c.palavrasChave.join(', ')}</p>
           </header>
 
-          <p className="ficha-essencia">{c.essencia}</p>
+          {/* a capitular só quando a primeira palavra é uma letra: "As" e "Os" ficariam partidos */}
+          <p className="ficha-essencia" data-capitular={/^\p{L}\s/u.test(c.essencia) || undefined}>{c.essencia}</p>
 
           <aside className="ficha-imagem">
             <Flor tamanho={30} cor="var(--apoio)" miolo="var(--fundo)" />
@@ -182,6 +184,12 @@ function Pagina({ id }: { id: number }) {
   )
 }
 
+function irParaCombinacoes() {
+  const titulo = document.getElementById('ficha-combinacoes')!
+  titulo.focus({ preventScroll: true })
+  titulo.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+}
+
 const lista = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ou ${xs.at(-1)}`)
 
 function Folhear({ anterior, proxima, folhear }: { anterior: number; proxima: number; folhear: (para: 'frente' | 'tras') => void }) {
@@ -204,7 +212,7 @@ function Combinacoes({ id }: { id: number }) {
   const visiveis = todas || resto <= 1 ? c.combinacoes : c.combinacoes.slice(0, COMBOS_A_VISTA)
   return (
     <section>
-      <h2 className="titulo-2">Quando vem antes de outra</h2>
+      <h2 id="ficha-combinacoes" tabIndex={-1} className="titulo-2">Quando vem antes de outra</h2>
       <p className="texto-suave ficha-combos-guia">A primeira carta abre o assunto e a segunda completa. Toque numa dupla para ler inteira.</p>
       <ul className="ficha-combos">
         {visiveis.map((x) => (

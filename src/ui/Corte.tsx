@@ -13,6 +13,10 @@ export function Corte({ aoEscolher }: { aoEscolher: (lado: Lado | null) => void 
   const montes = useRef<Partial<Record<Lado, HTMLButtonElement | null>>>({})
   const avisar = useRef(aoEscolher)
   const feito = useRef(false)
+  const chegou = useRef(0)
+  useEffect(() => { chegou.current = performance.now() }, [])
+  /** o segundo toque de quem pulou o embaralhar ainda não é um corte */
+  const cedo = () => performance.now() - chegou.current < 300
   useEffect(() => { avisar.current = aoEscolher })
 
   const concluir = (lado: Lado | null) => {
@@ -29,7 +33,7 @@ export function Corte({ aoEscolher }: { aoEscolher: (lado: Lado | null) => void 
   }, [escolha])
 
   const tocar = (lado: Lado) => {
-    if (escolha) return
+    if (escolha || cedo()) return
     if (dividido) setEscolha(lado)
     else {
       setDividido(true)
@@ -55,7 +59,7 @@ export function Corte({ aoEscolher }: { aoEscolher: (lado: Lado | null) => void 
           </button>
         ))}
       </div>
-      <Botao variante="texto" disabled={!!escolha} onClick={() => { setEscolha(null); concluir(null) }}>Tirar direto, sem cortar</Botao>
+      <Botao variante="texto" disabled={!!escolha} onClick={() => { if (cedo()) return; setEscolha(null); concluir(null) }}>Tirar direto, sem cortar</Botao>
     </div>
   )
 }

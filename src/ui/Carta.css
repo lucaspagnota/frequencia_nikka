@@ -79,7 +79,7 @@
 @keyframes surge { from { opacity: 0; } }
 
 /* Miniatura (Grand Tableau, diário): some o nome, fica arte e número ------ */
-@container (max-width: 76px) {
+@container (max-width: 72px) {
   .carta-frente .carta-nome { display: none; }
   .carta-arte { flex: 1; aspect-ratio: auto; margin-bottom: 3.6cqi; }
   .carta-numero { min-width: 0; padding: 0 5cqi 1cqi 2cqi; }

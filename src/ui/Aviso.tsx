@@ -8,9 +8,11 @@ let proximo = 1
 const ouvintes = new Set<() => void>()
 const mudar = (a: AvisoAtivo | null) => { atual = a; ouvintes.forEach((f) => f()) }
 
-/** Mostra um aviso curto. O novo substitui o anterior. */
+/** Mostra um aviso curto. O novo substitui o anterior. Devolve como fechá-lo antes do tempo. */
 export function avisar(texto: string, { desfazer }: { desfazer?: () => void } = {}) {
-  mudar({ id: proximo++, texto, desfazer })
+  const id = proximo++
+  mudar({ id, texto, desfazer })
+  return () => { if (atual?.id === id) mudar(null) }
 }
 
 /** Montar uma vez, na raiz do app. */

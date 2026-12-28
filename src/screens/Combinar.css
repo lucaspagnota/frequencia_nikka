@@ -86,7 +86,7 @@
 }
 @media (min-width: 900px) {
   .combinar { max-width: 1240px; display: grid; grid-template-columns: minmax(340px, 420px) minmax(0, 1fr); gap: var(--e6); align-items: start; }
-  .comb-lado { position: sticky; top: 0; max-height: calc(100dvh - var(--e7)); margin: calc(var(--e6) * -1) -20px 0; padding: var(--e6) 20px var(--e5); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--linha) transparent; }
+  .comb-lado { position: sticky; top: min(0px, 100dvh - var(--alto, 0px)); margin-top: calc(var(--e6) * -1); padding: var(--e6) 0 var(--e5); }
   .comb-palco { grid-template-columns: minmax(0, 150px) 60px minmax(0, 150px); }
   .comb-escolha { margin-top: var(--e2); }
   .comb-grade { scroll-margin-top: 24px; }

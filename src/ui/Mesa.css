@@ -18,6 +18,16 @@
 .mesa[data-n='10'], .mesa[data-n='11'], .mesa[data-n='12'] { --vao-x: 8px; --menor: 78px; }
 .mesa[data-tiragem='tableau'] { --vao-x: 4px; --vao-y: 5px; --legenda: 0px; --menor: 40px; --maior: 116px; }
 
+/* a tiragem inteira à vista: a altura que sobra (medida em Mesa.tsx) manda no tamanho da carta, e o nome da posição usa a largura toda da coluna */
+.mesa[data-caber] { --vao-x: 6px; --vao-y: 8px; }
+.mesa[data-caber] .mesa-quadro {
+  --coluna: calc((100cqw - (var(--colunas) - 1) * var(--vao-x)) / var(--colunas));
+  --carta: min(var(--coluna), max(44px, var(--fileira, 0px) / 1.59), var(--maior));
+}
+.mesa[data-caber] :is(.mesa-casa, .mesa-vao) { width: max(var(--carta), min(var(--coluna), 120px)); }
+.mesa[data-caber] :is(.carta-corpo, .mesa-vazia-corpo) { width: var(--carta); margin-inline: auto; }
+.mesa[data-caber] .carta-legenda { margin-top: 5px; font-size: clamp(13px, 0.8125rem, 15px); line-height: 1.15; }
+
 .mesa-vazia { display: block; width: 100%; padding: 0; background: none; border: 0; text-align: center; color: var(--texto-suave); }
 .mesa-vazia-corpo { display: grid; place-items: center; aspect-ratio: 100 / 159; border-radius: 8px; background: var(--superficie); font-family: var(--fonte-titulo); font-size: clamp(0.9rem, 5cqw, 1.8rem); }
 .mesa-vazia[data-atual] .mesa-vazia-corpo { background: var(--superficie2); color: var(--destaque); box-shadow: 0 0 0 2px var(--destaque); }
@@ -35,6 +45,7 @@
 .duo > * { min-width: 0; }
 @media (min-width: 700px) {
   .mesa { --vao-x: 18px; --vao-y: 18px; }
+  .mesa[data-caber] { --vao-x: 14px; --vao-y: 14px; }
   .mesa[data-tiragem='tableau'] { --vao-x: 10px; --vao-y: 12px; }
 }
 @media (min-width: 900px) { .mesa { --reserva: 250px; } .mesa[data-tiragem='tableau'] { --reserva: 170px; --menor: 78px; } }

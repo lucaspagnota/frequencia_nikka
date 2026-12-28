@@ -36,7 +36,9 @@
 /* Mesa ------------------------------------------------------------------ */
 /* enquanto vira, a mesa ocupa a tela; depois se recolhe e a leitura sobe */
 .tirar-mesa .mesa { min-height: 0; transition: min-height 600ms 500ms var(--vai-e-vem); }
-.tirar-mesa[data-virando] .mesa { min-height: calc(100dvh - var(--nav-altura) - 270px); }
+.tirar-mesa[data-virando] .mesa { transition: none; min-height: var(--livre, calc(100dvh - var(--nav-altura) - 270px)); }
+:is(.tirar-mesa, .tirar-montar) .tirar-barra { margin-top: 0; }
+@media (max-width: 899px) { :is(.tirar-mesa, .tirar-montar) .tirar-guia-2 { margin: var(--e1) auto var(--e2); line-height: 1.35; } }
 .tirar-leitura { display: flex; flex-direction: column; gap: var(--e6); scroll-margin-top: var(--e4); animation: tirar-entra 500ms 700ms var(--sai) backwards; }
 @keyframes tirar-entra { from { opacity: 0; translate: 0 12px; } }
 .tirar-salva { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e3); }

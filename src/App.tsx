@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useEstado } from './lib/estado'
 import { useRota } from './lib/rota'
 import { Avisos } from './ui/Aviso'
@@ -12,6 +12,7 @@ import { Combinar } from './screens/Combinar'
 import { Tirar } from './screens/Tirar'
 import { Diario } from './screens/Diario'
 import { Registro } from './screens/Registro'
+import { focarTitulo } from './screens/comum'
 
 function Tela({ rota }: { rota: string }) {
   const [area, ...resto] = rota.split('-')
@@ -28,9 +29,36 @@ function Tela({ rota }: { rota: string }) {
   }
 }
 
+const cartaDa = (tela: string) => /^carta-(\d+)$/.exec(tela)?.[1]
+
+/** Ao trocar de tela: rolagem no alto e foco no título. Ao voltar de uma ficha, o foco volta à carta que a abriu. */
+function useChegada(rota: string) {
+  // Combinar muda o endereço a cada carta escolhida, mas é uma tela só
+  const tela = rota.startsWith('combinar') ? 'combinar' : rota
+  const anterior = useRef(tela)
+  const origens = useRef(new Map<string, string>())
+
+  // Cartas cuida da própria rolagem
+  useLayoutEffect(() => { if (tela !== 'cartas') scrollTo(0, 0) }, [tela])
+
+  useEffect(() => {
+    const antes = anterior.current
+    if (antes === tela) return
+    anterior.current = tela
+    const aberta = cartaDa(tela)
+    if (aberta && !cartaDa(antes)) origens.current.set(antes, aberta)
+    const origem = cartaDa(antes) && origens.current.get(tela)
+    origens.current.delete(tela)
+    const botao = origem && document.querySelector<HTMLElement>(`#conteudo button[data-carta="${origem}"]`)
+    if (botao) botao.focus({ preventScroll: true })
+    else focarTitulo()
+  }, [tela])
+}
+
 export function App() {
   const rota = useRota()
   const ajustes = useEstado((e) => e.ajustes)
+  useChegada(rota)
 
   useEffect(() => {
     const raiz = document.documentElement

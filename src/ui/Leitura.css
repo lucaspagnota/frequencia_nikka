@@ -8,6 +8,7 @@
 .leitura-centro { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--e4); align-items: center; }
 .leitura-centro p { margin-top: 6px; }
 
+.origem-linha { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-weight: 400; }
 .origem { display: inline-block; padding: 3px 10px; border-radius: 8px; font-size: max(13px, 0.8125rem); font-weight: 600; line-height: 1.4; background: var(--superficie2); color: var(--texto); }
 .origem[data-origem='tradicao'] { background: var(--apoio); color: var(--fundo); }
 :is([data-paleta='lavanda'], [data-paleta='rosa-cha']) .origem[data-origem='tradicao'] { color: var(--superficie); }

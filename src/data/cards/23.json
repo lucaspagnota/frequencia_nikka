@@ -38,11 +38,11 @@
   "variacoes": "As escolas concordam em perda, desgaste e furto. Os textos antigos perguntam se o que foi perdido pode voltar: perto da pessoa, a chance é maior. No Brasil a carta também é chamada de Os Desgastes, e as leituras atuais dão ênfase ao estresse e à energia que se esgota.",
   "compor": {
     "sujeito": "um desgaste silencioso",
-    "qualidade": "com desgaste e preocupação",
-    "desfecho": "uma perda gradual que pede atenção",
-    "amor": "mágoas pequenas que consomem o carinho",
-    "trabalho": "sobrecarga e recursos que escapam",
-    "conselho": "descubra o que está consumindo sua energia"
+    "qualidade": "em desgaste",
+    "desfecho": "roem a energia aos poucos e pedem atenção",
+    "amor": "uma mágoa pequena, guardada há tempos",
+    "trabalho": "uma sobrecarga ou um prejuízo miúdo",
+    "conselho": "descubra o que drena seu ânimo"
   },
   "dia": {
     "tema": "Cuidar do que se desgasta",
@@ -55,7 +55,7 @@
     {
       "com": 2,
       "titulo": "Sorte que escapa",
-      "texto": "Uma oportunidade pequena se perde por distração ou demora. Fique atento aos detalhes."
+      "texto": "Uma oportunidade pequena se perde por distração ou demora. Olhe os detalhes com atenção."
     },
     {
       "com": 4,

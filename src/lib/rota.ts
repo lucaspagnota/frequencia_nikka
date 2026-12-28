@@ -45,6 +45,8 @@ function aoNavegar() {
 function iniciar() {
   if (iniciado || typeof window === 'undefined') return
   iniciado = true
+  // cada tela decide a própria rolagem; a do navegador reporia a antiga depois do desenho
+  history.scrollRestoration = 'manual'
   const p = lerProfundidade()
   if (p !== null) profundidade = p
   else {

@@ -9,7 +9,7 @@ import { CartaVisual, Verso } from '../ui/Carta'
 import { Icone } from '../ui/Icone'
 import { Ramo, Sol } from '../ui/Motivos'
 import { Progresso } from '../ui/Progresso'
-import { useNoTopo } from './comum'
+import { useFocoNoTitulo, useNoTopo } from './comum'
 import './Treino.css'
 
 const TOTAL = 10
@@ -20,12 +20,35 @@ interface Sessao { modo: Modo; resultados: Resultado[] }
 /** Resumo deixado para olhar uma carta; volta quando a pessoa volta. */
 let resumoAberto: Sessao | null = null
 
+/* A sessão empilha uma entrada com o mesmo endereço, marcada em history.state.treino:
+   o voltar do Android tira a entrada e leva à escolha do treino, igual ao X. */
+const marcada = () => Boolean((history.state as { treino?: boolean } | null)?.treino)
+
 export function Treino() {
   const [sessao, setSessao] = useState<Sessao | null>(resumoAberto)
   const [rodada, setRodada] = useState(0)
   useEffect(() => { resumoAberto = null }, [])
+  useFocoNoTitulo(sessao && rodada)
 
-  const comecar = (modo: Modo) => { setSessao({ modo, resultados: [] }); setRodada((n) => n + 1) }
+  const emSessao = useRef(!!sessao)
+  useEffect(() => { emSessao.current = !!sessao }, [sessao])
+  useEffect(() => {
+    const conferir = () => {
+      if (!marcada()) setSessao(null)
+      // entrada de uma sessão que já não existe (página recarregada, avançar): não gasta um "voltar" à toa
+      else if (!emSessao.current) history.back()
+    }
+    // adiado: o ciclo duplo do StrictMode não volta duas vezes
+    const t = setTimeout(() => { if (marcada()) conferir() })
+    addEventListener('popstate', conferir)
+    return () => { clearTimeout(t); removeEventListener('popstate', conferir) }
+  }, [])
+
+  const sair = () => { if (marcada()) history.back(); else setSessao(null) }
+  const comecar = (modo: Modo) => {
+    if (!marcada()) history.pushState({ ...(history.state as object | null), treino: true }, '')
+    setSessao({ modo, resultados: [] }); setRodada((n) => n + 1)
+  }
   const responder = (r: Resultado) => {
     acoes.responderQuiz(r.cartas, r.acertou)
     setSessao((s) => s && { ...s, resultados: [...s.resultados, r] })
@@ -33,8 +56,8 @@ export function Treino() {
 
   if (!sessao) return <Entrada comecar={comecar} />
   return sessao.modo === 'memoria'
-    ? <Memoria key={rodada} sessao={sessao} responder={responder} sair={() => setSessao(null)} comecar={comecar} />
-    : <Quiz key={rodada} sessao={sessao} responder={responder} sair={() => setSessao(null)} comecar={comecar} />
+    ? <Memoria key={rodada} sessao={sessao} responder={responder} sair={sair} comecar={comecar} />
+    : <Quiz key={rodada} sessao={sessao} responder={responder} sair={sair} comecar={comecar} />
 }
 
 interface Props { sessao: Sessao; responder: (r: Resultado) => void; sair: () => void; comecar: (m: Modo) => void }
@@ -123,10 +146,19 @@ function Quiz({ sessao, responder, sair, comecar }: Props) {
   const titulo = useRef<HTMLHeadingElement>(null)
   const n = sessao.resultados.length
   useNoTopo(fim ? 'fim' : pergunta)
+  useFocoNoTitulo(fim)
 
   useEffect(() => {
     if (escolha === null) return
-    retorno.current?.focus({ preventScroll: true })
+    const caixa = retorno.current!
+    caixa.focus({ preventScroll: true })
+    // a explicação vem depois das alternativas: sobe até caber, sem tirar a certa da vista
+    const t = setTimeout(() => {
+      const certa = document.querySelector('[data-situacao="certa"]')?.getBoundingClientRect().top ?? 0
+      const passo = Math.min(caixa.getBoundingClientRect().bottom - innerHeight, certa - 12)
+      if (passo > 1) scrollBy({ top: passo, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    }, 380) // a carta encolhe em 360 ms
+    return () => clearTimeout(t)
   }, [escolha])
 
   if (fim) return <Resumo sessao={sessao} sair={sair} comecar={comecar} />
@@ -202,6 +234,7 @@ function Memoria({ sessao, responder, sair, comecar }: Props) {
   const [verso, setVerso] = useState(false)
   const cartao = useRef<HTMLButtonElement>(null)
   useNoTopo(n >= TOTAL)
+  useFocoNoTitulo(n >= TOTAL)
   useEffect(() => { if (n + 1 < TOTAL) new Image().src = arte(baralho[n + 1], 'g') }, [n, baralho])
 
   if (n >= TOTAL) return <Resumo sessao={sessao} sair={sair} comecar={comecar} />
@@ -214,6 +247,7 @@ function Memoria({ sessao, responder, sair, comecar }: Props) {
   return (
     <div className="treino">
       <Barra aoFechar={sair} rotulo="Encerrar este treino" feitas={n} numero={n + 1} />
+      <h1 className="so-leitor">Virar cartões</h1>
       <div className="treino-memoria" key={c.id}>
         <button ref={cartao} type="button" className="cartao" data-verso={verso || undefined} onClick={() => setVerso(!verso)}
           aria-label={verso ? `${c.nome}: ${c.palavrasChave.join(', ')}. ${c.essencia} Virar de volta` : `${c.nome}. Virar para ver o significado`}>
@@ -256,7 +290,7 @@ function Resumo({ sessao, sair, comecar }: Omit<Props, 'responder'>) {
     : 'Todo começo é assim. Reveja estas com calma e tente outra vez.'
   return (
     <div className="treino">
-      <Barra aoFechar={voltar} rotulo="Sair do treino" />
+      <Barra aoFechar={sair} rotulo="Voltar ao começo do treino" />
       <div className="treino-resumo">
         <div className="treino-placar">
           <Sol tamanho={230} cor="var(--superficie)" />

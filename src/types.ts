@@ -36,17 +36,22 @@ export interface Carta {
   pessoa: string
   /** diferenças entre escolas (brasileira, europeia) */
   variacoes: string
-  /** peças para compor combinações; minúsculas, sem ponto final */
+  /**
+   * peças para compor combinações; minúsculas, sem ponto final.
+   * A primeira carta entra com `sujeito`; a segunda, com `qualidade` e `desfecho`.
+   */
   compor: {
-    /** sintagma nominal com artigo: "uma notícia que chega" */
+    /** o assunto, curto e singular; completa "O assunto é ...": "uma notícia" */
     sujeito: string
-    /** como modifica a carta anterior; completa "...", ex.: "que chega depressa" */
+    /** no título, qualifica o sujeito de outra carta; serve a qualquer gênero: "com pressa" */
     qualidade: string
-    /** em que resulta; completa "e isso leva a ...": "um movimento rápido" */
+    /** o que a carta faz com o assunto; completa "O Cavaleiro ...", no número do nome: "acelera tudo e pede uma resposta" */
     desfecho: string
+    /** expressão nominal: completa "O tema é ..." e "O Cavaleiro dá o tom: ..." */
     amor: string
+    /** expressão nominal: completa "A pauta é ..." e "O Cavaleiro dá o tom: ..." */
     trabalho: string
-    /** verbo no imperativo: "responda sem demora" */
+    /** verbo no imperativo, uma só ação: "responda sem demora" */
     conselho: string
   }
   dia: { tema: string; observar: string; conselho: string; proximas24h: string; pergunta: string }

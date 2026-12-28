@@ -35,11 +35,11 @@
   "variacoes": "Há uma diferença de tom. Fontes europeias e atuais destacam conversa, nervosismo e preocupação; parte das apostilas brasileiras prefere alegria, liberdade e namoro leve. O sentido comum às duas linhas é o movimento.",
   "compor": {
     "sujeito": "uma conversa agitada",
-    "qualidade": "em meio a conversas e agitação",
-    "desfecho": "uma troca intensa de ideias",
-    "amor": "paquera, mensagens e um pouco de ansiedade",
-    "trabalho": "reuniões, ligações e negociações",
-    "conselho": "fale com clareza e filtre os ruídos"
+    "qualidade": "na boca de todos",
+    "desfecho": "multiplicam as vozes e deixam tudo mais inquieto",
+    "amor": "uma paquera falante, com frio na barriga",
+    "trabalho": "uma rodada de reuniões e ligações",
+    "conselho": "filtre os ruídos"
   },
   "dia": {
     "tema": "Muitas vozes",
@@ -91,7 +91,7 @@
     },
     {
       "com": 27,
-      "titulo": "Troca de mensagens",
+      "titulo": "Conversa por escrito",
       "texto": "O diálogo continua por escrito, com respostas rápidas. Releia antes de enviar, porque o tom pode se perder."
     },
     {

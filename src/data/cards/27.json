@@ -35,12 +35,12 @@
   "pessoa": "Alguém comunicativo, que escreve bem ou trabalha com textos e documentos.",
   "variacoes": "As escolas concordam em mensagem e documento. O Cavaleiro costuma trazer a notícia em movimento, enquanto A Carta mostra o conteúdo escrito. No Brasil ela também é chamada de O Aviso, com atenção especial às cartas que estão ao lado.",
   "compor": {
-    "sujeito": "uma mensagem importante",
-    "qualidade": "com recado, texto ou documento",
-    "desfecho": "uma informação por escrito",
-    "amor": "conversa sincera e palavras bem escolhidas",
-    "trabalho": "documentos, propostas e registros",
-    "conselho": "registre tudo por escrito e com clareza"
+    "sujeito": "uma mensagem",
+    "qualidade": "por escrito",
+    "desfecho": "põe tudo no papel e deixa registro",
+    "amor": "uma declaração ou um pedido de desculpas",
+    "trabalho": "um documento ou e-mail importante",
+    "conselho": "escolha bem as palavras"
   },
   "dia": {
     "tema": "Comunicação clara",
@@ -67,7 +67,7 @@
     },
     {
       "com": 12,
-      "titulo": "Troca de mensagens",
+      "titulo": "Enxurrada de mensagens",
       "texto": "Muitas conversas, ligações e grupos. Filtre os ruídos e confirme o que importa."
     },
     {

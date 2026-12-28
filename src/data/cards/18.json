@@ -35,11 +35,11 @@
   "pessoa": "Um amigo, uma amiga, um irmão de coração ou alguém fiel. Às vezes é literalmente um animal de estimação.",
   "variacoes": "Amizade e fidelidade são consenso. Uma apostila brasileira aproxima a carta do anjo da guarda e segue a leitura por distância: perto da pessoa há lealdade, longe pede cuidado com quem se diz amigo. O nome Cachorro também é comum no Brasil.",
   "compor": {
-    "sujeito": "uma amizade fiel",
-    "qualidade": "com apoio leal",
-    "desfecho": "uma confiança mais forte",
-    "amor": "companheirismo, fidelidade e amizade a dois",
-    "trabalho": "parceria confiável e espírito de equipe",
+    "sujeito": "uma amizade",
+    "qualidade": "entre amigos",
+    "desfecho": "dá apoio e presença constante",
+    "amor": "um companheirismo fiel",
+    "trabalho": "uma equipe em que dá para confiar",
     "conselho": "conte com quem já provou lealdade"
   },
   "dia": {
@@ -67,7 +67,7 @@
     },
     {
       "com": 6,
-      "titulo": "Dúvida entre amigos",
+      "titulo": "Amizade em dúvida",
       "texto": "A lealdade parece incerta por falta de conversa. Pergunte antes de se afastar."
     },
     {

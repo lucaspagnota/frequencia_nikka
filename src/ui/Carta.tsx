@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { arte, carta, verso } from '../lib/cartas'
 import { FolhaDesenho, PetalasFlor, RaiosSol } from './Motivos'
 import './Carta.css'
@@ -7,6 +7,14 @@ type Tamanho = 'p' | 'g'
 
 /** Lembra o que já carregou ou faltou, para nada piscar ao trocar de tela. */
 const situacao = new Map<string, 'ok' | 'falta'>()
+const ouvintes = new Set<() => void>()
+const ouvir = (f: () => void) => { ouvintes.add(f); return () => { ouvintes.delete(f) } }
+/** Avisa todas as cartas na tela: a mesma arte pode aparecer várias vezes e só uma delas recebe o evento primeiro. */
+function marcar(src: string, s: 'ok' | 'falta') {
+  if (situacao.get(src) === s) return
+  situacao.set(src, s)
+  ouvintes.forEach((f) => f())
+}
 
 export interface CartaVisualProps {
   id: number
@@ -64,7 +72,7 @@ export function CartaVisual({
   )
   const classe = `carta carta-${tamanho} ${temVerso ? 'carta-3d' : ''} ${className}`
   const texto = rotulo ?? (virada ? 'Carta fechada' : `${id}, ${dados?.nome ?? nome}`)
-  const comum = { className: classe, style, 'data-virada': virada || undefined, 'data-selecionada': selecionada || undefined }
+  const comum = { className: classe, style, 'data-carta': id, 'data-virada': virada || undefined, 'data-selecionada': selecionada || undefined }
 
   return onClick ? (
     <button type="button" {...comum} onClick={onClick} disabled={desabilitada} aria-pressed={selecionada}
@@ -97,17 +105,11 @@ export function FaceVerso({ tamanho }: { tamanho: Tamanho }) {
 
 function Frente({ id, nome, tamanho }: { id: number; nome: string; tamanho: Tamanho }) {
   const src = arte(id, tamanho)
-  const [, redesenhar] = useState(0)
-  const estado = situacao.get(src)
-  const marcar = useCallback((s: 'ok' | 'falta') => {
-    if (situacao.get(src) === s) return
-    situacao.set(src, s)
-    redesenhar((n) => n + 1)
-  }, [src])
+  const estado = useSyncExternalStore(ouvir, () => situacao.get(src))
   // imagem que terminou antes de o React ligar os eventos
   const ref = useCallback((img: HTMLImageElement | null) => {
-    if (img?.complete && img.currentSrc) marcar(img.naturalWidth ? 'ok' : 'falta')
-  }, [marcar])
+    if (img?.complete && img.currentSrc) marcar(src, img.naturalWidth ? 'ok' : 'falta')
+  }, [src])
 
   if (estado === 'falta') return <Provisoria id={id} nome={nome} />
   return (
@@ -115,7 +117,7 @@ function Frente({ id, nome, tamanho }: { id: number; nome: string; tamanho: Tama
       <span className="carta-arte">
         <img key={src} ref={ref} src={src} alt="" width={800} height={1160} draggable={false} decoding="async"
           loading={tamanho === 'p' ? 'lazy' : 'eager'} data-pronta={estado === 'ok' || undefined}
-          onLoad={() => marcar('ok')} onError={() => marcar('falta')} />
+          onLoad={() => marcar(src, 'ok')} onError={() => marcar(src, 'falta')} />
         <span className="carta-numero">{id}</span>
       </span>
       <span className="carta-nome">{nome}</span>

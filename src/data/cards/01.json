@@ -34,12 +34,12 @@
   "pessoa": "Alguém ativo, comunicativo e em movimento. Pode ser um mensageiro, um visitante ou uma pessoa que acabou de chegar à sua vida.",
   "variacoes": "As escolas concordam em notícias e chegada. No Brasil, a carta ganha também o sentido de coragem e abertura de caminhos, e algumas linhas a associam a Exu, o mensageiro. Leituras europeias ficam mais no recado e no visitante.",
   "compor": {
-    "sujeito": "uma notícia a caminho",
-    "qualidade": "com pressa e ar de novidade",
-    "desfecho": "um movimento rápido",
-    "amor": "um recado, um convite ou alguém que se aproxima",
-    "trabalho": "um retorno ou uma proposta que pede resposta ágil",
-    "conselho": "responda sem demora"
+    "sujeito": "uma notícia",
+    "qualidade": "com pressa",
+    "desfecho": "acelera tudo e pede uma resposta",
+    "amor": "um recado ou convite animador",
+    "trabalho": "uma proposta ou um retorno rápido",
+    "conselho": "responda às mensagens"
   },
   "dia": {
     "tema": "Novidade em movimento",

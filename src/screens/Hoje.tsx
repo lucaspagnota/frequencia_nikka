@@ -62,6 +62,8 @@ function DiaDeHoje({ dia }: { dia: string }) {
   const [escolhendo, setEscolhendo] = useState(false)
   const [trocando, setTrocando] = useState(false)
   const ocupado = useRef(false)
+  const virouEm = useRef(-GIRO)
+  const palco = useRef<HTMLDivElement>(null)
   const vivo = useRef(true)
   useEffect(() => { vivo.current = true; return () => { vivo.current = false } }, [])
 
@@ -80,6 +82,8 @@ function DiaDeHoje({ dia }: { dia: string }) {
     const antes = registro
     acoes.salvarDia(id, antes?.reflexao, dia)
     setRecem(true)
+    // o botão do convite some ao virar: o foco segue na carta
+    if (document.activeElement?.closest('.hoje-convite')) palco.current?.querySelector('button')?.focus({ preventScroll: true })
     if (jaAberta) {
       setFechada(true)
       await Promise.all([arteChegar(id), new Promise((r) => setTimeout(r, GIRO))])
@@ -89,12 +93,18 @@ function DiaDeHoje({ dia }: { dia: string }) {
     if (!jaAberta) await arteChegar(id)
     if (!vivo.current) return
     // um quadro com a carta nova ainda fechada, para o giro não mostrar a anterior
-    requestAnimationFrame(() => { setFechada(false); ocupado.current = false })
+    requestAnimationFrame(() => { setFechada(false); virouEm.current = performance.now(); ocupado.current = false })
     if (antes) {
       avisar(`Sua carta de hoje agora é ${carta(id).nome}.`, {
         desfazer: () => { acoes.atualizarDia(antes.id, { carta: antes.carta }) },
       })
     }
+  }
+
+  const tocar = () => {
+    if (fechada) void virar(naMesa)
+    // o segundo toque de um toque duplo chega com a carta ainda girando
+    else if (!ocupado.current && performance.now() - virouEm.current > GIRO) ir(`carta-${naMesa}`)
   }
 
   const c = carta(naMesa)
@@ -109,10 +119,10 @@ function DiaDeHoje({ dia }: { dia: string }) {
 
       <div className="hoje-palco">
         <Jardim />
-        <div className="hoje-carta">
+        <div className="hoje-carta" ref={palco}>
           <CartaVisual id={naMesa} tamanho="g" virada={fechada}
             rotulo={aberta ? `${c.id}, ${c.nome}. Abrir a ficha` : 'Virar a carta do dia'}
-            onClick={() => (aberta ? ir(`carta-${naMesa}`) : void virar(naMesa))} />
+            onClick={tocar} />
         </div>
       </div>
 

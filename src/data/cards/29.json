@@ -36,11 +36,11 @@
   "pessoa": "Pode ser você, se for a carta com que se identifica, ou alguém que tem peso na sua vida.",
   "variacoes": "Na tradição, A Mulher indica a consulente ou a parceira de um consulente. Muitos leitores atuais deixam cada pessoa escolher sua carta, sem prender o significado ao gênero ou à orientação. No Brasil também se diz A Cigana.",
   "compor": {
-    "sujeito": "uma pessoa especial na história",
-    "qualidade": "com sensibilidade e presença pessoal",
-    "desfecho": "uma escuta mais atenta de si",
-    "amor": "alguém que deseja escuta e presença",
-    "trabalho": "uma colega, cliente ou líder em destaque",
+    "sujeito": "alguém sensível",
+    "qualidade": "sob um olhar sensível",
+    "desfecho": "acolhe com escuta e muita intuição",
+    "amor": "um acolhimento que aproxima",
+    "trabalho": "uma líder ou parceira de destaque",
     "conselho": "confie na sua percepção"
   },
   "dia": {
@@ -93,7 +93,7 @@
     },
     {
       "com": 28,
-      "titulo": "Encontro de duas pessoas",
+      "titulo": "Diálogo entre duas pessoas",
       "texto": "A leitura pede atenção ao diálogo entre elas. Repare se as figuras se olham ou se dão as costas."
     },
     {
