@@ -23,9 +23,9 @@ export default defineConfig({
         theme_color: '#2b0f1e',
         background_color: '#2b0f1e',
         icons: [
-          { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icone-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'icone-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: 'lua-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'lua-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'lua-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
     }),
