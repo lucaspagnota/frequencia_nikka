@@ -1,4 +1,4 @@
-/* Seis paletas. Só variáveis: trocar data-paleta no <html> (ou em qualquer bloco, para prévia).
+/* Sete paletas. Só variáveis: trocar data-paleta no <html> (ou em qualquer bloco, para prévia).
    Contraste AA conferido por script. As cores --papel... são do baralho e não mudam com a paleta. */
 :root {
   --papel: #f6eddb;
@@ -187,5 +187,34 @@
   --tema-espiritual: #d3b0f5;
   --tema-espiritual-fundo: #452565;
   --sombra-rgb: 10 4 20;
+  --sombra-forca: 1;
+}
+
+/* Roxo, dourado, amarelo e verde militar, com lua, sol e lírio na V2 (pedido dela em 30/12/2026). */
+[data-paleta='mistica'] {
+  color-scheme: dark;
+  --fundo: #1b0d33;
+  --superficie: #2a1749;
+  --superficie2: #3b2560;
+  --texto: #f7edd3;
+  --texto-suave: #cbb9de;
+  --destaque: #ebc458;
+  --sobre-destaque: #1b0d33;
+  --apoio: #b9bd72;
+  --linha: #5b4285;
+  --positiva: #b9c67f;
+  --neutra: #ebc458;
+  --desafiadora: #f0a08f;
+  --tema-amor: #f0aac0;
+  --tema-amor-fundo: #4f1d49;
+  --tema-trabalho: #b9b8f2;
+  --tema-trabalho-fundo: #2a2566;
+  --tema-dinheiro: #f3d768;
+  --tema-dinheiro-fundo: #46380f;
+  --tema-saude: #b9c67f;
+  --tema-saude-fundo: #38411d;
+  --tema-espiritual: #d6b4f5;
+  --tema-espiritual-fundo: #432170;
+  --sombra-rgb: 8 3 18;
   --sombra-forca: 1;
 }

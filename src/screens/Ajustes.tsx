@@ -15,6 +15,7 @@ import { useNoTopo } from './comum'
 import './Ajustes.css'
 
 const PALETAS: { id: PaletaId; nome: string; carta: number }[] = [
+  { id: 'mistica', nome: 'Mística', carta: 32 },
   { id: 'vinho', nome: 'Vinho', carta: 9 },
   { id: 'meia-noite', nome: 'Meia-noite', carta: 16 },
   { id: 'floresta', nome: 'Floresta', carta: 5 },

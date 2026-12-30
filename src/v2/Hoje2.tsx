@@ -10,7 +10,8 @@ import { CartaVisual } from '../ui/Carta'
 import { Instalar } from '../ui/Instalar'
 import { SeletorCarta } from '../ui/SeletorCarta'
 import { calmo, esperar, limitar, useInclinar, useRolagem } from './movimento'
-import { Acende, BotaoRola, Faixa, Gigante, Sol, Surge } from './pecas'
+import { Acende, BotaoRola, Faixa, Gigante, Surge } from './pecas'
+import { Gravura, SolGravado } from './gravuras'
 import { abrirCarta, inundar } from './transicao'
 
 export function Hoje2() {
@@ -75,7 +76,9 @@ function Dia({ dia }: { dia: string }) {
     <div className="h2" data-fixa={!aberta || undefined}>
       <section className="heroi" ref={heroi} data-cor={aberta ? 'carta' : 'base'} data-id={naMesa}>
         <p className="heroi-canto">{semana}<br />{resto.join(', ')}</p>
-        <Gigante como="h1" key={aberta ? c.id : 'fechada'} texto={aberta ? c.nomeCurto : 'Hoje'} className="heroi-nome" />
+        <Gigante como="h1" key={aberta ? c.id : 'fechada'} texto={aberta ? c.nomeCurto : 'Hoje'} className="heroi-nome" altura={0.19} />
+        <div className="heroi-halo"><Gravura nome="raios" /></div>
+        <div className="heroi-lirios" key={aberta ? 'la' : 'lf'}><Gravura nome="lirio" /><Gravura nome="lirio" /></div>
         <div className="heroi-palco" ref={palco}>
           <div className="heroi-inclina"><div className="h2-pulo"><div className="heroi-flutua">
             <CartaVisual id={naMesa} tamanho="g" virada={!aberta}
@@ -151,7 +154,7 @@ function Painel({ children }: { children: React.ReactNode }) {
   })
   return (
     <section className="painel" ref={ref}>
-      <div className="painel-cor"><Sol className="painel-sol" /></div>
+      <div className="painel-cor"><SolGravado className="painel-sol" /></div>
       <div className="painel-texto"><Surge>{children}</Surge></div>
     </section>
   )

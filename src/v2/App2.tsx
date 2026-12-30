@@ -15,7 +15,8 @@ import { Cartas2 } from './Cartas2'
 import { Ficha2 } from './Ficha2'
 import { Hoje2 } from './Hoje2'
 import { calmo, campoDe } from './movimento'
-import { Ondas, Sol } from './pecas'
+import { Ceu } from './Ceu'
+import { Gravura, SolGravado } from './gravuras'
 import { CortinaVisual, irDireto, nomeDaRota, useRotaComCortina, type Cortina } from './transicao'
 import './v2.css'
 
@@ -72,7 +73,8 @@ export function App2() {
   return (
     <div className="v2">
       <div className="v2-fundo" />
-      <Ondas />
+      <Gravura nome="lua" className="v2-lua" />
+      <Ceu />
       <header className="v2-topo">
         <a className="v2-marca" href="#cartas" aria-label="Frequência Nikka, início"><span>Frequência</span><strong>Nikka</strong></a>
         <TrocaVersao />
@@ -113,7 +115,8 @@ function Menu({ aberto, aoFechar, vista }: { aberto: boolean; aoFechar: () => vo
   )
   return (
     <dialog ref={ref} className="menu" aria-label="Menu" onCancel={(e) => { e.preventDefault(); aoFechar() }} onClose={() => { if (aberto) aoFechar() }}>
-      <Sol className="menu-sol" />
+      <SolGravado className="menu-sol" />
+      <Gravura nome="lirio" className="menu-lirio" />
       <nav className="menu-grandes">{ITENS.map((x, i) => link(x.rota, x.nome, i))}</nav>
       <nav className="menu-pequenos" aria-label="Mais">{link('ajustes', 'Ajustes e cores', 6)}</nav>
       <button type="button" className="v2-doca menu-fechar" onClick={aoFechar}>
@@ -141,8 +144,9 @@ function Abertura() {
   if (fase === 'fim') return null
   return (
     <div className="abertura" data-fase={fase} aria-hidden="true" onPointerDown={() => setFase('sai')}>
-      <Sol className="abertura-sol" />
+      <SolGravado className="abertura-sol" />
       <span className="abertura-nome">{[...'NIKKA'].map((c, i) => <span key={i} style={{ '--i': i } as React.CSSProperties}>{c}</span>)}</span>
+      <Gravura nome="ornamento" className="abertura-ornamento" />
     </div>
   )
 }

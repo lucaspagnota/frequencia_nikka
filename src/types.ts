@@ -76,7 +76,7 @@ export interface RegistroTiragem {
 }
 export type Registro = RegistroDia | RegistroTiragem
 
-export type PaletaId = 'vinho' | 'meia-noite' | 'floresta' | 'lavanda' | 'rosa-cha' | 'roxo-dourado'
+export type PaletaId = 'mistica' | 'vinho' | 'meia-noite' | 'floresta' | 'lavanda' | 'rosa-cha' | 'roxo-dourado'
 export interface Ajustes { paleta: PaletaId; texto: 'normal' | 'grande' | 'maior'; horaLembrete: string; /** layout do app, enquanto a definitiva não é escolhida */ visual: 1 | 2 | 3 }
 export interface ProgressoCarta { estudada: boolean; favorita: boolean; nota: string; acertos: number; erros: number }
 export interface Estado { versao: 1; ajustes: Ajustes; progresso: Record<number, ProgressoCarta>; diario: Registro[] }

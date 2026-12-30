@@ -3,7 +3,7 @@ import { ehCartaValida } from './cartas'
 import { horaValida } from './lembrete'
 import { LIVRE_MAXIMO, TIRAGENS } from './tiragens'
 
-const PALETAS: PaletaId[] = ['vinho', 'meia-noite', 'floresta', 'lavanda', 'rosa-cha', 'roxo-dourado']
+const PALETAS: PaletaId[] = ['mistica', 'vinho', 'meia-noite', 'floresta', 'lavanda', 'rosa-cha', 'roxo-dourado']
 const TEXTOS: Ajustes['texto'][] = ['normal', 'grande', 'maior']
 const RETORNOS: Retorno[] = ['confirmou', 'parte', 'nao']
 

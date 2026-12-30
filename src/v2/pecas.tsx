@@ -1,6 +1,7 @@
 import { createElement, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Icone, type NomeIcone } from '../ui/Icone'
-import { calmo, limitar, rolagem, useQuadros, useRolagem } from './movimento'
+import { Gravura } from './gravuras'
+import { limitar, rolagem, useQuadros, useRolagem } from './movimento'
 
 /** Uma vez à vista, fica à vista. */
 export function useChegou<T extends HTMLElement>(margem = '0px 0px -12% 0px') {
@@ -22,14 +23,10 @@ export function Surge({ children, className = '', atraso = 0, style }: { childre
   return <div ref={ref} className={`surge ${className}`} data-chegou={chegou || undefined} style={{ ...style, '--atraso': `${atraso}ms` } as CSSProperties}>{children}</div>
 }
 
-/** Largura da letra conforme o tamanho da palavra: as curtas esticam, as longas condensam, e todas enchem a tela. */
-const larguraDe = (n: number) => (n <= 3 ? 150 : n <= 5 ? 125 : n <= 7 ? 100 : n <= 9 ? 80 : 60)
-
-/** Palavra que ocupa toda a largura. As letras sobem uma a uma, condensadas, e se abrem até a medida final. */
+/** Palavra que ocupa toda a largura. As letras sobem uma a uma. */
 export function Gigante({ texto, como = 'p', className = '', altura = 0.3 }: { texto: string; como?: 'h1' | 'h2' | 'p'; className?: string; /** teto, em fração da altura da tela */ altura?: number }) {
   const [ref, chegou] = useChegou<HTMLElement>('0px')
   const linha = useRef<HTMLSpanElement>(null)
-  const largura = larguraDe(texto.length)
 
   useLayoutEffect(() => {
     const el = ref.current
@@ -38,21 +35,22 @@ export function Gigante({ texto, como = 'p', className = '', altura = 0.3 }: { t
     let vivo = true
     const medir = () => {
       if (!vivo) return
-      // mede na largura final, sem a animação da letra
-      l.style.cssText = `font-size:100px;transition:none;animation:none;font-stretch:${largura}%`
+      l.style.cssText = `font-size:100px;transition:none;animation:none`
       const w = l.offsetWidth
       l.style.cssText = ''
       if (w) el.style.setProperty('--corpo', `${Math.min((el.clientWidth / w) * 100 * 0.985, innerHeight * altura)}px`)
     }
     medir()
     void document.fonts?.ready.then(medir)
+    // a letra pode chegar depois da primeira medida
+    document.fonts?.addEventListener('loadingdone', medir)
     const olho = new ResizeObserver(medir)
     olho.observe(el)
-    return () => { vivo = false; olho.disconnect() }
-  }, [ref, texto, largura, altura])
+    return () => { vivo = false; olho.disconnect(); document.fonts?.removeEventListener('loadingdone', medir) }
+  }, [ref, texto, altura])
 
   return createElement(como, {
-    ref, className: `gigante ${className}`, 'data-chegou': chegou || undefined, 'aria-label': texto, style: { '--largura': `${largura}%` } as CSSProperties,
+    ref, className: `gigante ${className}`, 'data-chegou': chegou || undefined, 'aria-label': texto,
   }, (
     <span ref={linha} className="gigante-linha" aria-hidden="true" key={texto}>
       {[...texto].map((c, i) => <span key={i} className="gigante-letra"><span style={{ '--i': i } as CSSProperties}>{c === ' ' ? '\u00a0' : c}</span></span>)}
@@ -84,12 +82,20 @@ export function Faixa({ palavras, inversa, className = '' }: { palavras: string[
     const v = inversa ? x.current - metade : -x.current
     trilho.style.transform = `translate3d(${v}px,0,0) skewX(${limitar(rolagem.velocidade * (inversa ? 0.3 : -0.3), -14, 14)}deg)`
   })
-  const uma = (n: number) => palavras.map((p, i) => <span key={`${n}-${i}`}>{p}<Sol /></span>)
+  const uma = (n: number) => palavras.map((p, i) => <span key={`${n}-${i}`}>{p}<Simbolo n={i + n} /></span>)
   return (
     <div className={`faixa ${className}`} ref={ref} aria-hidden="true">
       <div className="faixa-trilho">{[0, 1, 2, 3].map(uma)}</div>
     </div>
   )
+}
+
+/** Entre as palavras da faixa, revezam sol, lírio, lua e estrela. */
+function Simbolo({ n }: { n: number }) {
+  if (n % 4 === 1) return <Gravura nome="flor" />
+  if (n % 4 === 2) return <svg className="sol" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M14 -44A45 45 0 1 0 14 44 36 36 0 1 1 14 -44ZM26 -19 31 -5 45 0 31 5 26 19 21 5 7 0 21 -5Z" /></svg>
+  if (n % 4 === 3) return <Gravura nome="estrela" />
+  return <Sol />
 }
 
 /** O sol do verso do baralho, em traço. */
@@ -111,71 +117,4 @@ export function BotaoRola({ children, icone, onClick, className = '', contorno, 
       <span className="rola-janela"><span data-texto={children}>{children}</span></span>
     </button>
   )
-}
-
-/** Linhas de frequência ao fundo: respiram sozinhas, agitam com a rolagem e abrem espaço em volta do dedo. */
-export function Ondas() {
-  const ref = useRef<HTMLCanvasElement>(null)
-  useEffect(() => {
-    const tela = ref.current!
-    const ctx = tela.getContext('2d')
-    if (!ctx) return
-    let w = 0, h = 0, q = 0, n = 0, fase = 0, agito = 0, cor = '', antes = 0
-    const dedo = { x: -999, y: -999, f: 0, alvo: 0 }
-    const medir = () => {
-      const d = Math.min(devicePixelRatio || 1, 1.5)
-      w = tela.clientWidth; h = tela.clientHeight
-      tela.width = w * d; tela.height = h * d
-      ctx.setTransform(d, 0, 0, d, 0, 0)
-      ctx.lineWidth = 1.3
-    }
-    const desenhar = () => {
-      if (n++ % 6 === 0) cor = getComputedStyle(tela).color
-      ctx.clearRect(0, 0, w, h)
-      ctx.strokeStyle = cor
-      const linhas = 17
-      const passo = w > 900 ? 22 : 13
-      dedo.f += (dedo.alvo - dedo.f) * 0.06
-      for (let l = 0; l < linhas; l++) {
-        const base = (h * (l + 0.5)) / linhas
-        ctx.beginPath()
-        for (let x = -passo; x <= w + passo; x += passo) {
-          const u = x / w
-          const envelope = Math.sin(Math.PI * limitar(u, 0, 1)) ** 1.4
-          let y = base + envelope * (16 + agito * 1.5) * (Math.sin(u * 7 + fase + l * 0.42) + 0.55 * Math.sin(u * 17 - fase * 1.7 + l * 0.9))
-          const dx = x - dedo.x, dy = base - dedo.y
-          const f = Math.exp(-(dx * dx + dy * dy) / 15000) * dedo.f
-          y += f * (dy >= 0 ? 62 : -62)
-          if (x < 0) ctx.moveTo(x, y); else ctx.lineTo(x, y)
-        }
-        ctx.stroke()
-      }
-    }
-    const quadro = (t: number) => {
-      q = requestAnimationFrame(quadro)
-      if (t - antes < 30) return
-      antes = t
-      agito += (Math.abs(rolagem.velocidade) - agito) * 0.12
-      fase += 0.011 + agito * 0.0022
-      desenhar()
-    }
-    const mover = (e: PointerEvent) => { dedo.x = e.clientX; dedo.y = e.clientY; dedo.alvo = 1 }
-    const soltar = () => { dedo.alvo = 0 }
-    medir()
-    desenhar()
-    const olho = new ResizeObserver(() => { medir(); desenhar() })
-    olho.observe(tela)
-    if (!calmo()) {
-      q = requestAnimationFrame(quadro)
-      addEventListener('pointermove', mover, { passive: true })
-      addEventListener('pointerdown', mover, { passive: true })
-      for (const s of ['pointerup', 'pointercancel']) addEventListener(s, soltar)
-    }
-    return () => {
-      cancelAnimationFrame(q); olho.disconnect()
-      removeEventListener('pointermove', mover); removeEventListener('pointerdown', mover)
-      for (const s of ['pointerup', 'pointercancel']) removeEventListener(s, soltar)
-    }
-  }, [])
-  return <canvas ref={ref} className="v2-ondas" aria-hidden="true" />
 }

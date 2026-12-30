@@ -7,6 +7,7 @@ import { CartaVisual } from '../ui/Carta'
 import { Chip } from '../ui/Chip'
 import { Icone } from '../ui/Icone'
 import { calmo, limitar } from './movimento'
+import { Gravura } from './gravuras'
 import { BotaoRola, Gigante, useChegou } from './pecas'
 import { abrirCarta } from './transicao'
 
@@ -152,6 +153,7 @@ function Roda({ aoVerGrade }: { aoVerGrade: () => void }) {
     <section className="roda" data-cor="carta" data-id={atual}>
       <h1 className="so-leitor">Cartas</h1>
       <Gigante key={atual} texto={c.nomeCurto} className="roda-nome" altura={0.26} />
+      <div className="roda-halo"><Gravura nome="raios" /></div>
       <div className="roda-palco" ref={palco}>
         {CARTAS.map((x) => (
           <div key={x.id} className="roda-carta" inert={Math.abs(x.id - atual) > 1}>
@@ -169,7 +171,7 @@ function Roda({ aoVerGrade }: { aoVerGrade: () => void }) {
           <span className="roda-numero" aria-hidden="true"><span key={atual}>{String(atual).padStart(2, '0')}</span></span>
           <p key={atual} className="roda-palavras" aria-live="polite">{c.palavrasChave.slice(0, 3).join(', ')}</p>
         </div>
-        <input className="roda-regua" type="range" min={1} max={TOTAL_CARTAS} value={atual} aria-label="Percorrer as cartas" aria-valuetext={c.nome}
+        <input className="roda-regua" type="range" style={{ '--fase': (atual - 1) / (TOTAL_CARTAS - 1) } as React.CSSProperties} min={1} max={TOTAL_CARTAS} value={atual} aria-label="Percorrer as cartas" aria-valuetext={c.nome}
           onChange={(e) => para(Number(e.target.value) - 1)} />
         <div className="v2-acoes roda-acoes">
           <BotaoRola onClick={() => void abrirCarta(atual, palco.current!.children[atual - 1] as HTMLElement)}>Abrir a carta</BotaoRola>

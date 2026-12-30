@@ -20,8 +20,8 @@ export default defineConfig({
         lang: 'pt-BR',
         display: 'standalone',
         start_url: './',
-        theme_color: '#2b0f1e',
-        background_color: '#2b0f1e',
+        theme_color: '#1b0d33',
+        background_color: '#1b0d33',
         icons: [
           { src: 'lua-pintada-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'lua-pintada-512.png', sizes: '512x512', type: 'image/png' },

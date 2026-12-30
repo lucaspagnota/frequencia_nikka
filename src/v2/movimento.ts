@@ -6,9 +6,8 @@ export const suave = (t: number) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 
 export const proximoQuadro = () => new Promise<void>((r) => requestAnimationFrame(() => r()))
 export const esperar = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
 
-/** Cada carta tem uma cor de campo, tirada da paleta em uso; sobre ela o texto é sempre --sobre-destaque. */
-const CAMPOS = ['--destaque', '--apoio', '--tema-trabalho', '--tema-saude', '--tema-espiritual', '--tema-amor']
-export const campoDe = (id: number) => `var(${CAMPOS[id % CAMPOS.length]})`
+/** Cada carta tem uma cor de campo, sempre escura o bastante (ou clara, nas paletas claras) para o dourado de --destaque ler bem em cima. */
+export const campoDe = (id: number) => `var(--campo-${(id % 6) + 1})`
 
 /** Velocidade da rolagem em px por quadro, já amortecida; movimenta as ondas e as faixas de palavras. */
 export const rolagem = { velocidade: 0 }

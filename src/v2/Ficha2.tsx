@@ -10,7 +10,8 @@ import { useVerPronto } from '../estudo/VerPronto'
 import { CartaVisual } from '../ui/Carta'
 import { Icone } from '../ui/Icone'
 import { campoDe, useInclinar, useRolagem } from './movimento'
-import { Acende, BotaoRola, Faixa, Gigante, Sol, Surge } from './pecas'
+import { Acende, BotaoRola, Faixa, Gigante, Surge } from './pecas'
+import { Gravura, SolGravado } from './gravuras'
 import { irDireto } from './transicao'
 
 const TEMAS: { id: Tema; nome: string }[] = [
@@ -50,7 +51,8 @@ function Pagina({ id }: { id: number }) {
             onClick={() => acoes.favoritar(id)}><Icone nome={favorita ? 'estrelaCheia' : 'estrela'} /></button>
           <span className="f2-numero">{id}<small>/{TOTAL_CARTAS}</small></span>
         </div>
-        <div className="f2-nome acompanha"><Gigante como="h1" texto={c.nomeCurto} altura={temNota ? 0.12 : 0.15} /></div>
+        <div className="f2-nome acompanha"><Gigante como="h1" texto={c.nomeCurto} altura={temNota ? 0.12 : 0.138} /></div>
+        <div className="f2-halo"><Gravura nome="raios" /></div>
         <div className="f2-palco">
           <Setas id={id} folhear={folhear} />
           <div className="f2-carta-caixa" ref={palco}>
@@ -107,8 +109,8 @@ function Pronto({ id }: { id: number }) {
       </section>
 
       <section className="f2-pilha" data-cor="base">
-        <div className="f2-placa f2-placa-luz"><Sol /><h2 className="v2-enorme">Conselho</h2><p className="v2-frase">{c.conselho}</p></div>
-        <div className="f2-placa f2-placa-sombra"><h2 className="v2-enorme">Sombra</h2><p className="v2-frase">{c.sombra}</p></div>
+        <div className="f2-placa f2-placa-luz"><SolGravado /><h2 className="v2-enorme">Conselho</h2><p className="v2-frase">{c.conselho}</p></div>
+        <div className="f2-placa f2-placa-sombra"><Gravura nome="lua" /><h2 className="v2-enorme">Sombra</h2><p className="v2-frase">{c.sombra}</p></div>
         <div className="f2-placa f2-placa-dados">
           <dl>
             <div><dt>Pessoa</dt><dd>{c.pessoa}</dd></div>
