@@ -60,6 +60,14 @@ export function App3() {
     ceu.encher(anotadas / TOTAL_CARTAS)
   }, [anotadas])
 
+  // a letra definitiva chega depois da primeira pintura e muda as medidas do texto
+  useEffect(() => {
+    const medir = () => dispatchEvent(new Event('resize'))
+    document.fonts.addEventListener('loadingdone', medir)
+    void document.fonts.ready.then(medir)
+    return () => document.fonts.removeEventListener('loadingdone', medir)
+  }, [])
+
   const cena3 = modo === 'fora' ? area : modo
   const nasceu = useRef(false)
   useLayoutEffect(() => {
@@ -141,9 +149,9 @@ function Cartas3({ id, mapa, anotadas, aoMapa, aoAbrir }: { id: number; mapa: bo
       <section className="o3-mapa" data-fixa>
         <h1 className="so-leitor">Todas as cartas</h1>
         <div className="o3-mapa-topo">
-          <p>{conta}</p>
-          <a className="b3-link" href="#treino">Treinar</a>
-          <button type="button" className="b3-botao b3-botao-menor" onClick={() => aoMapa(false)}>Em órbita</button>
+          <p aria-label={conta}>{anotadas}/{TOTAL_CARTAS} anotadas</p>
+          <a className="b3-botao b3-botao-menor" href="#treino">Treinar</a>
+          <button type="button" className="b3-botao b3-botao-menor b3-botao-vazio" onClick={() => aoMapa(false)}>Em órbita</button>
         </div>
       </section>
     )
@@ -159,6 +167,7 @@ function Cartas3({ id, mapa, anotadas, aoMapa, aoAbrir }: { id: number; mapa: bo
         <div className="o3-acoes">
           <button type="button" className="b3-botao" onClick={() => aoAbrir(id)}>Abrir a carta</button>
           <button type="button" className="b3-botao b3-botao-vazio" onClick={() => aoMapa(true)}>Ver todas</button>
+          <a className="b3-botao b3-botao-vazio" href="#treino">Treinar</a>
         </div>
         <p className="o3-conta"><i style={{ '--parte': anotadas / TOTAL_CARTAS } as React.CSSProperties} />{conta}</p>
       </div>

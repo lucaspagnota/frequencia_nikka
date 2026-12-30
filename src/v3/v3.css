@@ -76,7 +76,8 @@
 .o3-titulo { font-family: var(--titulo3); font-weight: 300; font-size: clamp(1.5rem, 7.4vw, 2.3rem); line-height: 1.12; letter-spacing: -0.035em; white-space: nowrap; }
 .o3-titulo .numeros { color: var(--destaque); }
 .o3-palavras { margin-top: 2px; color: var(--texto-suave); font-weight: 550; line-height: 1.3; }
-.o3-acoes { display: flex; gap: 8px; }
+.o3-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
+.o3-acoes .b3-botao { padding-inline: 14px; font-size: 1rem; }
 .o3-conta { display: inline-flex; align-items: center; gap: 8px; font-size: 0.875rem; line-height: 1.3; color: var(--texto-suave); }
 .o3-conta i { width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(90deg, var(--superficie2) calc((1 - var(--parte)) * 100%), var(--destaque) 0); }
 .o3-mapa { position: fixed; inset: calc(64px + env(safe-area-inset-top)) 0 auto; }

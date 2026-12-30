@@ -92,7 +92,7 @@ export function App2() {
 
 const ITENS = [
   { rota: 'cartas', nome: 'Cartas' }, { rota: 'combinar', nome: 'Combinar' }, { rota: 'tirar', nome: 'Tirar' },
-  { rota: 'diario', nome: 'Diário' }, { rota: 'hoje', nome: 'Hoje' },
+  { rota: 'treino', nome: 'Treinar' }, { rota: 'diario', nome: 'Diário' }, { rota: 'hoje', nome: 'Hoje' },
 ]
 
 function Menu({ aberto, aoFechar, vista }: { aberto: boolean; aoFechar: () => void; vista: string }) {
@@ -115,7 +115,7 @@ function Menu({ aberto, aoFechar, vista }: { aberto: boolean; aoFechar: () => vo
     <dialog ref={ref} className="menu" aria-label="Menu" onCancel={(e) => { e.preventDefault(); aoFechar() }} onClose={() => { if (aberto) aoFechar() }}>
       <Sol className="menu-sol" />
       <nav className="menu-grandes">{ITENS.map((x, i) => link(x.rota, x.nome, i))}</nav>
-      <nav className="menu-pequenos" aria-label="Mais">{link('treino', 'Treinar', 5)}{link('ajustes', 'Ajustes e cores', 6)}</nav>
+      <nav className="menu-pequenos" aria-label="Mais">{link('ajustes', 'Ajustes e cores', 6)}</nav>
       <button type="button" className="v2-doca menu-fechar" onClick={aoFechar}>
         <span className="v2-doca-nome"><span>Fechar</span></span>
         <span className="v2-riscos" data-x aria-hidden="true"><i /><i /></span>

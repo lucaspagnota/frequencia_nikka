@@ -173,7 +173,8 @@ function Roda({ aoVerGrade }: { aoVerGrade: () => void }) {
           onChange={(e) => para(Number(e.target.value) - 1)} />
         <div className="v2-acoes roda-acoes">
           <BotaoRola onClick={() => void abrirCarta(atual, palco.current!.children[atual - 1] as HTMLElement)}>Abrir a carta</BotaoRola>
-          <BotaoRola contorno icone="busca" onClick={aoVerGrade}>Ver todas</BotaoRola>
+          <BotaoRola contorno onClick={aoVerGrade}>Ver todas</BotaoRola>
+          <BotaoRola contorno onClick={() => ir('treino')}>Treinar</BotaoRola>
         </div>
       </div>
     </section>
@@ -213,7 +214,7 @@ function Grade({ aoVerRoda }: { aoVerRoda: () => void }) {
       <Gigante como="h1" texto="Cartas" />
       <div className="grade2-linha">
         <p><strong>{estudadas}</strong> de 36 estudadas</p>
-        <button type="button" className="v2-link" onClick={() => ir('treino')}>Treinar</button>
+        <BotaoRola className="grade2-treinar" onClick={() => ir('treino')}>Treinar</BotaoRola>
         <button type="button" className="v2-link" onClick={aoVerRoda}>Ver em roda</button>
       </div>
       <form className="campo-busca" role="search" onSubmit={(e) => { e.preventDefault(); (document.activeElement as HTMLElement | null)?.blur() }}>

@@ -58,7 +58,7 @@ export function Cartas() {
     <div className="pagina cartas">
       <header className="cartas-cabeca">
         <h1 className="titulo-1">Cartas</h1>
-        <Botao variante="suave" icone="treino" onClick={() => ir('treino')}>Treinar</Botao>
+        <Botao icone="treino" onClick={() => ir('treino')}>Treinar</Botao>
         <Progresso valor={estudadas} total={36} rotulo={estudadas === 36 ? 'Você estudou o baralho inteiro' : 'Cartas estudadas'} />
       </header>
 
