@@ -25,7 +25,7 @@ export function Instalar({ fixo }: { fixo?: boolean }) {
 
   return (
     <aside className="instalar">
-      <img src={`${import.meta.env.BASE_URL}lua-192.png`} alt="" width={56} height={56} />
+      <img src={`${import.meta.env.BASE_URL}lua-pintada-192.png`} alt="" width={56} height={56} />
       <div>
         <p className="titulo-3">Coloque na tela inicial</p>
         <p className="texto-suave">Abre como aplicativo, funciona sem internet e se atualiza sozinho.</p>

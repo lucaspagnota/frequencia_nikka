@@ -14,7 +14,7 @@ npm run build   # gera dist/, que pode ir para qualquer hospedagem estática
 - **Textos das cartas:** `src/data/cards/01.json` a `36.json` (formato em `src/types.ts`; `npm test` confere).
 - **Cores:** `src/styles/tokens.css`, seis paletas. A pessoa escolhe em Ajustes.
 - **Artes:** `public/cards/NN.webp` (800×1160) e `NN-p.webp` (320×464). Sem arquivo, o app desenha uma carta provisória.
-- **Ícone do app:** desenho em `docs/icone/lua.svg`; cópias em `public/lua-*.png` e `android/res`.
+- **Ícone do app:** desenho em `docs/icone/lua-pintada.jpg`; cópias em `public/lua-pintada-*.png` e `android/res`.
 
 Prompt do projeto em `docs/PROMPT.md`; fontes da pesquisa em `docs/FONTES-1-18.md` e `docs/FONTES-19-36.md`.
 
