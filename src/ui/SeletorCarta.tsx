@@ -1,4 +1,4 @@
-import { useDeferredValue, useRef, useState } from 'react'
+import { useDeferredValue, useRef, useState, type ReactNode } from 'react'
 import { buscar } from '../lib/cartas'
 import { CartaVisual } from './Carta'
 import { Folha } from './Folha'
@@ -6,16 +6,17 @@ import { Icone } from './Icone'
 import './SeletorCarta.css'
 
 /** Folha com busca e a grade das 36. Escolher não fecha: quem usa decide (permite escolher várias em seguida). */
-export function SeletorCarta({ aberta, aoFechar, aoEscolher, titulo = 'Escolha uma carta', ocupadas }: {
+export function SeletorCarta({ aberta, aoFechar, aoEscolher, titulo = 'Escolha uma carta', ocupadas, rodape }: {
   aberta: boolean
   aoFechar: () => void
   aoEscolher: (id: number) => void
   titulo?: string
   /** já usadas: aparecem apagadas e não podem ser tocadas */
   ocupadas?: number[]
+  rodape?: ReactNode
 }) {
   return (
-    <Folha aberta={aberta} aoFechar={aoFechar} titulo={titulo} larga>
+    <Folha aberta={aberta} aoFechar={aoFechar} titulo={titulo} larga rodape={rodape}>
       <Grade aoEscolher={aoEscolher} ocupadas={ocupadas} />
     </Folha>
   )

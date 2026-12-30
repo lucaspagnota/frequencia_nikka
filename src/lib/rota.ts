@@ -13,10 +13,11 @@ export function areaMae(rota: string): string {
   if (/^carta-/.test(rota) || rota === 'treino') return 'cartas'
   if (/^combinar-/.test(rota)) return 'combinar'
   if (/^registro-/.test(rota)) return 'diario'
+  if (/^caderno-/.test(rota)) return 'caderno'
   return INICIO
 }
 
-const ehInterna = (rota: string) => /^(carta|combinar|registro)-|^(treino|ajustes)$/.test(rota)
+const ehInterna = (rota: string) => /^(carta|combinar|registro|caderno)-|^(treino|ajustes)$/.test(rota)
 
 const ouvintes = new Set<() => void>()
 const avisar = () => ouvintes.forEach(f => f())

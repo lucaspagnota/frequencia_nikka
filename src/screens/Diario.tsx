@@ -12,16 +12,16 @@ import { useNoTopo } from './comum'
 import './Diario.css'
 
 export const RETORNOS: { valor: Retorno; nome: string; icone: NomeIcone }[] = [
-  { valor: 'confirmou', nome: 'Confirmou', icone: 'certo' },
+  { valor: 'confirmou', nome: 'Aconteceu', icone: 'certo' },
   { valor: 'parte', nome: 'Em parte', icone: 'parcial' },
-  { valor: 'nao', nome: 'Não confirmou', icone: 'errado' },
+  { valor: 'nao', nome: 'Não aconteceu', icone: 'errado' },
 ]
 
-export const dataDe = (r: Registro): string => (r.tipo === 'dia' ? r.data : hoje(new Date(r.criadoEm)))
+export const dataDe = (r: Registro): string => r.data ?? hoje(new Date((r as { criadoEm: number }).criadoEm))
 /** Meio-dia local: a data nunca escorrega para o dia vizinho. */
 export const comoData = (data: string): Date => new Date(`${data}T12:00:00`)
 export const nomeDe = (r: Registro): string =>
-  r.tipo === 'dia' ? carta(r.carta).nome : (TIRAGENS.find((t) => t.id === r.tiragem)?.nome ?? 'Tiragem')
+  r.tipo === 'dia' ? carta(r.carta).nome : r.metodo?.nome ?? (r.externa && r.tiragem === 'livre' ? 'Minha tiragem' : (TIRAGENS.find((t) => t.id === r.tiragem)?.nome ?? 'Tiragem'))
 
 const maiuscula = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 const mesDe = (data: string) => {
@@ -35,6 +35,7 @@ let filtroGuardado: Filtro = 'tudo'
 export function Diario() {
   useNoTopo()
   const diario = useEstado((e) => e.diario)
+  const visual = useEstado((e) => e.ajustes.visual)
   const [filtro, setFiltro] = useState<Filtro>(filtroGuardado)
   const trocar = (f: Filtro) => { filtroGuardado = f; setFiltro(f) }
 
@@ -72,7 +73,11 @@ export function Diario() {
 
   return (
     <div className="pagina">
-      <h1 className="titulo-1">Diário</h1>
+      <div className="diario-topo">
+        <h1 className="titulo-1">Diário</h1>
+        {/* na versão 2 a carta de hoje tem lugar próprio no menu */}
+        {visual !== 2 && <Botao variante="texto" icone="hoje" onClick={() => ir('hoje')}>Carta de hoje</Botao>}
+      </div>
       <div className="fila-rolavel diario-filtro" role="group" aria-label="Mostrar">
         <Chip ativo={filtro === 'tudo'} onClick={() => trocar('tudo')}>Tudo</Chip>
         <Chip ativo={filtro === 'dia'} onClick={() => trocar('dia')}>Cartas do dia</Chip>
@@ -104,7 +109,7 @@ export function Diario() {
   )
 }
 
-function Item({ r }: { r: Registro }) {
+export function Item({ r, comData }: { r: Registro; comData?: boolean }) {
   const ids = r.tipo === 'dia' ? [r.carta] : r.cartas
   const limite = ids.length > 5 ? 4 : 5
   const trecho = r.tipo === 'dia' ? r.reflexao : r.notas || r.retornoTexto
@@ -116,7 +121,7 @@ function Item({ r }: { r: Registro }) {
         {ids.length > limite && <span className="diario-mais">+{ids.length - limite}</span>}
       </span>
       <span className="diario-texto">
-        <span className="pequeno texto-suave">{r.tipo === 'dia' ? 'Carta do dia' : r.externa ? 'Tiragem na mesa' : 'Tiragem'}</span>
+        <span className="pequeno texto-suave">{comData ? comoData(dataDe(r)).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }) : r.tipo === 'dia' ? 'Carta do dia' : r.externa ? 'Tiragem na mesa' : 'Tiragem'}</span>
         <strong>{nomeDe(r)}</strong>
         {r.tipo === 'tiragem' && r.pergunta && <span className="diario-trecho">{r.pergunta}</span>}
         {trecho.trim() && <span className="diario-trecho texto-suave">{trecho}</span>}

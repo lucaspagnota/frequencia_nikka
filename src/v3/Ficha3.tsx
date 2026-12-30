@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { carta, ehCartaValida, TOTAL_CARTAS } from '../lib/cartas'
+import { temAnotacao } from '../lib/anotacoes'
 import { acoes, progressoDe, useEstado } from '../lib/estado'
 import { ir, voltar } from '../lib/rota'
 import { Anotacao, Estudada } from '../estudo/Anotacao'
@@ -27,7 +28,7 @@ export function Ficha3({ id }: { id: number }) {
 function Pagina({ id }: { id: number }) {
   const c = carta(id)
   const favorita = useEstado((e) => progressoDe(e, id).favorita)
-  const temNota = useEstado((e) => progressoDe(e, id).nota.trim() !== '')
+  const temNota = useEstado((e) => temAnotacao(e.progresso[id]))
   const [nivel, setNivel] = useState<Nivel>('repouso')
   const [pronto, setPronto] = useState(false)
   // cada carta começa com o significado fechado

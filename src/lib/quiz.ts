@@ -12,9 +12,13 @@ export interface Pergunta {
   /** id da opção correta */
   certa: number
   explicacao: string
+  /** as alternativas são cartas, não textos */
+  porCarta?: boolean
+  /** o que foi perguntado, para não repetir na mesma rodada */
+  chave: string
 }
 
-const TOTAL_OPCOES = 4
+export const TOTAL_OPCOES = 4
 
 /** Errar aumenta a chance de a carta voltar; acertar diminui, sem nunca zerar. */
 export function pesoDaCarta(p?: Pick<ProgressoCarta, 'acertos' | 'erros'>): number {
@@ -78,6 +82,7 @@ function perguntaCombinacao(progresso: Record<number, ProgressoCarta>): Pergunta
   if (opcoes.length < TOTAL_OPCOES) return null
   return {
     modo: 'combinacao',
+    chave: `combinacao-${a.id * 100 + b.id}`,
     enunciado: `O que costuma indicar a dupla ${a.nomeCurto} e ${b.nomeCurto}, nesta ordem?`,
     cartas: [a.id, b.id],
     opcoes: embaralhar(opcoes),
@@ -99,6 +104,8 @@ export function gerarPergunta(progresso: Record<number, ProgressoCarta>, modo: M
   const texto = modo === 'carta' ? significado : (c: Carta) => c.nome
   return {
     modo,
+    chave: `${modo}-${certa.id}`,
+    porCarta: modo === 'significado',
     enunciado: modo === 'carta' ? `O que significa ${certa.nome}?` : `Qual carta fala de ${significado(certa)}?`,
     cartas: [certa.id],
     opcoes: embaralhar([certa, ...distratoras(certa)].map(c => ({ id: c.id, texto: texto(c) }))),

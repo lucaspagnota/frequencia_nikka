@@ -1,11 +1,12 @@
-import type { Ajustes, Estado, PaletaId, ProgressoCarta, Registro, Retorno, TiragemId } from '../types'
+import type { Ajustes, Dupla, Estado, Metodo, PaletaId, ProgressoCarta, Registro, Retorno, TiragemId } from '../types'
 import { ehCartaValida } from './cartas'
 import { horaValida } from './lembrete'
-import { LIVRE_MAXIMO, TIRAGENS } from './tiragens'
+import { REAL_MAXIMO, TIRAGENS } from './tiragens'
 
 const PALETAS: PaletaId[] = ['mistica', 'vinho', 'meia-noite', 'floresta', 'lavanda', 'rosa-cha', 'roxo-dourado']
 const TEXTOS: Ajustes['texto'][] = ['normal', 'grande', 'maior']
 const RETORNOS: Retorno[] = ['confirmou', 'parte', 'nao']
+const EXTRAS = ['amor', 'trabalho', 'dinheiro'] as const
 
 class Invalido extends Error {}
 
@@ -44,17 +45,48 @@ export function dataValida(v: unknown): v is string {
 
 function progressoDaCarta(v: unknown, onde: string): ProgressoCarta {
   const p = objeto(v, onde)
+  // vazio não se guarda: cópias antigas nem têm estes campos
+  const extras = Object.fromEntries(EXTRAS.flatMap(k => (p[k] === undefined || texto(p[k], onde) === '' ? [] : [[k, p[k] as string]])))
   return {
+    ...extras,
     estudada: logico(p.estudada, onde), favorita: logico(p.favorita, onde), nota: texto(p.nota, onde),
     acertos: contagem(p.acertos, onde), erros: contagem(p.erros, onde),
   }
 }
 
+// O id entra em rotas, como #registro-<id>.
+const identificacao = (v: unknown, onde: string): string => {
+  exigir(typeof v === 'string' && /^[a-z0-9-]+$/i.test(v), `${onde}: identificação`)
+  return v
+}
+const nomes = (v: unknown, onde: string): string[] => {
+  exigir(Array.isArray(v) && v.length <= REAL_MAXIMO, onde)
+  return v.map(x => texto(x, onde))
+}
+
+function dupla(v: unknown, onde: string): Dupla {
+  const d = objeto(v, onde)
+  exigir(ehCartaValida(d.a) && ehCartaValida(d.b) && d.a !== d.b, `${onde}: cartas`)
+  return { id: identificacao(d.id, onde), a: d.a, b: d.b, texto: texto(d.texto, onde), categoria: texto(d.categoria, onde), criadoEm: contagem(d.criadoEm, onde) }
+}
+
+function metodo(v: unknown, onde: string): Metodo {
+  const m = objeto(v, onde)
+  return { id: identificacao(m.id, onde), nome: texto(m.nome, onde), posicoes: nomes(m.posicoes, onde), como: texto(m.como, onde), criadoEm: contagem(m.criadoEm, onde) }
+}
+
+/** Lista que as cópias antigas não têm. */
+function lista<T extends { id: string }>(v: unknown, ler: (x: unknown, onde: string) => T, nome: string): T[] {
+  if (v === undefined) return []
+  exigir(Array.isArray(v), nome)
+  const xs = v.map((x, i) => ler(x, `${nome} ${i + 1}`))
+  exigir(new Set(xs.map(x => x.id)).size === xs.length, `${nome}: repetidos`)
+  return xs
+}
+
 function registro(v: unknown, onde: string): Registro {
   const r = objeto(v, onde)
-  // O id entra na rota #registro-<id>.
-  exigir(typeof r.id === 'string' && /^[a-z0-9-]+$/i.test(r.id), `${onde}: identificação`)
-  const id = r.id
+  const id = identificacao(r.id, onde)
   const criadoEm = contagem(r.criadoEm, `${onde}: horário`)
   if (r.tipo === 'dia') {
     exigir(dataValida(r.data), `${onde}: data`)
@@ -67,10 +99,14 @@ function registro(v: unknown, onde: string): Registro {
   const cartas = [...r.cartas] as number[]
   exigir(new Set(cartas).size === cartas.length, `${onde}: carta repetida`)
   const quantidadeCerta = tiragem === 'livre'
-    ? cartas.length >= 1 && cartas.length <= LIVRE_MAXIMO
+    ? cartas.length >= 1 && cartas.length <= REAL_MAXIMO
     : cartas.length === TIRAGENS.find(t => t.id === tiragem)!.posicoes.length
   exigir(quantidadeCerta, `${onde}: quantidade de cartas`)
+  exigir(r.data === undefined || dataValida(r.data), `${onde}: data`)
+  const m = r.metodo === undefined ? undefined : objeto(r.metodo, `${onde}: método`)
   return {
+    ...(r.data !== undefined && { data: r.data }),
+    ...(m && { metodo: { nome: texto(m.nome, `${onde}: método`), posicoes: nomes(m.posicoes, `${onde}: método`) } }),
     tipo: 'tiragem', id, tiragem, cartas, criadoEm,
     pergunta: texto(r.pergunta, `${onde}: pergunta`), externa: logico(r.externa, `${onde}: origem`),
     notas: texto(r.notas, `${onde}: notas`),
@@ -102,6 +138,7 @@ export function validarEstado(v: unknown): { ok: true; estado: Estado } | { ok: 
         versao: 1,
         ajustes: { paleta: umDe(a.paleta, PALETAS, 'paleta'), texto: umDe(a.texto, TEXTOS, 'tamanho do texto'), horaLembrete: a.horaLembrete, visual: a.visual === 2 || a.visual === 3 ? a.visual : 1 },
         progresso, diario,
+        duplas: lista(e.duplas, dupla, 'combinação'), metodos: lista(e.metodos, metodo, 'método'),
       },
     }
   } catch (erro) {

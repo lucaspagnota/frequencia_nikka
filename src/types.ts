@@ -73,13 +73,23 @@ export interface RegistroDia { tipo: 'dia'; id: string; data: string /* AAAA-MM-
 export interface RegistroTiragem {
   tipo: 'tiragem'; id: string; tiragem: TiragemId; pergunta: string; cartas: number[]
   externa: boolean; notas: string; retorno: Retorno | null; retornoTexto: string; criadoEm: number
+  /** AAAA-MM-DD em que ela tirou, quando não foi no dia do registro */
+  data?: string
+  /** cópia do método usado: apagar ou mudar o método não mexe nas tiragens antigas */
+  metodo?: { nome: string; posicoes: string[] }
 }
 export type Registro = RegistroDia | RegistroTiragem
 
 export type PaletaId = 'mistica' | 'vinho' | 'meia-noite' | 'floresta' | 'lavanda' | 'rosa-cha' | 'roxo-dourado'
 export interface Ajustes { paleta: PaletaId; texto: 'normal' | 'grande' | 'maior'; horaLembrete: string; /** layout do app, enquanto a definitiva não é escolhida */ visual: 1 | 2 | 3 }
-export interface ProgressoCarta { estudada: boolean; favorita: boolean; nota: string; acertos: number; erros: number }
-export interface Estado { versao: 1; ajustes: Ajustes; progresso: Record<number, ProgressoCarta>; diario: Registro[] }
+/** Os espaços que ela preenche em cada carta. `nota` é o significado geral. */
+export type CampoCarta = 'nota' | 'amor' | 'trabalho' | 'dinheiro'
+export interface ProgressoCarta extends Partial<Record<Exclude<CampoCarta, 'nota'>, string>> { estudada: boolean; favorita: boolean; nota: string; acertos: number; erros: number }
+/** O que ela anotou de duas cartas juntas, na ordem. A mesma dupla pode ter uma anotação por categoria. */
+export interface Dupla { id: string; a: number; b: number; texto: string; /** '' = sem categoria */ categoria: string; criadoEm: number }
+/** Um jeito de tirar as cartas. `posicoes` tem uma entrada por carta, com ou sem nome. */
+export interface Metodo { id: string; nome: string; posicoes: string[]; como: string; criadoEm: number }
+export interface Estado { versao: 1; ajustes: Ajustes; progresso: Record<number, ProgressoCarta>; diario: Registro[]; duplas: Dupla[]; metodos: Metodo[] }
 
 export interface LeituraPar {
   a: number; b: number

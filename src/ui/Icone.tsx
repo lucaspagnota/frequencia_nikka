@@ -7,6 +7,7 @@ const DESENHOS = {
   combinar: <><rect x="2.6" y="5.4" width="8.6" height="12.6" rx="1.7" transform="rotate(-9 6.9 11.7)" /><rect x="12.8" y="5.4" width="8.6" height="12.6" rx="1.7" transform="rotate(9 17.1 11.7)" /><path d="M12 19v3M10.5 20.5h3" /></>,
   tirar: <><rect x="8" y="3" width="8" height="12" rx="1.6" /><path d="m8 6-3.2 1.2a1.6 1.6 0 0 0-1 2l2.8 7.6a1.6 1.6 0 0 0 2 1l2.4-.9M16 6l3.2 1.2a1.6 1.6 0 0 1 1 2l-2.8 7.6a1.6 1.6 0 0 1-2 1l-2.4-.9" /><path d="M12 18v3.2" /></>,
   diario: <><path d="M12 6.6C10 5 6.7 4.6 3.5 5v13.4c3.2-.4 6.5 0 8.5 1.6 2-1.6 5.3-2 8.5-1.6V5c-3.2-.4-6.5 0-8.5 1.6Z" /><path d="M12 6.6V20" /></>,
+  caderno: <><rect x="5" y="3" width="14.5" height="18" rx="2" /><path d="M9 3v18M3 7.5h3.5M3 12h3.5M3 16.5h3.5M12.5 8h3.8M12.5 12h3.8" /></>,
   ajustes: <><path d="M3.5 7.5h9M18.5 7.5h2M3.5 16.5h2M11.5 16.5h9" /><circle cx="15.5" cy="7.5" r="2.8" /><circle cx="8.5" cy="16.5" r="2.8" /></>,
   busca: <><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.8 4.8" /></>,
   estrela: <path d="m12 3.2 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z" />,

@@ -160,6 +160,55 @@ describe('exportar e importar', () => {
   })
 })
 
+describe('caderno', () => {
+  it('guarda as vertentes, as duplas, os métodos e a tiragem real, e a cópia devolve tudo', async () => {
+    const m = await abrir()
+    m.acoes.anotar(1, 'geral')
+    m.acoes.anotar(1, 'no amor', 'amor')
+    m.acoes.anotar(1, 'x', 'trabalho')
+    m.acoes.anotar(1, '', 'trabalho')
+    const id = m.acoes.salvarDupla({ a: 1, b: 2, texto: 'junto', categoria: 'Amor' })
+    m.acoes.salvarDupla({ id, a: 2, b: 1, texto: 'mudou', categoria: '' })
+    m.acoes.salvarMetodo({ nome: 'Ferradura', posicoes: ['Passado', ''], como: 'sete cartas' })
+    m.acoes.salvarTiragem({ tiragem: 'livre', cartas: Array.from({ length: 20 }, (_, i) => i + 1), externa: true, data: '2026-12-01', metodo: { nome: 'Minha', posicoes: ['A'] } })
+    const antes = m.lerEstado()
+    expect(antes.progresso[1]).toEqual({ estudada: false, favorita: false, nota: 'geral', amor: 'no amor', acertos: 0, erros: 0 })
+    expect(antes.duplas).toMatchObject([{ id, a: 2, b: 1, texto: 'mudou', categoria: '' }])
+    const copia = m.exportar()
+    dados.clear()
+    const n = await abrir()
+    expect(n.importar(copia)).toEqual({ ok: true })
+    expect(n.lerEstado()).toEqual(antes)
+  })
+
+  it('abre dados antigos, sem os campos novos', async () => {
+    const m = await abrir()
+    m.acoes.anotar(3, 'antiga')
+    const { duplas, metodos, ...velho } = JSON.parse(m.exportar())
+    expect([duplas, metodos]).toEqual([[], []])
+    dados.set(m.CHAVE, JSON.stringify(velho))
+    const n = await abrir()
+    expect(n.lerEstado()).toMatchObject({ duplas: [], metodos: [], progresso: { 3: { nota: 'antiga' } } })
+  })
+
+  it('apagar e desfazer devolve ao mesmo lugar', async () => {
+    const { acoes, lerEstado } = await abrir()
+    const ids = ['c', 'b', 'a'].map(nome => acoes.salvarMetodo({ nome, posicoes: [], como: '' }))
+    const antes = lerEstado().metodos
+    const desfazer = acoes.apagarMetodo(ids[1])
+    expect(lerEstado().metodos.map(x => x.nome)).toEqual(['a', 'c'])
+    desfazer()
+    desfazer()
+    expect(lerEstado().metodos).toEqual(antes)
+  })
+
+  it('recusa dupla com a mesma carta', async () => {
+    const { acoes, lerEstado } = await abrir()
+    expect(() => acoes.salvarDupla({ a: 4, b: 4, texto: '', categoria: '' })).toThrow()
+    expect(lerEstado().duplas).toEqual([])
+  })
+})
+
 describe('seletor', () => {
   it('mantém a referência quando o resultado é igual', async () => {
     const m = await abrir()

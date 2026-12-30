@@ -22,7 +22,17 @@
 .treino-focos { margin-top: var(--e2); }
 .treino-focos > div { display: flex; flex-wrap: wrap; gap: var(--e2); margin-top: var(--e3); }
 
+.treino-fonte { display: flex; flex-wrap: wrap; gap: var(--e2); margin-top: var(--e3); }
+@media (max-width: 389px) { .treino-fonte .chip { padding-inline: 12px; font-size: 0.875rem; } }
+.treino-vazio { display: grid; justify-items: start; gap: var(--e3); padding: var(--e5); border-radius: var(--raio-grande); background: var(--superficie); }
+.treino-opcao:disabled { opacity: 0.6; }
+.treino-focos > p { margin-top: var(--e3); }
+
 /* Pergunta */
+[data-dela] .treino-enunciado { font-size: min(1.25rem, 5.8vw); overflow-wrap: anywhere; }
+.treino-explica { white-space: pre-line; overflow-wrap: anywhere; max-height: 9em; overflow-y: auto; }
+.cartao-dela { display: block; font-size: 1.05rem; line-height: 1.4; white-space: pre-line; overflow-wrap: anywhere; }
+.cartao-dela > strong { display: block; font-size: 0.9375rem; }
 .treino-pergunta { flex: 1; display: grid; align-content: start; gap: var(--e4); padding: var(--e2) var(--e4) var(--e5); animation: treino-chega 420ms var(--sai); }
 @keyframes treino-chega { from { opacity: 0; translate: 30px 0; } }
 .treino-mesa { display: flex; justify-content: center; gap: var(--e3); }
@@ -68,7 +78,7 @@ button.treino-alternativa[data-situacao='errada'] { background: var(--desafiador
 .cartao-giro { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transform: perspective(1500px) rotateY(0); transition: transform 680ms cubic-bezier(0.45, 0.05, 0.25, 1); }
 .cartao[data-verso] .cartao-giro { transform: perspective(1500px) rotateY(180deg); }
 .cartao-face { position: absolute; inset: 0; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.cartao-tras { display: flex; flex-direction: column; justify-content: center; gap: 5cqi; padding: 7cqi; border-radius: 6cqi; overflow-y: auto; transform: rotateY(180deg); background: var(--papel); color: var(--tinta); box-shadow: 0 6cqi 12cqi -3cqi rgb(var(--sombra-rgb) / calc(0.6 * var(--sombra-forca))); }
+.cartao-tras { display: flex; flex-direction: column; justify-content: safe center; gap: 5cqi; padding: 7cqi; border-radius: 6cqi; overflow-y: auto; transform: rotateY(180deg); background: var(--papel); color: var(--tinta); box-shadow: 0 6cqi 12cqi -3cqi rgb(var(--sombra-rgb) / calc(0.6 * var(--sombra-forca))); }
 .cartao-nome { font-family: var(--fonte-titulo); font-size: clamp(1.4rem, 10cqi, 2.3rem); line-height: 1.05; }
 .cartao-palavras { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; }
 .cartao-palavras > span { padding: 4px 10px; border-radius: 8px; background: var(--papel-2); font-weight: 600; font-size: 0.9375rem; line-height: 1.3; }
@@ -120,4 +130,9 @@ button.treino-alternativa[data-situacao='errada'] { background: var(--desafiador
   .cartao-giro, .cartao[data-verso] .cartao-giro { transform: none; transition: none; }
   .cartao-tras { transform: none; opacity: 0; transition: opacity 200ms; }
   .cartao[data-verso] .cartao-tras { opacity: 1; }
+}
+/* versões 2 e 3: o topo e o menu ficam por cima da tela, e tudo precisa caber entre eles */
+:root:is([data-visual='2'], [data-visual='3']) .cartao { width: min(78vw, (100dvh - 376px) * 0.629, 400px); }
+@media (max-width: 899px) {
+  :root:is([data-visual='2'], [data-visual='3']) .treino-mesa .carta { width: clamp(84px, (100dvh - 620px) * 0.63, 200px); }
 }

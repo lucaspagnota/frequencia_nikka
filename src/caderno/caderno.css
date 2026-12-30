@@ -1,0 +1,104 @@
+/* Capa: as cinco partes à vista, sem rolar no celular */
+.cad-capa { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e3); margin-top: var(--e4); }
+.cad-parte { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 14px 16px; border-radius: var(--raio-grande); background: var(--fundo-tema); color: var(--texto); text-decoration: none; line-height: 1.3; transition: scale 260ms var(--sai); }
+.cad-parte:active { scale: 0.97; }
+.cad-parte:focus-visible { border-radius: var(--raio-grande); }
+.cad-parte > svg { margin-bottom: 4px; color: var(--cor-tema); }
+.cad-parte strong { font-family: var(--fonte-titulo); font-weight: 400; font-size: 1.25rem; line-height: 1.15; }
+.cad-parte span { font-size: 0.9375rem; }
+.cad-parte-cartas { grid-column: 1 / -1; display: grid; grid-template-columns: 118px minmax(0, 1fr); align-items: center; gap: var(--e4); }
+.cad-parte-cartas > span:last-child > * { display: block; }
+.cad-parte-cartas strong { font-size: 1.6rem; }
+.cad-parte-cartas .numeros { margin-top: 6px; font-weight: 700; color: var(--cor-tema); }
+.cad-leque { position: relative; height: 112px; }
+.cad-leque .carta { position: absolute; left: 50%; top: 6px; width: 62px; margin-left: -31px; }
+.cad-leque :nth-child(1).carta { transform: translate(-25px, 5px) rotate(-12deg); }
+.cad-leque :nth-child(3).carta { transform: translate(25px, 5px) rotate(12deg); }
+
+.cad-topo { display: flex; align-items: center; gap: var(--e1); margin: 0 0 var(--e3) -12px; }
+.cad-topo h1 { flex: 1; min-width: 0; }
+.cad-topo .botao { min-height: 46px; padding: 9px 16px 9px 12px; }
+.cad-busca { margin-bottom: var(--e2); }
+.cad-vazio { max-width: 420px; margin: var(--e6) auto 0; text-align: center; }
+.cad-vazio p { margin-top: var(--e2); }
+
+.cad-grade { margin-top: var(--e3); }
+.cad-marcas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-top: 7px; }
+.cad-marcas i { display: grid; place-items: center; height: 21px; border-radius: 6px; box-shadow: inset 0 0 0 1.5px var(--superficie2); color: var(--texto-suave); font-size: 0.75rem; font-style: normal; font-weight: 700; line-height: 1; }
+.cad-marcas i[data-cheio] { background: var(--destaque); color: var(--sobre-destaque); box-shadow: none; }
+.cad-legenda { margin-top: var(--e4); }
+
+.cad-grupo { margin-top: var(--e4); }
+.cad-lista { display: grid; gap: var(--e2); margin-top: var(--e2); }
+.cad-item { display: flex; align-items: flex-start; gap: var(--e3); padding: 12px 6px 12px 14px; border-radius: var(--raio); background: var(--superficie); }
+.cad-item-texto { flex: 1; min-width: 0; }
+.cad-item h3 { font-size: 1.1rem; }
+.cad-escrito { margin-top: 4px; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+.cad-item-acoes { display: flex; flex-direction: column; margin-block: -4px; }
+.cad-item-acoes .botao-icone { width: 44px; height: 44px; color: var(--texto-suave); }
+.cad-par { flex: none; display: flex; gap: 4px; }
+.cad-par .carta { width: 44px; }
+.cad-minhas { display: grid; justify-items: start; gap: var(--e2); }
+.cad-minhas > article { width: 100%; }
+
+.cad-metodo { border-radius: var(--raio); background: var(--superficie); }
+.cad-metodo summary { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); min-height: 64px; padding: 10px 16px; cursor: pointer; list-style: none; }
+.cad-metodo summary::-webkit-details-marker { display: none; }
+.cad-metodo summary > span > * { display: block; line-height: 1.3; }
+.cad-metodo summary strong { font-family: var(--fonte-titulo); font-weight: 400; font-size: 1.2rem; overflow-wrap: anywhere; }
+.cad-metodo summary svg { rotate: 90deg; transition: rotate 300ms var(--sai); }
+.cad-metodo[open] summary svg { rotate: -90deg; }
+.cad-metodo-corpo { display: grid; gap: var(--e4); padding: 0 16px 16px; }
+.cad-metodo-corpo ol { display: grid; gap: 6px; }
+.cad-metodo-corpo li { display: flex; gap: 10px; overflow-wrap: anywhere; }
+.cad-metodo-corpo li > span { min-width: 1.4em; font-weight: 700; color: var(--destaque); }
+
+/* Formulários ----------------------------------------------------------- */
+.cad-painel {
+  position: fixed; inset: var(--topo, 0) 0 auto; width: 100%; height: var(--altura, 100dvh); max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--fundo); color: var(--texto); overflow: hidden;
+}
+.cad-painel[open] { display: flex; flex-direction: column; animation: cad-painel-sobe 420ms var(--sai); }
+.cad-painel::backdrop { background: rgb(var(--sombra-rgb) / 0.66); }
+@keyframes cad-painel-sobe { from { opacity: 0; translate: 0 50px; } }
+.cad-painel-topo { flex: none; display: flex; align-items: center; gap: var(--e1); padding: calc(8px + env(safe-area-inset-top)) 14px 8px 6px; }
+.cad-painel-topo h2 { flex: 1; min-width: 0; font-size: 1.25rem; }
+.cad-painel-topo h2:focus-visible { outline: none; }
+.cad-painel-salvar { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px 0 14px; border: 0; border-radius: 24px; background: var(--destaque); color: var(--sobre-destaque); font-weight: 750; }
+.cad-painel-salvar:disabled { background: var(--superficie); color: var(--texto-suave); }
+.cad-painel-salvar:focus-visible { border-radius: 24px; }
+.cad-painel-corpo { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--e4); padding: var(--e2) var(--e4) calc(var(--e6) + env(safe-area-inset-bottom)); overflow-y: auto; overscroll-behavior: contain; }
+.cad-painel-corpo > * { flex: none; }
+.cad-painel-rascunho { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); max-width: none; padding: 4px 6px 4px 14px; border-radius: var(--raio); background: var(--superficie2); font-size: 0.9375rem; }
+.cad-painel-rascunho button { min-height: 44px; padding: 0 10px; border: 0; background: none; color: var(--destaque); font-weight: 700; }
+.cad-campo { display: grid; gap: var(--e2); grid-template-columns: minmax(0, 1fr); }
+.cad-campo > .botao { justify-self: start; }
+.cad-rotulo { font-weight: 650; }
+.cad-rotulo small { margin-left: 8px; font-size: 0.875rem; font-weight: 450; color: var(--texto-suave); }
+textarea.cad-curto { min-height: 4.6rem; }
+.cad-data { width: auto; min-width: 190px; justify-self: start; -webkit-appearance: none; appearance: none; }
+.cad-dupla-cartas { display: grid; grid-template-columns: minmax(0, 112px) 48px minmax(0, 112px); justify-content: center; align-items: center; gap: var(--e2); }
+.cad-vaga { display: grid; place-content: center; justify-items: center; gap: 4px; width: 100%; aspect-ratio: 100 / 159; padding: 4px; border: 0; border-radius: 10px; background: var(--superficie); color: var(--destaque); font-size: 0.875rem; font-weight: 600; line-height: 1.2; }
+.cad-mao { display: grid; grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); gap: var(--e3) var(--e2); }
+.cad-mao > li { display: grid; align-content: start; gap: 5px; text-align: center; font-size: max(13px, 0.8125rem); line-height: 1.2; overflow-wrap: anywhere; }
+.cad-posicoes { display: grid; gap: var(--e2); }
+.cad-posicoes li { display: flex; align-items: center; gap: var(--e2); }
+.cad-posicoes li > span { width: 1.5em; text-align: center; font-weight: 700; color: var(--destaque); }
+.cad-posicoes .campo { flex: 1; min-width: 0; }
+
+@media (min-width: 700px) {
+  .cad-painel { inset: 0; margin: auto; width: min(620px, 100% - 64px); height: min(760px, 88dvh); border-radius: var(--raio-grande); }
+  .cad-painel-topo { padding: 16px 20px 8px 12px; } .cad-painel-corpo { padding-inline: 24px; }
+  .cad-capa { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--e4); max-width: 980px; }
+  .cad-parte { padding: 22px; } .cad-parte-cartas { grid-template-columns: 220px minmax(0, 1fr); }
+  .cad-leque { height: 190px; } .cad-leque .carta { width: 108px; margin-left: -54px; }
+  .cad-leque :nth-child(1).carta { transform: translate(-48px, 9px) rotate(-12deg); } .cad-leque :nth-child(3).carta { transform: translate(48px, 9px) rotate(12deg); }
+  .cad-item-acoes { flex-direction: row; } .cad-par .carta { width: 58px; }
+  .cad-mao { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); }
+}
+@media (min-width: 1000px) { .cad-grupo > .cad-lista { grid-template-columns: 1fr 1fr; } .cad-grupo > .cad-lista > li { display: grid; } }
+@media (prefers-reduced-motion: reduce) { .cad-painel[open] { animation: none; } }
+@media (max-width: 699px) and (max-height: 700px) {
+  .cad-capa { gap: var(--e2); margin-top: var(--e2); }
+  .cad-parte { padding: 10px 14px; } .cad-parte > svg { width: 25px; height: 25px; margin-bottom: 1px; }
+  .cad-parte-cartas { grid-template-columns: 96px minmax(0, 1fr); } .cad-leque { height: 92px; } .cad-leque .carta { width: 52px; margin-left: -26px; }
+}

@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
+import { mudarAba } from '../estudo/aba'
 import { focarTitulo } from './comum'
 
 const cartaDa = (tela: string) => /^carta-(\d+)$/.exec(tela)?.[1]
@@ -18,11 +19,16 @@ export function useChegada(rota: string) {
     if (antes === tela) return
     anterior.current = tela
     const aberta = cartaDa(tela)
+    if (!aberta) mudarAba('nota')
     if (aberta && !cartaDa(antes)) origens.current.set(antes, aberta)
     const origem = cartaDa(antes) && origens.current.get(tela)
     origens.current.delete(tela)
     const botao = origem && document.querySelector<HTMLElement>(`#conteudo button[data-carta="${origem}"]`)
-    if (botao) botao.focus({ preventScroll: true })
+    if (botao) {
+      botao.focus({ preventScroll: true })
+      // no caderno, a lista das 36 volta ao ponto em que ela estava
+      if (tela.startsWith('caderno')) botao.scrollIntoView({ block: 'center' })
+    }
     else focarTitulo()
   }, [tela])
 }

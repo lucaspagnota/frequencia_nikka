@@ -1,6 +1,6 @@
 # Frequência Nikka
 
-App de estudo do Baralho Cigano (Petit Lenormand, 36 cartas): carta do dia, dicionário visual, combinações, tiragens com embaralhar e cortar, treino e diário. Feito para o celular, funciona no computador e sem internet. Tudo fica salvo no próprio aparelho.
+App de estudo do Baralho Cigano (Petit Lenormand, 36 cartas): caderno de estudo (significados, combinações, métodos e tiragens que ela anota), dicionário visual, combinações, tiragens com embaralhar e cortar, treino com as anotações dela e diário. Feito para o celular, funciona no computador e sem internet. Tudo fica salvo no próprio aparelho.
 
 ## Rodar
 ```

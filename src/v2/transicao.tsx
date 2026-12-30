@@ -95,7 +95,7 @@ export function CortinaVisual({ ref }: { ref: Ref<Cortina> }) {
 
 /* Rotas -------------------------------------------------------------------- */
 
-const NOMES: Record<string, string> = { hoje: 'Hoje', cartas: 'Cartas', treino: 'Treino', combinar: 'Combinar', tirar: 'Tirar', diario: 'Diário', registro: 'Diário', ajustes: 'Ajustes' }
+const NOMES: Record<string, string> = { hoje: 'Hoje', cartas: 'Cartas', treino: 'Treino', combinar: 'Combinar', tirar: 'Tirar', diario: 'Diário', registro: 'Diário', ajustes: 'Ajustes', caderno: 'Caderno' }
 const telaDe = (rota: string) => (rota.startsWith('combinar') ? 'combinar' : rota)
 export const nomeDaRota = (rota: string) => {
   const [area, n] = rota.split('-')

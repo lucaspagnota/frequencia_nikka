@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { pintarBarras } from '../lib/aparelho'
 import { carta, CARTAS, ehCartaValida, TOTAL_CARTAS } from '../lib/cartas'
+import { temAnotacao } from '../lib/anotacoes'
 import { useEstado } from '../lib/estado'
 import { ir, useRota } from '../lib/rota'
 import { Ajustes } from '../screens/Ajustes'
 import { useChegada } from '../screens/chegada'
+import { Caderno } from '../screens/Caderno'
 import { Combinar } from '../screens/Combinar'
 import { Diario } from '../screens/Diario'
 import { Registro } from '../screens/Registro'
@@ -24,7 +26,7 @@ import './v3.css'
 
 /** Onde ela estava, para o voltar devolver ao mesmo ponto. */
 const lembra = { carta: 1, mapa: false }
-const AREAS = ['carta', 'treino', 'ajustes', 'combinar', 'tirar', 'diario', 'registro', 'hoje']
+const AREAS = ['carta', 'treino', 'ajustes', 'combinar', 'tirar', 'diario', 'registro', 'hoje', 'caderno']
 
 export function App3() {
   const rota = useRota()
@@ -37,7 +39,7 @@ export function App3() {
   const id = aberta ? n : frente
   const modo: Modo = aberta ? 'aberta' : area !== 'cartas' ? 'fora' : mapa ? 'mapa' : 'orbita'
   const paleta = useEstado((e) => e.ajustes.paleta)
-  const anotadas = useEstado((e) => CARTAS.filter((c) => e.progresso[c.id]?.nota.trim()).length)
+  const anotadas = useEstado((e) => CARTAS.filter((c) => temAnotacao(e.progresso[c.id])).length)
   const estrelas = useRef<HTMLCanvasElement>(null)
   const lua = useRef<HTMLCanvasElement>(null)
   useChegada(rota)
@@ -106,7 +108,7 @@ export function App3() {
         <TrocaVersao />
         <a className="botao-icone v3-ajustes" href="#ajustes" aria-label="Ajustes" aria-current={area === 'ajustes' ? 'page' : undefined}><Icone nome="ajustes" /></a>
       </header>
-      <main id="conteudo" className="v3-conteudo" data-area={area} key={area === 'registro' ? rota : area}>
+      <main id="conteudo" className="v3-conteudo" data-area={area} key={area === 'registro' || area === 'caderno' ? rota : area}>
         {area === 'cartas' ? <Cartas3 id={frente} mapa={mapa} anotadas={anotadas} aoMapa={setMapa} aoAbrir={abrir} />
           : area === 'carta' ? <Ficha3 id={n} />
           : area === 'hoje' ? <><Hoje3 /></>
@@ -114,6 +116,7 @@ export function App3() {
           : area === 'tirar' ? <Tirar />
           : area === 'diario' ? <Diario />
           : area === 'registro' ? <Registro id={resto.join('-')} />
+          : area === 'caderno' ? <Caderno parte={resto[0]} />
           : area === 'treino' ? <Treino />
           : <><Ajustes /><div className="pagina"><Instalar /></div></>}
       </main>
@@ -177,10 +180,10 @@ function Cartas3({ id, mapa, anotadas, aoMapa, aoAbrir }: { id: number; mapa: bo
 
 const ITENS: { rota: string; nome: string; icone: NomeIcone; dentro: string[] }[] = [
   { rota: 'cartas', nome: 'Cartas', icone: 'cartas', dentro: ['carta', 'treino'] },
+  { rota: 'caderno', nome: 'Caderno', icone: 'caderno', dentro: [] },
   { rota: 'combinar', nome: 'Combinar', icone: 'combinar', dentro: [] },
   { rota: 'tirar', nome: 'Tirar', icone: 'tirar', dentro: [] },
-  { rota: 'diario', nome: 'Diário', icone: 'diario', dentro: ['registro'] },
-  { rota: 'hoje', nome: 'Hoje', icone: 'hoje', dentro: [] },
+  { rota: 'diario', nome: 'Diário', icone: 'diario', dentro: ['registro', 'hoje'] },
 ]
 
 /** Barra em arco: uma lua pequena corre pela curva até a área aberta. */

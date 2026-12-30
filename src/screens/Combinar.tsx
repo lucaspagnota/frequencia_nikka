@@ -7,6 +7,7 @@ import { Botao } from '../ui/Botao'
 import { CartaVisual } from '../ui/Carta'
 import { Icone } from '../ui/Icone'
 import { Origem, ParRecolhido, Temas } from '../ui/Leitura'
+import { MinhasDuplas } from '../caderno/MinhasDuplas'
 import { useNoTopo } from './comum'
 import './Combinar.css'
 
@@ -286,6 +287,7 @@ function Dupla({ a, b, aoInverter }: { a: number; b: number; aoInverter: () => v
         <p className="comb-nomes texto-suave">{carta(a).nomeCurto} e {carta(b).nomeCurto} <Origem origem={par.origem} /></p>
         <h2 className="comb-titulo">{par.titulo}</h2>
       </div>
+      <MinhasDuplas a={a} b={b} />
       <p className="texto-grande">{par.sintese}</p>
       <Temas leitura={par} />
       {!par.sintese.includes('Na ordem inversa') && (

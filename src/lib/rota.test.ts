@@ -41,7 +41,7 @@ describe('rota', () => {
     expect(n.local.hash).toBe('')
   })
 
-  it.each([['#carta-12', '#cartas'], ['#combinar-12-24', '#combinar'], ['#registro-ab-1', '#diario'], ['#treino', '#cartas']])(
+  it.each([['#carta-12', '#cartas'], ['#combinar-12-24', '#combinar'], ['#registro-ab-1', '#diario'], ['#treino', '#cartas'], ['#caderno-duplas', '#caderno']])(
     'entrada direta em %s volta para %s, inclusive pelo botão do Android', async (entrada, mae) => {
       const n = navegador(entrada)
       await abrir()

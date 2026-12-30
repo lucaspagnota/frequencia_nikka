@@ -1,21 +1,27 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import type { CampoCarta } from '../types'
+import { campoDaCarta, CAMPOS, cheio } from '../lib/anotacoes'
 import { carta } from '../lib/cartas'
 import { acoes, progressoDe, useEstado, useGravacaoFalhou } from '../lib/estado'
 import { avisar } from '../ui/Aviso'
 import { CartaVisual } from '../ui/Carta'
 import { useVoltarFecha } from '../ui/Folha'
 import { Icone } from '../ui/Icone'
+import { mudarAba, useAba } from './aba'
 import { TextoQueAcende } from './TextoQueAcende'
+import { useSegueTeclado } from './useSegueTeclado'
 import './estudo.css'
 
-/** O que ela aprendeu no curso sobre esta carta. Vazia, é um convite; escrita, é o texto da página. */
+/** O que ela aprendeu sobre esta carta: significado geral, amor, trabalho e financeiro. Vazio, é um convite; escrito, é o texto da página. */
 export function Anotacao({ id, classeTexto, rolador, children }: { id: number; classeTexto?: string; rolador?: string; /** ao lado do "Editar" */ children?: ReactNode }) {
-  const nota = useEstado((e) => progressoDe(e, id).nota)
+  const campo = useAba()
+  const nota = useEstado((e) => progressoDe(e, id)[campo] ?? '')
   const [aberta, setAberta] = useState(false)
   const tem = nota.trim() !== ''
   return (
     <section className="nota" data-vazia={!tem || undefined}>
       <h2 className="so-leitor">Minha anotação</h2>
+      <Abas id={id} campo={campo} />
       {tem ? (
         <>
           <TextoQueAcende texto={nota.trim()} className={classeTexto} rolador={rolador} />
@@ -26,20 +32,32 @@ export function Anotacao({ id, classeTexto, rolador, children }: { id: number; c
         </>
       ) : (
         <button type="button" className="nota-convite" onClick={() => setAberta(true)}>
-          <span>Escreva o que você aprendeu</span>
+          <span>{campoDaCarta(campo).convite}</span>
           <span className="nota-convite-lapis"><Icone nome="lapis" tamanho={22} /></span>
         </button>
       )}
-      <Escrever id={id} aberta={aberta} aoFechar={() => setAberta(false)} />
+      <Escrever key={campo} id={id} campo={campo} aberta={aberta} aoFechar={() => setAberta(false)} />
     </section>
   )
 }
 
+/** Os espaços da carta, todos à vista; o traço embaixo mostra quais ela já preencheu. */
+function Abas({ id, campo }: { id: number; campo: CampoCarta }) {
+  const feitos = useEstado((e) => CAMPOS.map((c) => cheio(e.progresso[id], c.id)))
+  return (
+    <div className="nota-abas" role="group" aria-label="Minhas anotações">
+      {CAMPOS.map((c, i) => (
+        <button key={c.id} type="button" aria-pressed={c.id === campo} data-cheio={feitos[i] || undefined} aria-label={`${c.nome}${feitos[i] ? ', anotado' : ', vazio'}`} onClick={() => mudarAba(c.id)}>{c.nome}</button>
+      ))}
+    </div>
+  )
+}
+
 /** Tela de escrever, como uma mensagem: o teclado sobe e o "Pronto" fica logo acima dele. Fechar de qualquer jeito guarda o texto. */
-function Escrever({ id, aberta, aoFechar }: { id: number; aberta: boolean; aoFechar: () => void }) {
+function Escrever({ id, campo: qual, aberta, aoFechar }: { id: number; campo: CampoCarta; aberta: boolean; aoFechar: () => void }) {
   const ref = useRef<HTMLDialogElement>(null)
   const campo = useRef<HTMLTextAreaElement>(null)
-  const nota = useEstado((e) => progressoDe(e, id).nota)
+  const nota = useEstado((e) => progressoDe(e, id)[qual] ?? '')
   const falhou = useGravacaoFalhou()
   const [texto, setTexto] = useState(nota)
   const rascunho = useRef(nota)
@@ -48,7 +66,7 @@ function Escrever({ id, aberta, aoFechar }: { id: number; aberta: boolean; aoFec
   const c = carta(id)
   useVoltarFecha(aberta, aoFechar)
 
-  const guardar = () => { if (rascunho.current !== progressoAgora.current) acoes.anotar(id, rascunho.current) }
+  const guardar = () => { if (rascunho.current !== progressoAgora.current) acoes.anotar(id, rascunho.current, qual) }
   const progressoAgora = useRef(nota)
   useEffect(() => { progressoAgora.current = nota }, [nota])
   const guardarAgora = useRef(guardar)
@@ -69,7 +87,7 @@ function Escrever({ id, aberta, aoFechar }: { id: number; aberta: boolean; aoFec
       rascunho.current = rascunho.current.trimEnd()
       guardar()
       const velha = antes.current
-      if (velha.trim() && !rascunho.current.trim()) avisar('Anotação apagada.', { desfazer: () => acoes.anotar(id, velha) })
+      if (velha.trim() && !rascunho.current.trim()) avisar('Anotação apagada.', { desfazer: () => acoes.anotar(id, velha, qual) })
     }
   }, [aberta]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -82,28 +100,16 @@ function Escrever({ id, aberta, aoFechar }: { id: number; aberta: boolean; aoFec
     return () => { sair(); document.removeEventListener('visibilitychange', esconder); removeEventListener('pagehide', sair) }
   }, [])
 
-  // o teclado não muda a altura da página no iPhone: a tela de escrever segue a parte visível
-  useEffect(() => {
-    const v = visualViewport
-    if (!aberta || !v) return
-    const medir = () => {
-      ref.current?.style.setProperty('--altura', `${v.height}px`)
-      ref.current?.style.setProperty('--topo', `${v.offsetTop}px`)
-    }
-    medir()
-    v.addEventListener('resize', medir)
-    v.addEventListener('scroll', medir)
-    return () => { v.removeEventListener('resize', medir); v.removeEventListener('scroll', medir) }
-  }, [aberta])
+  useSegueTeclado(ref, aberta)
 
   return (
-    <dialog ref={ref} className="escrever" aria-label={`Minha anotação: ${c.nome}`} onCancel={(e) => { e.preventDefault(); aoFechar() }} onClose={() => { if (aberta) aoFechar() }}>
+    <dialog ref={ref} className="escrever" aria-label={`${c.nome}: ${campoDaCarta(qual).nome}`} onCancel={(e) => { e.preventDefault(); aoFechar() }} onClose={() => { if (aberta) aoFechar() }}>
       <header className="escrever-topo">
         <span className="escrever-carta"><CartaVisual id={id} /></span>
-        <span className="escrever-nome">{c.nome}</span>
+        <span className="escrever-nome">{c.nome}<small>{qual === 'nota' ? 'Significado geral' : campoDaCarta(qual).nome}</small></span>
         <button type="button" className="escrever-pronto" onClick={aoFechar}><Icone nome="certo" tamanho={21} />Pronto</button>
       </header>
-      <textarea ref={campo} className="escrever-campo" value={texto} aria-label={`O que você aprendeu sobre ${c.nome}`} placeholder="Com as suas palavras, o que esta carta quer dizer?"
+      <textarea ref={campo} className="escrever-campo" value={texto} aria-label={`O que você aprendeu sobre ${c.nome}`} placeholder={campoDaCarta(qual).ajuda}
         autoCapitalize="sentences" spellCheck onChange={(e) => { setTexto(e.target.value); rascunho.current = e.target.value }} />
       {falhou && <p className="escrever-falha">O aparelho não deixou gravar. Copie o texto antes de sair.</p>}
     </dialog>

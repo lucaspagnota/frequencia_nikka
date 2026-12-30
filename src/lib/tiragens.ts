@@ -1,4 +1,4 @@
-import type { PosicaoTiragem, Tiragem, TiragemId } from '../types'
+import type { PosicaoTiragem, RegistroTiragem, Tiragem, TiragemId } from '../types'
 
 const p = (nome: string, dica: string): PosicaoTiragem => ({ nome, dica })
 
@@ -6,10 +6,12 @@ const fila = (inicio: number, n: number) => Array.from({ length: n }, (_, i) => 
 
 const LIVRE_PADRAO = 3
 export const LIVRE_MAXIMO = 12
+/** Numa tiragem feita com o baralho dela, na vida real, cabem todas as cartas. */
+export const REAL_MAXIMO = 36
 
-function livre(n: number): Tiragem {
-  if (!Number.isInteger(n) || n < 1 || n > LIVRE_MAXIMO) throw new RangeError('A tiragem livre vai de 1 a 12 cartas')
-  const colunas = n === 4 ? 2 : n <= 9 ? 3 : 4
+function livre(n: number, maximo = LIVRE_MAXIMO): Tiragem {
+  if (!Number.isInteger(n) || n < 1 || n > maximo) throw new RangeError(`A tiragem livre vai de 1 a ${maximo} cartas`)
+  const colunas = n === 4 ? 2 : n <= 9 ? 3 : n <= 12 ? 4 : 6
   const desenho: number[][] = []
   for (let i = 0; i < n; i += colunas) desenho.push(fila(i, Math.min(colunas, n - i)))
   return {
@@ -132,6 +134,15 @@ export function tiragem(id: TiragemId, n?: number): Tiragem {
   const t = TIRAGENS.find(x => x.id === id)
   if (!t) throw new RangeError(`Tiragem inexistente: ${id}`)
   return t
+}
+
+/** A tiragem de um registro, com os nomes do método dela quando houver. */
+export function tiragemDe(r: Pick<RegistroTiragem, 'tiragem' | 'cartas' | 'metodo'>): Tiragem {
+  if (r.tiragem !== 'livre') return tiragem(r.tiragem)
+  const t = livre(r.cartas.length, REAL_MAXIMO)
+  if (!r.metodo) return t
+  const nomes = r.metodo.posicoes
+  return { ...t, nome: r.metodo.nome, posicoes: t.posicoes.map((x, i) => (nomes[i] ? { nome: nomes[i], dica: '' } : x)) }
 }
 
 /** Vazio quando o desenho não tem centro (duas cartas, cruz, pirâmide). */

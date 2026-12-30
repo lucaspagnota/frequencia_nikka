@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import type { Tema } from '../types'
 import { carta, ehCartaValida, TOTAL_CARTAS } from '../lib/cartas'
+import { temAnotacao } from '../lib/anotacoes'
 import { acoes, progressoDe, useEstado } from '../lib/estado'
 import { ir, voltar } from '../lib/rota'
 import { Anotacao, Estudada } from '../estudo/Anotacao'
@@ -44,7 +45,7 @@ function Inexistente() {
 function Pagina({ id }: { id: number }) {
   const c = carta(id)
   const favorita = useEstado((e) => progressoDe(e, id).favorita)
-  const temNota = useEstado((e) => progressoDe(e, id).nota.trim() !== '')
+  const temNota = useEstado((e) => temAnotacao(e.progresso[id]))
   const folha = useRef<HTMLDivElement>(null)
   const folhear = useFolhear(folha, id, (n) => ir(`carta-${n}`, { substituir: true }))
   const pronto = useVerPronto()

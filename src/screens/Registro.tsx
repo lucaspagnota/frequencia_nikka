@@ -1,9 +1,10 @@
-import { useCallback, type CSSProperties, type ReactNode } from 'react'
+import { useCallback, useState, type CSSProperties, type ReactNode } from 'react'
 import type { Registro as Dados, RegistroDia, RegistroTiragem } from '../types'
 import { carta } from '../lib/cartas'
 import { acoes, useEstado } from '../lib/estado'
 import { ir, voltar } from '../lib/rota'
-import { tiragem } from '../lib/tiragens'
+import { tiragemDe } from '../lib/tiragens'
+import { FormTiragem } from '../caderno/FormTiragem'
 import { avisar } from '../ui/Aviso'
 import { Botao } from '../ui/Botao'
 import { CartaVisual } from '../ui/Carta'
@@ -84,15 +85,21 @@ function Dia({ r }: { r: RegistroDia }) {
 }
 
 function Tiragem({ r }: { r: RegistroTiragem }) {
-  const t = tiragem(r.tiragem, r.cartas.length)
+  const t = tiragemDe(r)
+  const [editando, setEditando] = useState(false)
+  const [pronta, setPronta] = useState(false)
+  const notas = r.externa
+    ? <CampoSalvo valor={r.notas} rotulo="Minha interpretação" placeholder="O que as cartas disseram?" aoSalvar={(x) => acoes.atualizarTiragem(r.id, { notas: x })} />
+    : <CampoSalvo valor={r.notas} rotulo="Suas notas" placeholder="O que você percebeu nesta tiragem?" aoSalvar={(x) => acoes.atualizarTiragem(r.id, { notas: x })} />
   return (
     <div className="pagina">
       <Topo r={r}>{r.pergunta && <p className="registro-questao">{r.pergunta}</p>}</Topo>
       <div className="duo registro-duo" data-largo={t.id === 'tableau' || undefined}>
         <Mesa tiragem={t} cartas={r.cartas} />
         <div className="registro-conteudo">
+          {r.externa && notas}
           <section className="registro-retorno">
-            <h2 className="titulo-2">O que aconteceu depois?</h2>
+            <h2 className="titulo-2">{r.externa ? 'Aconteceu?' : 'O que aconteceu depois?'}</h2>
             <div className="registro-opcoes" role="group" aria-label="Retorno da tiragem">
               {RETORNOS.map((x) => (
                 <button key={x.valor} type="button" data-retorno={x.valor} aria-pressed={r.retorno === x.valor}
@@ -107,9 +114,15 @@ function Tiragem({ r }: { r: RegistroTiragem }) {
               </div>
             )}
           </section>
-          <CampoSalvo valor={r.notas} rotulo="Suas notas" placeholder="O que você percebeu nesta tiragem?" aoSalvar={(notas) => acoes.atualizarTiragem(r.id, { notas })} />
-          <Leitura tiragem={t} cartas={r.cartas} />
-          <Apagar r={r} />
+          {!r.externa && notas}
+          {/* na tiragem dela, a leitura do app só aparece para quem pedir */}
+          {r.externa && <button type="button" className="ver-pronto registro-pronta" aria-expanded={pronta} onClick={() => setPronta(!pronta)}>{pronta ? 'Esconder leitura pronta' : 'Ver leitura pronta'}<Icone nome="avancar" tamanho={18} /></button>}
+          {(!r.externa || pronta) && <Leitura tiragem={t} cartas={r.cartas} />}
+          <div className="fila">
+            {r.externa && <Botao variante="suave" icone="lapis" onClick={() => setEditando(true)}>Editar tiragem</Botao>}
+            <Apagar r={r} />
+          </div>
+          {editando && <FormTiragem registro={r} aoFechar={() => setEditando(false)} />}
         </div>
       </div>
     </div>

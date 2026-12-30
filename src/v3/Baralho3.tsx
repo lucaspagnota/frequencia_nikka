@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { arte, carta, CARTAS, TOTAL_CARTAS } from '../lib/cartas'
+import { temAnotacao } from '../lib/anotacoes'
 import { useEstado } from '../lib/estado'
 import { CartaVisual } from '../ui/Carta'
 import { calmo, limitar } from '../v2/movimento'
@@ -80,7 +81,7 @@ export function Baralho3({ modo, id, aoMudar, aoAbrir }: {
         const vx = Math.min(cw, w + 26)
         return {
           x: W / 2 + ((i % cols) - (cols - 1) / 2) * vx, y: alto + (Math.floor(i / cols) + 0.5) * ch, w, ry: 0, rz: 0, z: 60 + i, a: 1,
-          noite: p.current.progresso[i + 1]?.nota.trim() ? 0 : 0.42,
+          noite: temAnotacao(p.current.progresso[i + 1]) ? 0 : 0.42,
         }
       }
       case 'aberta': {
@@ -323,7 +324,7 @@ export function Baralho3({ modo, id, aoMudar, aoAbrir }: {
           return (
             <div key={c.id} className="b3-carta" data-g={g || undefined} inert={modo === 'orbita' && Math.abs(volta(c.id - perto)) > 2}>
               <CartaVisual id={c.id} tamanho={g ? 'g' : 'p'} onClick={() => tocar(c.id)}
-                rotulo={progresso[c.id]?.nota.trim() ? `${c.id}, ${c.nome}, anotada` : undefined} />
+                rotulo={temAnotacao(progresso[c.id]) ? `${c.id}, ${c.nome}, anotada` : undefined} />
               <i className="b3-noite" aria-hidden="true" />
             </div>
           )

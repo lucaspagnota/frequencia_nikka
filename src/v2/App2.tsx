@@ -4,6 +4,7 @@ import { useEstado } from '../lib/estado'
 import { useRota } from '../lib/rota'
 import { Ajustes } from '../screens/Ajustes'
 import { useChegada } from '../screens/chegada'
+import { Caderno } from '../screens/Caderno'
 import { Combinar } from '../screens/Combinar'
 import { Diario } from '../screens/Diario'
 import { Registro } from '../screens/Registro'
@@ -30,6 +31,7 @@ function Tela2({ rota }: { rota: string }) {
     case 'tirar': return <Tirar />
     case 'diario': return <Diario />
     case 'registro': return <Registro id={resto.join('-')} />
+    case 'caderno': return <Caderno parte={resto[0]} />
     case 'hoje': return <Hoje2 />
     default: return <Cartas2 />
   }
@@ -93,7 +95,7 @@ export function App2() {
 }
 
 const ITENS = [
-  { rota: 'cartas', nome: 'Cartas' }, { rota: 'combinar', nome: 'Combinar' }, { rota: 'tirar', nome: 'Tirar' },
+  { rota: 'cartas', nome: 'Cartas' }, { rota: 'caderno', nome: 'Caderno' }, { rota: 'combinar', nome: 'Combinar' }, { rota: 'tirar', nome: 'Tirar' },
   { rota: 'treino', nome: 'Treinar' }, { rota: 'diario', nome: 'Diário' }, { rota: 'hoje', nome: 'Hoje' },
 ]
 
@@ -118,7 +120,7 @@ function Menu({ aberto, aoFechar, vista }: { aberto: boolean; aoFechar: () => vo
       <SolGravado className="menu-sol" />
       <Gravura nome="lirio" className="menu-lirio" />
       <nav className="menu-grandes">{ITENS.map((x, i) => link(x.rota, x.nome, i))}</nav>
-      <nav className="menu-pequenos" aria-label="Mais">{link('ajustes', 'Ajustes e cores', 6)}</nav>
+      <nav className="menu-pequenos" aria-label="Mais">{link('ajustes', 'Ajustes e cores', 7)}</nav>
       <button type="button" className="v2-doca menu-fechar" onClick={aoFechar}>
         <span className="v2-doca-nome"><span>Fechar</span></span>
         <span className="v2-riscos" data-x aria-hidden="true"><i /><i /></span>

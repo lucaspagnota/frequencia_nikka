@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import type { Tema } from '../types'
 import { arte, carta, ehCartaValida, TOTAL_CARTAS } from '../lib/cartas'
+import { temAnotacao } from '../lib/anotacoes'
 import { acoes, progressoDe, useEstado } from '../lib/estado'
 import { ir, voltar } from '../lib/rota'
 import { Anotacao, Estudada } from '../estudo/Anotacao'
@@ -35,7 +36,7 @@ export function Ficha2({ id }: { id: number }) {
 function Pagina({ id }: { id: number }) {
   const c = carta(id)
   const favorita = useEstado((e) => progressoDe(e, id).favorita)
-  const temNota = useEstado((e) => progressoDe(e, id).nota.trim() !== '')
+  const temNota = useEstado((e) => temAnotacao(e.progresso[id]))
   const folha = useRef<HTMLElement>(null)
   const palco = useRef<HTMLDivElement>(null)
   const folhear = useFolhear(folha, id, (n) => irDireto(`carta-${n}`, { substituir: true }))

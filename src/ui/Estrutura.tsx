@@ -7,10 +7,10 @@ import './Estrutura.css'
 
 const AREAS: { rota: string; nome: string; icone: NomeIcone; dentro: string[] }[] = [
   { rota: 'cartas', nome: 'Cartas', icone: 'cartas', dentro: ['carta', 'treino'] },
+  { rota: 'caderno', nome: 'Caderno', icone: 'caderno', dentro: [] },
   { rota: 'combinar', nome: 'Combinar', icone: 'combinar', dentro: [] },
   { rota: 'tirar', nome: 'Tirar', icone: 'tirar', dentro: [] },
-  { rota: 'diario', nome: 'Diário', icone: 'diario', dentro: ['registro'] },
-  { rota: 'hoje', nome: 'Hoje', icone: 'hoje', dentro: [] },
+  { rota: 'diario', nome: 'Diário', icone: 'diario', dentro: ['registro', 'hoje'] },
 ]
 
 /** Casca do app: topo e barra inferior no celular, trilho lateral a partir de 900 px. `imersiva` esconde o topo e a barra no celular. */

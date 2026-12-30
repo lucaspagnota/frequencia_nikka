@@ -4,10 +4,10 @@
 
 /* Uma tela: carta, nome, palavras, a anotação dela e o botão do significado pronto */
 .ficha-livro {
-  --carta: clamp(130px, min(62vw, (100svh - 372px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 0.629), 340px);
+  --carta: clamp(130px, min(62vw, (100svh - 424px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 0.629), 340px);
   display: grid; grid-template-rows: 1fr auto; min-height: 100svh; padding: calc(56px + env(safe-area-inset-top)) var(--e4) calc(14px + env(safe-area-inset-bottom));
 }
-.ficha-livro[data-nota] { --carta: clamp(130px, min(50vw, (100svh - 460px) * 0.629), 300px); grid-template-rows: auto 1fr; }
+.ficha-livro[data-nota] { --carta: clamp(130px, min(50vw, (100svh - 526px) * 0.629), 300px); grid-template-rows: auto 1fr; }
 /* prancha: um arco, como a moldura das pinturas */
 .ficha-prancha { position: relative; display: grid; place-items: center; width: 100%; max-width: 460px; margin-inline: auto; padding: 0 0 var(--e4); }
 .ficha-prancha::before { content: ''; position: absolute; inset: 9% 0 0; border-radius: 50% 50% var(--raio-grande) var(--raio-grande) / 46% 46% var(--raio-grande) var(--raio-grande); background: var(--superficie); }

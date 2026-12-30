@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useSyncExternalStore } from 'react'
-import type { Ajustes, Estado, ProgressoCarta, Registro, RegistroDia, RegistroTiragem } from '../types'
+import type { Ajustes, CampoCarta, Dupla, Estado, Metodo, ProgressoCarta, Registro, RegistroDia, RegistroTiragem } from '../types'
 import { horaValida } from './lembrete'
 import { validarEstado } from './validarEstado'
 
@@ -13,6 +13,8 @@ const estadoInicial = (): Estado => ({
   ajustes: { paleta: 'vinho', texto: 'normal', horaLembrete: '09:00', visual: 1 },
   progresso: {},
   diario: [],
+  duplas: [],
+  metodos: [],
 })
 
 // Acessar localStorage pode lançar (modo restrito, cookies bloqueados), por isso tudo passa por aqui.
@@ -175,8 +177,38 @@ function atualizarRegistro<T extends Registro['tipo']>(tipo: T, id: string, part
   })
 }
 
+type Listas = { duplas: Dupla; metodos: Metodo }
+
+function salvarNaLista<K extends keyof Listas>(chave: K, item: Omit<Listas[K], 'id' | 'criadoEm'> & { id?: string }): string {
+  const id = item.id ?? novoId()
+  mudar(e => {
+    const xs = e[chave] as Listas[K][]
+    const existe = xs.some(x => x.id === id)
+    // apagado em outra aba enquanto ela escrevia: guarda como novo, para o texto não se perder
+    const novos = existe ? xs.map(x => (x.id === id ? { ...x, ...item } : x)) : [{ ...item, id, criadoEm: Date.now() } as unknown as Listas[K], ...xs]
+    return { ...e, [chave]: novos }
+  })
+  return id
+}
+
+function apagarDaLista(chave: keyof Listas, id: string): () => void {
+  let apagado: Dupla | Metodo | undefined
+  let posicao = 0
+  mudar(e => {
+    const xs = e[chave] as (Dupla | Metodo)[]
+    posicao = xs.findIndex(x => x.id === id)
+    apagado = xs[posicao]
+    return apagado ? { ...e, [chave]: xs.filter(x => x.id !== id) } : e
+  })
+  return () => {
+    const x = apagado
+    apagado = undefined
+    if (x) mudar(e => ((e[chave] as { id: string }[]).some(y => y.id === x.id) ? e : { ...e, [chave]: (e[chave] as (Dupla | Metodo)[]).toSpliced(posicao, 0, x) }))
+  }
+}
+
 type NovaTiragem = Pick<RegistroTiragem, 'tiragem' | 'cartas'> &
-  Partial<Pick<RegistroTiragem, 'pergunta' | 'externa' | 'notas' | 'retorno' | 'retornoTexto'>>
+  Partial<Pick<RegistroTiragem, 'pergunta' | 'externa' | 'notas' | 'retorno' | 'retornoTexto' | 'data' | 'metodo'>>
 
 export const acoes = {
   /** Uma hora incompleta (campo de hora sendo editado) é ignorada. */
@@ -195,9 +227,24 @@ export const acoes = {
     mudarProgresso([id], p => ({ ...p, favorita: valor ?? !p.favorita }))
   },
 
-  anotar(id: number, nota: string): void {
-    mudarProgresso([id], p => ({ ...p, nota }))
+  anotar(id: number, texto: string, campo: CampoCarta = 'nota'): void {
+    mudarProgresso([id], ({ ...p }) => {
+      if (texto || campo === 'nota') p[campo] = texto
+      else delete p[campo]
+      return p
+    })
   },
+
+  /** Com id, muda a que existe; sem, cria. */
+  salvarDupla(d: Omit<Dupla, 'id' | 'criadoEm'> & { id?: string }): string {
+    return salvarNaLista('duplas', d)
+  },
+  apagarDupla: (id: string): (() => void) => apagarDaLista('duplas', id),
+
+  salvarMetodo(m: Omit<Metodo, 'id' | 'criadoEm'> & { id?: string }): string {
+    return salvarNaLista('metodos', m)
+  },
+  apagarMetodo: (id: string): (() => void) => apagarDaLista('metodos', id),
 
   /** Aceita Pergunta.cartas direto. */
   responderQuiz(cartas: number | number[], acertou: boolean): void {
@@ -228,12 +275,13 @@ export const acoes = {
       tipo: 'tiragem', id: novoId(), tiragem: nova.tiragem, cartas: [...nova.cartas],
       pergunta: nova.pergunta ?? '', externa: nova.externa ?? false, notas: nova.notas ?? '',
       retorno: nova.retorno ?? null, retornoTexto: nova.retornoTexto ?? '', criadoEm: Date.now(),
+      ...(nova.data && { data: nova.data }), ...(nova.metodo && { metodo: nova.metodo }),
     }
     mudar(e => ({ ...e, diario: [salva, ...e.diario] }))
     return salva
   },
 
-  atualizarTiragem(id: string, parte: Partial<Pick<RegistroTiragem, 'pergunta' | 'notas' | 'retorno' | 'retornoTexto'>>): void {
+  atualizarTiragem(id: string, parte: Partial<Omit<RegistroTiragem, 'tipo' | 'id' | 'criadoEm' | 'externa'>>): void {
     atualizarRegistro('tiragem', id, parte)
   },
 

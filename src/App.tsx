@@ -9,6 +9,7 @@ import { Cartas } from './screens/Cartas'
 import { Ficha } from './screens/Ficha'
 import { Treino } from './screens/Treino'
 import { Ajustes } from './screens/Ajustes'
+import { Caderno } from './screens/Caderno'
 import { Combinar } from './screens/Combinar'
 import { Tirar } from './screens/Tirar'
 import { Diario } from './screens/Diario'
@@ -27,6 +28,7 @@ function Tela({ rota }: { rota: string }) {
     case 'tirar': return <Tirar />
     case 'diario': return <Diario />
     case 'registro': return <Registro id={resto.join('-')} />
+    case 'caderno': return <Caderno parte={resto[0]} />
     case 'hoje': return <Hoje />
     default: return <Cartas />
   }

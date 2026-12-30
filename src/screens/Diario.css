@@ -37,3 +37,5 @@
   .diario-item[data-tipo='tiragem'] .diario-cartas { flex: none; }
 }
 @media (min-width: 1100px) { .diario-dia > ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; } .diario-dia > ul > li { display: grid; } .diario-dia li:has([data-tipo='tiragem']) { grid-column: 1 / -1; } }
+.diario-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--e3); }
+.diario-topo .botao { margin-right: -12px; }
