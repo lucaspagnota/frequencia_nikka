@@ -35,7 +35,6 @@ let filtroGuardado: Filtro = 'tudo'
 export function Diario() {
   useNoTopo()
   const diario = useEstado((e) => e.diario)
-  const visual = useEstado((e) => e.ajustes.visual)
   const [filtro, setFiltro] = useState<Filtro>(filtroGuardado)
   const trocar = (f: Filtro) => { filtroGuardado = f; setFiltro(f) }
 
@@ -73,11 +72,7 @@ export function Diario() {
 
   return (
     <div className="pagina">
-      <div className="diario-topo">
-        <h1 className="titulo-1">Diário</h1>
-        {/* na versão 2 a carta de hoje tem lugar próprio no menu */}
-        {visual !== 2 && <Botao variante="texto" icone="hoje" onClick={() => ir('hoje')}>Carta de hoje</Botao>}
-      </div>
+      <h1 className="titulo-1">Diário</h1>
       <div className="fila-rolavel diario-filtro" role="group" aria-label="Mostrar">
         <Chip ativo={filtro === 'tudo'} onClick={() => trocar('tudo')}>Tudo</Chip>
         <Chip ativo={filtro === 'dia'} onClick={() => trocar('dia')}>Cartas do dia</Chip>

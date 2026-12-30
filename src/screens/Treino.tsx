@@ -194,8 +194,8 @@ function Quiz({ sessao, responder, sair, comecar }: Props) {
     caixa.focus({ preventScroll: true })
     // a explicação vem depois das alternativas: sobe até caber, sem tirar a certa da vista
     const t = setTimeout(() => {
-      // nas versões 2 e 3 o menu fica por cima do pé da tela
-      const menu = lerEstado().ajustes.visual === 1 || innerWidth >= 900 ? 0 : 84
+      // no celular o menu fica por cima do pé da tela
+      const menu = innerWidth >= 900 ? 0 : 84
       const certa = document.querySelector('[data-situacao="certa"]')?.getBoundingClientRect().top ?? 0
       const passo = Math.min(caixa.getBoundingClientRect().bottom + menu - innerHeight, certa - 12)
       if (passo > 1) scrollBy({ top: passo, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })

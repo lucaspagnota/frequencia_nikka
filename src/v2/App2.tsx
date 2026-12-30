@@ -11,7 +11,7 @@ import { Registro } from '../screens/Registro'
 import { Tirar } from '../screens/Tirar'
 import { Treino } from '../screens/Treino'
 import { useVoltarFecha } from '../ui/Folha'
-import { TrocaVersao } from '../ui/TrocaVersao'
+import { Icone } from '../ui/Icone'
 import { Cartas2 } from './Cartas2'
 import { Ficha2 } from './Ficha2'
 import { Hoje2 } from './Hoje2'
@@ -79,7 +79,7 @@ export function App2() {
       <Ceu />
       <header className="v2-topo">
         <a className="v2-marca" href="#cartas" aria-label="Frequência Nikka, início"><span>Frequência</span><strong>Nikka</strong></a>
-        <TrocaVersao />
+        <a className="botao-icone v2-ajustes" href="#ajustes" aria-label="Ajustes" aria-current={vista === 'ajustes' ? 'page' : undefined}><Icone nome="ajustes" tamanho={24} /></a>
       </header>
       <main id="conteudo" key={vista.startsWith('combinar') ? 'combinar' : vista} className="v2-conteudo" data-area={vista.split('-')[0]}><Tela2 rota={vista} /></main>
       <button type="button" className="v2-doca" aria-expanded={menu} aria-haspopup="dialog" onClick={() => setMenu(true)}>

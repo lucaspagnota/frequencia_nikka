@@ -10,7 +10,6 @@ import { CartaVisual } from '../ui/Carta'
 import { Folha } from '../ui/Folha'
 import { Icone } from '../ui/Icone'
 import { Instalar } from '../ui/Instalar'
-import { TrocaVersao } from '../ui/TrocaVersao'
 import { useNoTopo } from './comum'
 import './Ajustes.css'
 
@@ -35,11 +34,6 @@ export function Ajustes() {
     <div className="pagina ajustes">
       <h1 className="titulo-1">Ajustes</h1>
       <Instalar fixo />
-      <section>
-        <h2 className="titulo-2">Versão do app</h2>
-        <p className="texto-suave">Mesmas cartas e o mesmo diário, com layouts diferentes. Experimente as três.</p>
-        <TrocaVersao grande />
-      </section>
       <Cores />
       <Texto />
       <Lembrete />

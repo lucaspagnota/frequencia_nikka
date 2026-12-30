@@ -81,7 +81,7 @@ export interface RegistroTiragem {
 export type Registro = RegistroDia | RegistroTiragem
 
 export type PaletaId = 'mistica' | 'vinho' | 'meia-noite' | 'floresta' | 'lavanda' | 'rosa-cha' | 'roxo-dourado'
-export interface Ajustes { paleta: PaletaId; texto: 'normal' | 'grande' | 'maior'; horaLembrete: string; /** layout do app, enquanto a definitiva não é escolhida */ visual: 1 | 2 | 3 }
+export interface Ajustes { paleta: PaletaId; texto: 'normal' | 'grande' | 'maior'; horaLembrete: string }
 /** Os espaços que ela preenche em cada carta. `nota` é o significado geral. */
 export type CampoCarta = 'nota' | 'amor' | 'trabalho' | 'dinheiro'
 export interface ProgressoCarta extends Partial<Record<Exclude<CampoCarta, 'nota'>, string>> { estudada: boolean; favorita: boolean; nota: string; acertos: number; erros: number }

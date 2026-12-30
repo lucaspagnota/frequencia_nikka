@@ -13,7 +13,7 @@ npm run build   # gera dist/, que pode ir para qualquer hospedagem estática
 ## Mudar o conteúdo
 - **Textos das cartas:** `src/data/cards/01.json` a `36.json` (formato em `src/types.ts`; `npm test` confere).
 - **Cores:** `src/styles/tokens.css`, sete paletas (a `mistica` é a que abre). A pessoa escolhe em Ajustes.
-- **Versões:** a V1 fica em `src/screens`, a V2 em `src/v2` e a V3 em `src/v3`. A anotação dela, a troca de carta arrastando e o botão do significado pronto ficam em `src/estudo` e servem às três.
+- **Layout:** moldura, página da carta, roda e Hoje em `src/v2` (a versão escolhida em 30/12/2026; a V1 e a V3 estão no histórico, commit `b76ef28`); as outras telas em `src/screens`. A anotação dela, a troca de carta arrastando e o botão do significado pronto ficam em `src/estudo`.
 - **Artes:** `public/cards/NN.webp` (800×1160) e `NN-p.webp` (320×464). Sem arquivo, o app desenha uma carta provisória.
 - **Ícone do app:** desenho em `docs/icone/lua-pintada.jpg`; cópias em `public/lua-pintada-*.png` e `android/res`.
 

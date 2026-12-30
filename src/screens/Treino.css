@@ -131,8 +131,8 @@ button.treino-alternativa[data-situacao='errada'] { background: var(--desafiador
   .cartao-tras { transform: none; opacity: 0; transition: opacity 200ms; }
   .cartao[data-verso] .cartao-tras { opacity: 1; }
 }
-/* versões 2 e 3: o topo e o menu ficam por cima da tela, e tudo precisa caber entre eles */
-:root:is([data-visual='2'], [data-visual='3']) .cartao { width: min(78vw, (100dvh - 376px) * 0.629, 400px); }
+/* o topo e o menu ficam por cima da tela, e tudo precisa caber entre eles */
+:root:root .cartao { width: min(78vw, (100dvh - 376px) * 0.629, 400px); }
 @media (max-width: 899px) {
-  :root:is([data-visual='2'], [data-visual='3']) .treino-mesa .carta { width: clamp(84px, (100dvh - 620px) * 0.63, 200px); }
+  :root:root .treino-mesa .carta { width: clamp(84px, (100dvh - 620px) * 0.63, 200px); }
 }

@@ -10,7 +10,7 @@ export const PROGRESSO_VAZIO: Readonly<ProgressoCarta> = Object.freeze({ estudad
 
 const estadoInicial = (): Estado => ({
   versao: 1,
-  ajustes: { paleta: 'vinho', texto: 'normal', horaLembrete: '09:00', visual: 1 },
+  ajustes: { paleta: 'vinho', texto: 'normal', horaLembrete: '09:00' },
   progresso: {},
   diario: [],
   duplas: [],

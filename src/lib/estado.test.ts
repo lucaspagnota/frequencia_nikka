@@ -45,6 +45,19 @@ describe('estado', () => {
     expect(dados.get(m.CHAVE_CORROMPIDO)).toBe(bruto)
   })
 
+  it.each([1, 2, 3])('quem usava a versão %i antiga do layout continua com tudo que escreveu', async visual => {
+    const m = await abrir()
+    m.acoes.anotar(3, 'nota')
+    m.acoes.anotar(3, 'visita', 'amor')
+    m.acoes.salvarDia(7, 'oi')
+    m.acoes.ajustar({ paleta: 'floresta', texto: 'grande' })
+    const antes = m.lerEstado()
+    dados.set('frequencia-nikka:v1', JSON.stringify({ ...antes, ajustes: { ...antes.ajustes, visual } }))
+    const n = await abrir()
+    expect(n.lerEstado()).toEqual(antes)
+    expect(dados.has(n.CHAVE_CORROMPIDO)).toBe(false)
+  })
+
   it('funciona sem armazenamento e com ele cheio', async () => {
     cheio = true
     let m = await abrir()
