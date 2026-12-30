@@ -21,6 +21,7 @@
   .nav-item .nav-nome { font-size: clamp(13px, 0.8125rem, 14px); }
   [data-imersiva] > :is(.nav, .topo) { display: none; }
 }
+@media (max-width: 419px) { .marca { width: min-content; line-height: 1.05; } }
 .nav-item { display: flex; align-items: center; border-radius: 18px; color: var(--texto-suave); text-decoration: none; font-weight: 550; line-height: 1.2; }
 .nav-nome { font-size: max(13px, 0.8125rem); white-space: nowrap; }
 .nav-item[aria-current] { color: var(--texto); }
@@ -49,4 +50,11 @@
 }
 @media (min-width: 900px) and (min-height: 760px) {
   .trilho-ramo { display: block; position: fixed; left: 14px; bottom: 0; width: 176px; }
+}
+
+@media (max-width: 899px) and (min-height: 560px) {
+  :root:not([data-texto]) .estrutura:has([data-fixa]) { display: flex; flex-direction: column; height: 100svh; min-height: 0; }
+  :root:not([data-texto]) .estrutura:has([data-fixa]) > .topo { flex: none; }
+  :root:not([data-texto]) .estrutura:has([data-fixa]) > .conteudo { flex: 1; min-height: 0; }
+  :root:not([data-texto]) .estrutura [data-fixa] { height: 100%; }
 }

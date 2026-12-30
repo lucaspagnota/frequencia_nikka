@@ -2,15 +2,15 @@ import { flushSync } from 'react-dom'
 import { acoes, useEstado } from '../lib/estado'
 import './TrocaVersao.css'
 
-const VERSOES = [1, 2] as const
+const VERSOES = [1, 2, 3] as const
 
 /**
  * Escolha provisória entre os layouts. Quando um deles for o definitivo, apagar este componente,
- * os usos dele (Estrutura, App2, Ajustes), o campo `ajustes.visual` e as telas do layout que sair.
+ * os usos dele (Estrutura, App2, App3, Ajustes), o campo `ajustes.visual` e as telas do layout que sair.
  */
 export function TrocaVersao({ grande }: { grande?: boolean }) {
   const visual = useEstado((e) => e.ajustes.visual)
-  const trocar = (v: 1 | 2, el: HTMLElement) => {
+  const trocar = (v: 1 | 2 | 3, el: HTMLElement) => {
     if (v === visual) return
     const mudar = () => flushSync(() => acoes.ajustar({ visual: v }))
     if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) { mudar(); return }

@@ -100,7 +100,7 @@ const telaDe = (rota: string) => (rota.startsWith('combinar') ? 'combinar' : rot
 export const nomeDaRota = (rota: string) => {
   const [area, n] = rota.split('-')
   if (area === 'carta' && ehCartaValida(Number(n))) return carta(Number(n)).nomeCurto
-  return NOMES[area] ?? 'Hoje'
+  return NOMES[area] ?? 'Cartas'
 }
 const corDaRota = (rota: string) => {
   const [area, n] = rota.split('-')

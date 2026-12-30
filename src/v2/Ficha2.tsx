@@ -1,14 +1,17 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import type { Tema } from '../types'
 import { arte, carta, ehCartaValida, TOTAL_CARTAS } from '../lib/cartas'
 import { acoes, progressoDe, useEstado } from '../lib/estado'
 import { ir, voltar } from '../lib/rota'
-import { CampoSalvo } from '../screens/CampoSalvo'
+import { Anotacao, Estudada } from '../estudo/Anotacao'
+import { Setas, Trilho } from '../estudo/Folheia'
+import { useFolhear } from '../estudo/useFolhear'
+import { useVerPronto } from '../estudo/VerPronto'
 import { CartaVisual } from '../ui/Carta'
 import { Icone } from '../ui/Icone'
-import { campoDe, limitar, useInclinar, useRolagem } from './movimento'
+import { campoDe, useInclinar, useRolagem } from './movimento'
 import { Acende, BotaoRola, Faixa, Gigante, Sol, Surge } from './pecas'
-import { abrirCarta } from './transicao'
+import { irDireto } from './transicao'
 
 const TEMAS: { id: Tema; nome: string }[] = [
   { id: 'amor', nome: 'Amor' }, { id: 'trabalho', nome: 'Trabalho' }, { id: 'dinheiro', nome: 'Dinheiro' },
@@ -18,7 +21,7 @@ const TOM = { positiva: 'Carta positiva', neutra: 'Carta neutra', desafiadora: '
 const SIMNAO = { sim: 'Sim', talvez: 'Talvez', nao: 'Não' }
 
 export function Ficha2({ id }: { id: number }) {
-  if (ehCartaValida(id)) return <Pagina id={id} />
+  if (ehCartaValida(id)) return <Pagina key={id} id={id} />
   return (
     <section className="v2-bloco" data-cor="base">
       <h1 className="v2-enorme">Essa carta não existe</h1>
@@ -30,46 +33,49 @@ export function Ficha2({ id }: { id: number }) {
 
 function Pagina({ id }: { id: number }) {
   const c = carta(id)
-  const p = useEstado((e) => progressoDe(e, id))
-  const heroi = useRef<HTMLElement>(null)
+  const favorita = useEstado((e) => progressoDe(e, id).favorita)
+  const temNota = useEstado((e) => progressoDe(e, id).nota.trim() !== '')
+  const folha = useRef<HTMLElement>(null)
   const palco = useRef<HTMLDivElement>(null)
-  const quadro = useRef<HTMLDivElement>(null)
-  const proxima = id === TOTAL_CARTAS ? 1 : id + 1
-  const anterior = id === 1 ? TOTAL_CARTAS : id - 1
-  const [tema, setTema] = useState<Tema | null>('amor')
+  const folhear = useFolhear(folha, id, (n) => irDireto(`carta-${n}`, { substituir: true }))
+  const pronto = useVerPronto()
   useInclinar(palco)
-  useRolagem(heroi, (_, r) => heroi.current!.style.setProperty('--sobe', limitar(-r.top / r.height, 0, 1).toFixed(3)))
-  useRolagem(quadro, (q) => quadro.current!.style.setProperty('--p', q.toFixed(3)))
-
-  useEffect(() => { new Image().src = arte(proxima, 'g') }, [proxima])
-  useEffect(() => {
-    const tecla = (e: KeyboardEvent) => {
-      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || (e.target as Element).closest?.('input, textarea, dialog')) return
-      if (e.key === 'ArrowRight') ir(`carta-${proxima}`, { substituir: true })
-      if (e.key === 'ArrowLeft') ir(`carta-${anterior}`, { substituir: true })
-    }
-    addEventListener('keydown', tecla)
-    return () => removeEventListener('keydown', tecla)
-  }, [anterior, proxima])
 
   return (
-    <article className="f2">
-      <section className="heroi" ref={heroi} data-cor="carta" data-id={id}>
+    <article className="f2 folheavel" ref={folha}>
+      <section className="f2-estudo" data-cor="carta" data-id={id} data-nota={temNota || undefined}>
         <div className="f2-barra">
           <button type="button" className="v2-quadrado" aria-label="Voltar" onClick={voltar}><Icone nome="voltar" /></button>
+          <button type="button" className="v2-quadrado" aria-label={favorita ? 'Tirar das favoritas' : 'Guardar nas favoritas'} aria-pressed={favorita}
+            onClick={() => acoes.favoritar(id)}><Icone nome={favorita ? 'estrelaCheia' : 'estrela'} /></button>
           <span className="f2-numero">{id}<small>/{TOTAL_CARTAS}</small></span>
-          <button type="button" className="v2-quadrado" aria-label={p.favorita ? 'Tirar das favoritas' : 'Guardar nas favoritas'} aria-pressed={p.favorita}
-            onClick={() => acoes.favoritar(id)}><Icone nome={p.favorita ? 'estrelaCheia' : 'estrela'} /></button>
         </div>
-        <Gigante como="h1" texto={c.nomeCurto} className="heroi-nome" />
-        <div className="heroi-palco" ref={palco}>
-          <div className="heroi-inclina"><div className="heroi-flutua f2-carta"><CartaVisual id={id} tamanho="g" /></div></div>
+        <div className="f2-nome acompanha"><Gigante como="h1" texto={c.nomeCurto} altura={temNota ? 0.12 : 0.15} /></div>
+        <div className="f2-palco">
+          <Setas id={id} folhear={folhear} />
+          <div className="f2-carta-caixa" ref={palco}>
+            <Trilho id={id}><div className="heroi-inclina"><div className="heroi-flutua f2-carta"><CartaVisual id={id} tamanho="g" /></div></div></Trilho>
+          </div>
         </div>
-        <div className="heroi-pe"><p className="heroi-tema">{c.dia.tema}</p></div>
+        <Faixa palavras={c.palavrasChave} className="f2-faixa" />
+        <div className="f2-nota acompanha">
+          <Anotacao id={id} classeTexto="v2-frase"><Estudada id={id} /></Anotacao>
+          {pronto.botao}
+        </div>
       </section>
+      {pronto.mostrar(() => <Pronto id={id} />)}
+    </article>
+  )
+}
 
-      <Faixa palavras={c.palavrasChave} className="h2-faixa" />
-
+/** O significado pesquisado, só para quem pediu. */
+function Pronto({ id }: { id: number }) {
+  const c = carta(id)
+  const quadro = useRef<HTMLDivElement>(null)
+  const [tema, setTema] = useState<Tema | null>('amor')
+  useRolagem(quadro, (q) => quadro.current!.style.setProperty('--p', q.toFixed(3)))
+  return (
+    <>
       <section className="v2-bloco" data-cor="base"><Acende como="h2" texto={c.essencia} className="v2-frase" /></section>
 
       <div className="f2-quadro" ref={quadro}>
@@ -117,7 +123,7 @@ function Pagina({ id }: { id: number }) {
           <h2 className="v2-enorme">Quando vem antes de outra</h2>
           <p className="texto-suave">A primeira carta abre o assunto e a segunda completa. Arraste para o lado e toque numa dupla.</p>
         </Surge>
-        <ul className="f2-fila" tabIndex={-1}>
+        <ul className="f2-fila" data-rola-lado tabIndex={-1}>
           {c.combinacoes.map((x) => (
             <li key={x.com}>
               <button type="button" className="f2-dupla" style={{ '--cor-dupla': campoDe(x.com) } as React.CSSProperties} onClick={() => ir(`combinar-${id}-${x.com}`)}>
@@ -132,34 +138,9 @@ function Pagina({ id }: { id: number }) {
         <BotaoRola contorno icone="combinar" onClick={() => ir(`combinar-${id}`)}>Combinar com outra carta</BotaoRola>
       </section>
 
-      <section className="v2-bloco f2-estudo" data-cor="base">
+      <section className="v2-bloco" data-cor="base">
         <Surge><h2 className="v2-rotulo">Entre as tradições</h2><p className="texto-grande">{c.variacoes}</p></Surge>
-        <Surge className="h2-reflexao">
-          <CampoSalvo rotulo={<span className="v2-pergunta">Minha anotação</span>} valor={p.nota} aoSalvar={(nota) => acoes.anotar(id, nota)} placeholder="O que esta carta diz para você?" />
-        </Surge>
-        <BotaoRola icone={p.estudada ? 'certo' : undefined} contorno={p.estudada} aria-pressed={p.estudada} onClick={() => acoes.marcarEstudada(id)}>
-          {p.estudada ? 'Carta estudada' : 'Marcar como estudada'}
-        </BotaoRola>
       </section>
-
-      <Proxima id={proxima} anterior={anterior} />
-    </article>
-  )
-}
-
-function Proxima({ id, anterior }: { id: number; anterior: number }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const c = carta(id)
-  const abrir = () => void abrirCarta(id, ref.current)
-  return (
-    <section className="f2-proxima" data-cor="carta" data-id={id}>
-      <h2 className="v2-rotulo">Próxima carta</h2>
-      <Gigante texto={c.nomeCurto} altura={0.24} />
-      <div className="f2-proxima-carta" ref={ref}><CartaVisual id={id} tamanho="g" virada rotulo={`Virar a próxima carta: ${c.nome}`} onClick={abrir} /></div>
-      <div className="v2-acoes">
-        <BotaoRola icone="virar" onClick={abrir}>Virar a próxima</BotaoRola>
-        <button type="button" className="v2-link" onClick={() => ir(`carta-${anterior}`, { substituir: true })}>Voltar para {carta(anterior).nome}</button>
-      </div>
-    </section>
+    </>
   )
 }

@@ -38,7 +38,7 @@ export function Avisos() {
 
   return (
     <>
-      <div className="so-leitor" role="status">{aviso?.texto}</div>
+      <div className="so-leitor" style={{ position: 'fixed', top: 0 }} role="status">{aviso?.texto}</div>
       {aviso && (
         <div key={aviso.id} ref={ref} className="aviso" popover="manual"
           onPointerEnter={() => clearTimeout(tempo.current)} onPointerLeave={contar}

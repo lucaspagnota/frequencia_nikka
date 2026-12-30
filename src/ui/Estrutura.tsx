@@ -6,22 +6,22 @@ import { Flor, FolhaDesenho, PetalasFlor } from './Motivos'
 import './Estrutura.css'
 
 const AREAS: { rota: string; nome: string; icone: NomeIcone; dentro: string[] }[] = [
-  { rota: 'hoje', nome: 'Hoje', icone: 'hoje', dentro: [] },
   { rota: 'cartas', nome: 'Cartas', icone: 'cartas', dentro: ['carta', 'treino'] },
   { rota: 'combinar', nome: 'Combinar', icone: 'combinar', dentro: [] },
   { rota: 'tirar', nome: 'Tirar', icone: 'tirar', dentro: [] },
   { rota: 'diario', nome: 'Diário', icone: 'diario', dentro: ['registro'] },
+  { rota: 'hoje', nome: 'Hoje', icone: 'hoje', dentro: [] },
 ]
 
 /** Casca do app: topo e barra inferior no celular, trilho lateral a partir de 900 px. `imersiva` esconde o topo e a barra no celular. */
 export function Estrutura({ children, imersiva = false }: { children: ReactNode; imersiva?: boolean }) {
-  const base = useRota().replace(/^#/, '').split('-')[0] || 'hoje'
+  const base = useRota().replace(/^#/, '').split('-')[0] || 'cartas'
   const ativa = (a: (typeof AREAS)[number]) => a.rota === base || a.dentro.includes(base)
   const atual = (sim: boolean) => (sim ? ('page' as const) : undefined)
   return (
     <div className="estrutura" data-imersiva={imersiva || undefined}>
       <header className="topo">
-        <a className="marca" href="#hoje">Frequência Nikka</a>
+        <a className="marca" href="#cartas">Frequência Nikka</a>
         <TrocaVersao />
         <a className="botao-icone topo-ajustes" href="#ajustes" aria-label="Ajustes" aria-current={atual(base === 'ajustes')}><Icone nome="ajustes" /></a>
       </header>

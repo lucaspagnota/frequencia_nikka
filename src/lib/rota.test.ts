@@ -50,11 +50,11 @@ describe('rota', () => {
       expect(n.local.hash).toBe(mae)
     })
 
-  it('entrada direta em área principal volta para hoje sem sair do app', async () => {
+  it('entrada direta em área principal volta para cartas sem sair do app', async () => {
     const n = navegador('#diario')
     const { voltar } = await abrir()
     voltar()
-    expect(n.local.hash).toBe('#hoje')
+    expect(n.local.hash).toBe('#cartas')
     expect(n.indice()).toBe(0)
   })
 
@@ -68,14 +68,14 @@ describe('rota', () => {
     expect(n.local.hash).toBe('#cartas')
   })
 
-  it('links comuns contam como navegação interna e rota inválida vira hoje', async () => {
+  it('links comuns contam como navegação interna e rota inválida vira o início', async () => {
     const n = navegador('#hoje')
     const { ir, voltar } = await abrir()
     n.link('#cartas')
     voltar()
     expect(n.local.hash).toBe('#hoje')
-    ir('cartas')
+    ir('tirar')
     ir('javascript:alert(1)')
-    expect(n.local.hash).toBe('#hoje')
+    expect(n.local.hash).toBe('#cartas')
   })
 })

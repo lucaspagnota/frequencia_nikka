@@ -87,7 +87,7 @@ function DiaDeHoje({ dia }: { dia: string }) {
   const aberta = !fechada
 
   return (
-    <div className="pagina hoje" data-aberta={aberta || undefined} data-recem={recem || undefined}>
+    <div className="pagina hoje" data-fixa={!registro || undefined} data-aberta={aberta || undefined} data-recem={recem || undefined}>
       <header className="hoje-cabeca">
         <p className="texto-suave">{dataPorExtenso(dia)}</p>
         <h1 className="titulo-1">Sua carta de hoje</h1>
@@ -141,7 +141,7 @@ function DiaDeHoje({ dia }: { dia: string }) {
         </div>
       )}
 
-      <Instalar />
+      {registro && <Instalar />}
 
       <SeletorCarta aberta={escolhendo} aoFechar={() => setEscolhendo(false)} titulo="Qual carta saiu na mesa?"
         ocupadas={registro ? [registro.carta] : undefined}

@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 
-const INICIO = 'hoje'
+const INICIO = 'cartas'
 const FORMATO = /^[a-z0-9-]+$/i
 
 const limpar = (rota: string) => {
@@ -8,7 +8,7 @@ const limpar = (rota: string) => {
   return FORMATO.test(r) ? r : INICIO
 }
 
-/** Área que contém a rota; áreas principais voltam para "hoje". */
+/** Área que contém a rota; áreas principais voltam para "cartas". */
 export function areaMae(rota: string): string {
   if (/^carta-/.test(rota) || rota === 'treino') return 'cartas'
   if (/^combinar-/.test(rota)) return 'combinar'
@@ -77,7 +77,7 @@ export function voltar(): void {
   else ir(areaMae(atual()), { substituir: true })
 }
 
-/** Rota atual sem o "#"; vazia ou inválida vira "hoje". */
+/** Rota atual sem o "#"; vazia ou inválida vira "cartas". */
 export function useRota(): string {
   return useSyncExternalStore(
     ouvinte => {

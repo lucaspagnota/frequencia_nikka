@@ -51,3 +51,8 @@
   .flor-do-dia, .hoje-cabeca { transition: none; }
   @keyframes hoje-chega { from { opacity: 0; } }
 }
+
+@media (max-width: 899px) and (min-height: 560px) {
+  :root:not([data-texto]) .hoje[data-fixa] { gap: var(--e2); align-content: space-evenly; padding-block: 0; }
+  :root:not([data-texto]) .hoje[data-fixa] .hoje-carta { width: clamp(130px, min(60vw, (100svh - 27.5rem) * 0.63), 300px); }
+}

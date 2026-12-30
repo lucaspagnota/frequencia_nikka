@@ -1,10 +1,11 @@
-.troca { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; flex: none; padding: 4px; border-radius: 14px; background: var(--superficie2); isolation: isolate; }
+.troca { position: relative; display: inline-grid; grid-template-columns: repeat(3, 1fr); flex: none; padding: 4px; border-radius: 14px; background: var(--superficie2); isolation: isolate; }
 .troca::before {
-  content: ''; position: absolute; z-index: -1; inset: 4px auto 4px 4px; width: calc(50% - 4px); border-radius: 10px; background: var(--destaque);
+  content: ''; position: absolute; z-index: -1; inset: 4px auto 4px 4px; width: calc((100% - 8px) / 3); border-radius: 10px; background: var(--destaque);
   transition: translate 420ms var(--sai);
 }
 .troca[data-visual='2']::before { translate: 100% 0; }
-.troca button { min-width: 44px; min-height: 40px; padding: 0 8px; border: 0; border-radius: 10px; background: none; color: var(--texto); font-weight: 700; font-size: 0.875rem; transition: color 200ms; }
+.troca[data-visual='3']::before { translate: 200% 0; }
+.troca button { min-width: 42px; min-height: 40px; padding: 0 6px; border: 0; border-radius: 10px; background: none; color: var(--texto); font-weight: 700; font-size: 0.875rem; transition: color 200ms; }
 .troca button[aria-pressed='true'] { color: var(--sobre-destaque); }
 .troca button:focus-visible { outline-offset: -1px; border-radius: 10px; }
 .troca-grande { display: grid; max-width: 420px; margin-top: var(--e3); }

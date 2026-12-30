@@ -36,7 +36,7 @@ export function Ajustes() {
       <Instalar fixo />
       <section>
         <h2 className="titulo-2">Versão do app</h2>
-        <p className="texto-suave">Mesmas cartas e o mesmo diário, com layouts diferentes. Experimente as duas.</p>
+        <p className="texto-suave">Mesmas cartas e o mesmo diário, com layouts diferentes. Experimente as três.</p>
         <TrocaVersao grande />
       </section>
       <Cores />

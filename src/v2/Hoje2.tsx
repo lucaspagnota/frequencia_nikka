@@ -72,7 +72,7 @@ function Dia({ dia }: { dia: string }) {
   const [semana, ...resto] = dataPorExtenso(dia).split(', ')
 
   return (
-    <div className="h2">
+    <div className="h2" data-fixa={!aberta || undefined}>
       <section className="heroi" ref={heroi} data-cor={aberta ? 'carta' : 'base'} data-id={naMesa}>
         <p className="heroi-canto">{semana}<br />{resto.join(', ')}</p>
         <Gigante como="h1" key={aberta ? c.id : 'fechada'} texto={aberta ? c.nomeCurto : 'Hoje'} className="heroi-nome" />
@@ -129,7 +129,7 @@ function Dia({ dia }: { dia: string }) {
           </section>
         </>
       )}
-      <div className="v2-instalar" data-cor={aberta ? undefined : 'base'}><Instalar /></div>
+      {aberta && <div className="v2-instalar"><Instalar /></div>}
 
       <SeletorCarta aberta={escolhendo} aoFechar={() => setEscolhendo(false)} titulo={registro ? 'Trocar por qual carta?' : 'Qual carta saiu na mesa?'}
         ocupadas={registro ? [registro.carta] : undefined}

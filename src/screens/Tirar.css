@@ -64,7 +64,8 @@
   .tirar-detalhe { padding: var(--e5); border-radius: var(--raio-grande); background: var(--superficie); }
   .tirar-detalhe .campo { background-color: var(--superficie2); }
   .tirar-detalhe .tirar-n { background: var(--superficie2); }
-  .tirar-detalhe > .tirar-barra { position: static; max-width: none; margin: 0; padding: 0; background: none; }
+  .tirar-detalhe > .tirar-barra { position: static; display: flex; gap: var(--e2); max-width: none; margin: 0; padding: 0; background: none; }
+  .tirar-ja { flex: none; }
   .tirar-grande { display: grid; place-items: center; height: 200px; }
   .tirar-descricao h2 { display: block; margin-bottom: 6px; }
 }
@@ -80,3 +81,30 @@
 @media (prefers-reduced-motion: reduce) { .tirar-mesa .mesa { transition: none; } @keyframes tirar-entra { from { opacity: 0; } } }
 /* o aviso sobe para não cobrir a ação principal */
 @media (max-width: 899px) { :root:has(.tirar-barra) .aviso { bottom: calc(var(--nav-altura) + env(safe-area-inset-bottom) + 88px); } }
+
+/* Escolha no celular: tudo numa tela, os tipos dividem o espaço que sobra */
+.tirar-info { display: flex; flex-direction: column; gap: var(--e2); }
+@media (max-width: 899px) {
+  .tirar-escolha .rotulo, .tirar-nota { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tirar-detalhe > .tirar-barra { position: static; display: flex; gap: var(--e2); max-width: none; margin: 0; padding: 0; background: none; }
+  .tirar-detalhe .botao { min-height: 54px; padding-inline: 14px; white-space: nowrap; }
+  .tirar-detalhe .botao-largo { flex: 1; width: auto; }
+}
+@media (max-width: 899px) and (min-height: 560px) {
+  :root:not([data-texto]) .tirar-escolha { gap: 10px; padding-bottom: 12px; }
+  :root:not([data-texto]) .tirar-escolha > h1 { font-size: clamp(1.7rem, 8vw, 2.4rem); line-height: 1; }
+  :root:not([data-texto]) .tirar-tipos { flex: 1; min-height: 0; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; }
+  :root:not([data-texto]) .tirar-tipo { min-height: 0; gap: 5px; padding: 8px 3px 7px; }
+  :root:not([data-texto]) .tirar-tipo-desenho { position: relative; flex: 1; min-height: 0; height: auto; width: 100%; }
+  :root:not([data-texto]) .tirar-tipo-desenho svg { position: absolute; inset: 0; margin: auto; width: 100% !important; height: min(62px, 100%); }
+  :root:not([data-texto]) .tirar-detalhe { flex: none; gap: 10px; }
+  :root:not([data-texto]) .tirar-info { height: 100px; justify-content: center; text-align: center; }
+  :root:not([data-texto]) .tirar-info p { font-size: 0.9688rem; line-height: 1.35; text-wrap: balance; }
+  :root:not([data-texto]) .tirar-n { min-height: 48px; }
+}
+@media (max-width: 899px) and (min-height: 560px) and (max-height: 700px) {
+  :root:not([data-texto]) .tirar-escolha > h1 { position: absolute; opacity: 0; pointer-events: none; }
+  :root:not([data-texto]) .tirar-info { height: 84px; }
+  :root:not([data-texto]) .tirar-info:has(.tirar-n) .tirar-descricao { display: none; }
+  :root:not([data-texto]) .tirar-info p { font-size: 0.9375rem; line-height: 1.3; }
+}

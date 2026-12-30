@@ -15,11 +15,11 @@ import { Diario } from './screens/Diario'
 import { Registro } from './screens/Registro'
 import { useChegada } from './screens/chegada'
 import { App2 } from './v2/App2'
+import { App3 } from './v3/App3'
 
 function Tela({ rota }: { rota: string }) {
   const [area, ...resto] = rota.split('-')
   switch (area) {
-    case 'cartas': return <Cartas />
     case 'carta': return <Ficha id={Number(resto[0])} />
     case 'treino': return <Treino />
     case 'ajustes': return <Ajustes />
@@ -27,7 +27,8 @@ function Tela({ rota }: { rota: string }) {
     case 'tirar': return <Tirar />
     case 'diario': return <Diario />
     case 'registro': return <Registro id={resto.join('-')} />
-    default: return <Hoje />
+    case 'hoje': return <Hoje />
+    default: return <Cartas />
   }
 }
 
@@ -56,7 +57,7 @@ export function App() {
 
   return (
     <>
-      {ajustes.visual === 2 ? <App2 /> : <App1 />}
+      {ajustes.visual === 3 ? <App3 /> : ajustes.visual === 2 ? <App2 /> : <App1 />}
       <Avisos />
     </>
   )

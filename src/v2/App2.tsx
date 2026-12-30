@@ -22,7 +22,6 @@ import './v2.css'
 function Tela2({ rota }: { rota: string }) {
   const [area, ...resto] = rota.split('-')
   switch (area) {
-    case 'cartas': return <Cartas2 />
     case 'carta': return <Ficha2 id={Number(resto[0])} />
     case 'treino': return <Treino />
     case 'ajustes': return <Ajustes />
@@ -30,7 +29,8 @@ function Tela2({ rota }: { rota: string }) {
     case 'tirar': return <Tirar />
     case 'diario': return <Diario />
     case 'registro': return <Registro id={resto.join('-')} />
-    default: return <Hoje2 />
+    case 'hoje': return <Hoje2 />
+    default: return <Cartas2 />
   }
 }
 
@@ -74,7 +74,7 @@ export function App2() {
       <div className="v2-fundo" />
       <Ondas />
       <header className="v2-topo">
-        <a className="v2-marca" href="#hoje" aria-label="Frequência Nikka, início"><span>Frequência</span><strong>Nikka</strong></a>
+        <a className="v2-marca" href="#cartas" aria-label="Frequência Nikka, início"><span>Frequência</span><strong>Nikka</strong></a>
         <TrocaVersao />
       </header>
       <main id="conteudo" key={vista.startsWith('combinar') ? 'combinar' : vista} className="v2-conteudo" data-area={vista.split('-')[0]}><Tela2 rota={vista} /></main>
@@ -91,8 +91,8 @@ export function App2() {
 }
 
 const ITENS = [
-  { rota: 'hoje', nome: 'Hoje' }, { rota: 'cartas', nome: 'Cartas' }, { rota: 'combinar', nome: 'Combinar' },
-  { rota: 'tirar', nome: 'Tirar' }, { rota: 'diario', nome: 'Diário' },
+  { rota: 'cartas', nome: 'Cartas' }, { rota: 'combinar', nome: 'Combinar' }, { rota: 'tirar', nome: 'Tirar' },
+  { rota: 'diario', nome: 'Diário' }, { rota: 'hoje', nome: 'Hoje' },
 ]
 
 function Menu({ aberto, aoFechar, vista }: { aberto: boolean; aoFechar: () => void; vista: string }) {

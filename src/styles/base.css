@@ -112,3 +112,9 @@ textarea.campo { min-height: 7.5rem; line-height: 1.55; resize: vertical; field-
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
+
+/* Telas fixas no celular: <... data-fixa> ocupa a tela e a página não rola. Com letra maior ou tela muito baixa, volta a rolar. */
+@media (max-width: 899px) and (min-height: 560px) {
+  :root:not([data-texto]):has([data-fixa]) { overflow: hidden; overscroll-behavior: none; }
+  :root:not([data-texto]):has([data-fixa]) body { overflow: hidden; }
+}

@@ -123,17 +123,10 @@ export function Tirar() {
 function Escolha({ s, t, mudar, aoEmbaralhar, aoMontar }: {
   s: Sessao; t: Tiragem; mudar: (p: Partial<Sessao>) => void; aoEmbaralhar: () => void; aoMontar: () => void
 }) {
-  // no layout 2 os tipos correm para o lado: a escolha atual começa à vista
-  const tipos = useRef<HTMLFieldSetElement>(null)
-  useEffect(() => {
-    const el = tipos.current!
-    const atual = el.querySelector<HTMLElement>('label:has(:checked)')
-    if (atual) el.scrollLeft = atual.offsetLeft - (el.clientWidth - atual.offsetWidth) / 2
-  }, [])
   return (
-    <div className="pagina tirar-escolha">
+    <div className="pagina tirar-escolha" data-fixa>
       <h1 className="titulo-1">Tirar as cartas</h1>
-      <fieldset className="tirar-tipos" ref={tipos}>
+      <fieldset className="tirar-tipos">
         <legend className="so-leitor">Escolha a tiragem</legend>
         {TIRAGENS.map((x) => (
           <label key={x.id} className="tirar-tipo">
@@ -145,26 +138,28 @@ function Escolha({ s, t, mudar, aoEmbaralhar, aoMontar }: {
       </fieldset>
       <div className="tirar-detalhe">
         <div className="tirar-grande"><MiniTiragem desenho={t.desenho} altura={190} /></div>
-        <div key={t.id} className="tirar-descricao">
-          <h2 className="titulo-2">{t.nome}</h2>
-          <p>{t.descricao}</p>
-        </div>
-        {t.id === 'livre' && (
-          <div className="tirar-n" role="group" aria-label="Quantas cartas">
-            <button type="button" className="botao-icone" aria-label="Menos uma carta" disabled={s.n <= 1} onClick={() => mudar({ n: s.n - 1 })}><span aria-hidden="true" className="tirar-menos" /></button>
-            <output className="numeros" aria-live="polite"><strong>{s.n}</strong> {s.n === 1 ? 'carta' : 'cartas'}</output>
-            <button type="button" className="botao-icone" aria-label="Mais uma carta" disabled={s.n >= LIVRE_MAXIMO} onClick={() => mudar({ n: s.n + 1 })}><Icone nome="mais" /></button>
+        <div className="tirar-info">
+          <div key={t.id} className="tirar-descricao">
+            <h2 className="titulo-2">{t.nome}</h2>
+            <p>{t.descricao}</p>
           </div>
-        )}
-        <div>
+          {t.id === 'livre' && (
+            <div className="tirar-n" role="group" aria-label="Quantas cartas">
+              <button type="button" className="botao-icone" aria-label="Menos uma carta" disabled={s.n <= 1} onClick={() => mudar({ n: s.n - 1 })}><span aria-hidden="true" className="tirar-menos" /></button>
+              <output className="numeros" aria-live="polite"><strong>{s.n}</strong> {s.n === 1 ? 'carta' : 'cartas'}</output>
+              <button type="button" className="botao-icone" aria-label="Mais uma carta" disabled={s.n >= LIVRE_MAXIMO} onClick={() => mudar({ n: s.n + 1 })}><Icone nome="mais" /></button>
+            </div>
+          )}
+        </div>
+        <div className="tirar-pergunta">
           <label className="rotulo" htmlFor="tirar-pergunta">Sua pergunta <span className="texto-suave tirar-opcional">(se quiser)</span></label>
-          <input id="tirar-pergunta" className="campo" autoComplete="off" enterKeyHint="done" placeholder="O que preciso perceber agora?"
+          <input id="tirar-pergunta" className="campo" autoComplete="off" enterKeyHint="done" placeholder="Escreva sua pergunta, se quiser"
             value={s.pergunta} onChange={(e) => mudar({ pergunta: e.target.value })} onKeyDown={(e) => { if (e.key === 'Enter') e.currentTarget.blur() }} />
         </div>
         <div className="tirar-barra">
           <Botao icone="embaralhar" largo onClick={aoEmbaralhar}>Embaralhar</Botao>
+          <Botao variante="suave" className="tirar-ja" onClick={aoMontar}>Já tirei na mesa</Botao>
         </div>
-        <Botao variante="texto" largo onClick={aoMontar}>Já tirei na mesa, quero registrar</Botao>
         <p className="pequeno texto-suave tirar-nota">{NOTA_TIRAGENS}</p>
       </div>
     </div>
